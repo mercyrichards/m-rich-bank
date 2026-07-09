@@ -1,0 +1,329 @@
+@import "tailwindcss";
+
+/* ==========================================================
+   M-RICH UI KIT
+   ----------------------------------------------------------
+   Base Design System
+========================================================== */
+
+/* ==========================================================
+   CSS VARIABLES
+========================================================== */
+
+:root {
+  /* Brand Colors */
+  --primary: #4E342E;
+  --primary-light: #6D4C41;
+  --primary-dark: #3E2723;
+
+  --secondary: #D4AF37;
+  --secondary-light: #E8C766;
+  --secondary-dark: #B8860B;
+
+  --background: #F8F5EF;
+  --surface: #FFFFFF;
+
+  --text-dark: #1F2937;
+  --text-light: #6B7280;
+
+  --border: #E5E7EB;
+
+  --success: #16A34A;
+  --warning: #F59E0B;
+  --danger: #DC2626;
+  --info: #2563EB;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  --shadow-sm: 0 4px 10px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.12);
+
+  --transition: all 0.3s ease;
+}
+
+
+/* ==========================================================
+   M-RICH DESIGN SYSTEM
+   ----------------------------------------------------------
+   Reusable components shared across the application.
+   ========================================================== */
+
+@layer base {
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+        @apply bg-white
+        dark:bg-gray-950
+        text-gray-900
+        dark:text-white
+        font-sans;
+    }
+
+    h1,h2,h3,h4{
+        @apply font-bold;
+    }
+
+}
+
+@layer components{
+
+/* ==========================================================
+   Containers
+========================================================== */
+
+.container-custom{
+
+    @apply max-w-7xl
+    mx-auto
+    px-5;
+
+}
+
+/* ==========================================================
+   Buttons
+========================================================== */
+
+.btn-primary{
+
+    @apply bg-[#4E342E]
+    text-white
+    px-8
+    py-4
+    rounded-full
+    font-semibold
+    transition
+    duration-300
+    hover:scale-105
+    hover:bg-[#3d291f];
+
+}
+
+.btn-secondary{
+
+    @apply border-2
+    border-[#D4AF37]
+    text-[#4E342E]
+    dark:text-white
+    px-8
+    py-4
+    rounded-full
+    transition
+    duration-300
+    hover:bg-[#D4AF37]
+    hover:text-[#4E342E];
+
+}
+
+.btn-gold{
+
+    @apply bg-[#D4AF37]
+    text-[#4E342E]
+    rounded-full
+    px-8
+    py-4
+    font-semibold
+    transition
+    duration-300
+    hover:scale-105;
+
+}
+
+/* ==========================================================
+   Section Titles
+========================================================== */
+
+.section-title{
+
+    @apply text-4xl
+    lg:text-5xl
+    font-bold
+    text-center;
+
+}
+
+.section-text{
+
+    @apply mt-6
+    max-w-3xl
+    mx-auto
+    text-center
+    text-lg
+    leading-8
+    text-gray-600
+    dark:text-gray-300;
+
+}
+
+.section-badge{
+
+    @apply inline-flex
+    items-center
+    px-5
+    py-2
+    rounded-full
+    bg-[#D4AF37]/20
+    text-[#4E342E]
+    dark:text-[#D4AF37]
+    font-semibold;
+
+}
+
+/* ==========================================================
+   Cards
+========================================================== */
+
+.feature-card{
+
+    @apply bg-white
+    dark:bg-gray-900
+    rounded-3xl
+    p-8
+    shadow-lg
+    hover:shadow-2xl
+    transition
+    duration-300
+    hover:-translate-y-2;
+
+}
+
+.service-card{
+
+    @apply bg-white
+    dark:bg-gray-800
+    rounded-3xl
+    p-6
+    shadow-md
+    hover:shadow-2xl
+    transition
+    duration-300
+    hover:-translate-y-2;
+
+}
+
+.stat-card{
+
+    @apply bg-white
+    dark:bg-gray-800
+    rounded-2xl
+    shadow
+    p-5;
+
+}
+
+/* ==========================================================
+   Icons
+========================================================== */
+
+.icon-brown{
+
+    @apply w-16
+    h-16
+    rounded-2xl
+    bg-[#4E342E]
+    text-white
+    flex
+    items-center
+    justify-center;
+
+}
+
+.icon-gold{
+
+    @apply w-16
+    h-16
+    rounded-2xl
+    bg-[#D4AF37]
+    text-[#4E342E]
+    flex
+    items-center
+    justify-center;
+
+}
+
+/* ==========================================================
+   Forms
+========================================================== */
+
+.input-field{
+
+    @apply w-full
+    rounded-xl
+    border
+    border-gray-300
+    px-5
+    py-3
+    outline-none
+    focus:border-[#D4AF37];
+
+}
+
+/* ==========================================================
+   Navigation
+========================================================== */
+
+.nav-link{
+
+    @apply font-medium
+    hover:text-[#D4AF37]
+    transition;
+
+}
+
+/* ==========================================================
+   Footer
+========================================================== */
+
+.footer-link{
+
+    @apply text-gray-300
+    hover:text-[#D4AF37]
+    transition;
+
+}
+
+}
+
+/* ==========================================================
+   Utilities
+========================================================== */
+
+@layer utilities{
+
+.text-gold{
+
+    color:#D4AF37;
+
+}
+
+.bg-brown{
+
+    background:#4E342E;
+
+}
+
+.bg-gold{
+
+    background:#D4AF37;
+
+}
+
+}
+
+.auth-card {
+    @apply bg-white dark:bg-gray-900 rounded-4xl shadow-2xl border border-gray-100 dark:border-gray-800;
+}
+
+.auth-input {
+    @apply w-full rounded-xl border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 px-5 py-4 focus:outline-none focus:ring-2 focus:ring-[#D4AF37] transition;
+}
+
+.auth-label {
+    @apply block mb-2 font-medium;
+}

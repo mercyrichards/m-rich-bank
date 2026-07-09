@@ -1,0 +1,3093 @@
+<!DOCTYPE html>
+
+<!-- ==========================================================
+     M-RICH MICROFINANCE BANK
+     SERVICES PAGE
+
+     File: services.html
+
+     Purpose:
+     Showcase all banking products and digital financial
+     services available on the M-RICH platform.
+
+     Mobile First
+     Built with HTML + Tailwind CSS
+
+=========================================================== -->
+
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- Character Encoding -->
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+
+    <meta
+        name="description"
+        content="Explore digital banking services from M-RICH including transfers, loans, savings, airtime, bill payments and more.">
+
+    <meta
+        name="keywords"
+        content="M-RICH, Digital Banking, Loans, Savings, Transfers, Airtime, Data, Bills">
+
+    <meta
+        name="author"
+        content="M-RICH Development Team">
+
+    <!-- Browser Theme -->
+
+    <meta
+        name="theme-color"
+        content="#4E342E">
+
+    <!-- Title -->
+
+    <title>
+
+        Services | M-RICH Microfinance Bank
+
+    </title>
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind Output -->
+
+    <link
+        rel="stylesheet"
+        href="./css/output.css">
+
+    <!-- Favicon -->
+
+    <link
+        rel="icon"
+        href="./assets/icons/favicon.ico">
+
+</head>
+
+<body
+    class="bg-white dark:bg-gray-950 text-gray-900 dark:text-white">
+
+<!-- ==========================================================
+     HEADER / NAVIGATION
+
+     Reused across all public pages for consistency.
+=========================================================== -->
+
+<header
+    class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-sm">
+
+    <nav
+        class="container-custom h-20 flex justify-between items-center">
+
+        <!-- Logo -->
+
+        <a
+            href="index.html"
+            class="flex items-center gap-3">
+
+            <img
+                src="./assets/images/M-Rich-logo.jpeg"
+                alt="M-RICH Logo"
+                class="w-12 h-12">
+
+            <div>
+
+                <h1
+                    class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    M-RICH
+
+                </h1>
+
+                <p
+                    class="text-xs text-gray-500">
+
+                    Helping Every Dream Grow
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <!-- Desktop Navigation -->
+
+        <div
+            class="hidden lg:flex items-center gap-8">
+
+            <a
+                href="index.html"
+                class="nav-link">
+
+                Home
+
+            </a>
+
+            <a
+                href="about.html"
+                class="nav-link">
+
+                About
+
+            </a>
+
+            <a
+                href="services.html"
+                class="text-[#D4AF37] font-semibold">
+
+                Services
+
+            </a>
+
+            <a
+                href="login.html"
+                class="nav-link">
+
+                Login
+
+            </a>
+
+            <a
+                href="register.html"
+                class="btn-primary">
+
+                Open Account
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+
+        <button
+            id="menu-btn"
+            class="lg:hidden">
+
+            ☰
+
+        </button>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- ==========================================================
+     MAIN CONTENT STARTS HERE
+==================================================== -->
+
+<!-- ==========================================================
+     SERVICES HERO SECTION
+     ----------------------------------------------------------
+     Purpose:
+     Introduce the complete range of M-RICH banking services
+     and help visitors quickly discover what they need.
+=========================================================== -->
+
+<section
+    class="relative overflow-hidden bg-linear-to-br from-[#FFF8F0] via-white to-[#F8F5EF] dark:from-gray-950 dark:via-gray-900 dark:to-gray-950">
+
+    <!-- Decorative Background -->
+
+    <div
+        class="absolute -top-32 -right-32 w-112.5 h-112.5 bg-[#D4AF37]/10 rounded-full blur-3xl">
+    </div>
+
+    <div
+        class="absolute -bottom-32 -left-32 w-112.5 h-112.5 bg-[#4E342E]/10 rounded-full blur-3xl">
+    </div>
+
+    <div
+        class="container-custom py-20 lg:py-28">
+
+        <div
+            class="grid lg:grid-cols-2 gap-20 items-center">
+
+            <!-- ===================================
+                 LEFT COLUMN
+            ==================================== -->
+
+            <div>
+
+                <span class="section-badge">
+
+                    Our Services
+
+                </span>
+
+                <h1
+                    class="mt-8 text-5xl lg:text-6xl font-bold leading-tight">
+
+                    Everything You Need.
+
+                    <span class="text-[#D4AF37]">
+
+                        One Smart Bank.
+
+                    </span>
+
+                </h1>
+
+                <p
+                    class="mt-8 text-lg leading-9 text-gray-600 dark:text-gray-300">
+
+                    From instant transfers and bill payments
+                    to savings, investments and business banking,
+                    M-RICH brings all your financial services
+                    together in one secure platform.
+
+                </p>
+
+                <!-- Search -->
+
+                <div
+                    class="mt-10">
+
+                    <div
+                        class="flex items-center bg-white dark:bg-gray-800 rounded-2xl shadow-lg px-5 py-4">
+
+                        <span class="text-xl">
+
+                            🔍
+
+                        </span>
+
+                        <input
+                            type="text"
+                            placeholder="Search for a service..."
+                            class="ml-4 w-full bg-transparent outline-none">
+
+                    </div>
+
+                </div>
+
+                <!-- CTA -->
+
+                <div
+                    class="mt-10 flex flex-col sm:flex-row gap-5">
+
+                    <a
+                        href="register.html"
+                        class="btn-primary">
+
+                        Open an Account
+
+                    </a>
+
+                    <a
+                        href="#download-app"
+                        class="btn-secondary">
+
+                        Download App
+
+                    </a>
+
+                </div>
+
+                <!-- Popular Services -->
+
+                <div
+                    class="mt-12">
+
+                    <h3
+                        class="font-semibold text-lg">
+
+                        Popular Services
+
+                    </h3>
+
+                    <div
+                        class="flex flex-wrap gap-3 mt-5">
+
+                        <span class="service-pill">Transfer</span>
+
+                        <span class="service-pill">Loans</span>
+
+                        <span class="service-pill">Savings</span>
+
+                        <span class="service-pill">Airtime</span>
+
+                        <span class="service-pill">Data</span>
+
+                        <span class="service-pill">Cable TV</span>
+
+                        <span class="service-pill">Electricity</span>
+
+                        <span class="service-pill">Bet Wallet</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===================================
+                 RIGHT COLUMN
+            ==================================== -->
+
+            <div
+                class="relative">
+
+                <!-- Phone Mockup -->
+
+                <div
+                    class="bg-gray-900 rounded-[3rem] p-5 shadow-2xl max-w-sm mx-auto">
+
+                    <!-- Screen -->
+
+                    <div
+                        class="bg-white rounded-[2.5rem] p-8">
+
+                        <!-- Balance -->
+
+                        <div
+                            class="bg-[#4E342E] text-white rounded-3xl p-6">
+
+                            <p class="text-sm">
+
+                                Available Balance
+
+                            </p>
+
+                            <h2
+                                class="text-4xl font-bold mt-3">
+
+                                ₦245,800
+
+                            </h2>
+
+                        </div>
+
+                        <!-- Services Grid -->
+
+                        <div
+                            class="grid grid-cols-3 gap-4 mt-8">
+
+                            <div class="service-icon-card">
+
+                                💸
+
+                                <span>Transfer</span>
+
+                            </div>
+
+                            <div class="service-icon-card">
+
+                                💳
+
+                                <span>Cards</span>
+
+                            </div>
+
+                            <div class="service-icon-card">
+
+                                💰
+
+                                <span>Loan</span>
+
+                            </div>
+
+                            <div class="service-icon-card">
+
+                                📱
+
+                                <span>Airtime</span>
+
+                            </div>
+
+                            <div class="service-icon-card">
+
+                                💡
+
+                                <span>Bills</span>
+
+                            </div>
+
+                            <div class="service-icon-card">
+
+                                📈
+
+                                <span>Savings</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Badge -->
+
+                <div
+                    class="absolute -left-5 top-20 bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-5">
+
+                    <h4
+                        class="font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                        24/7 Banking
+
+                    </h4>
+
+                    <p
+                        class="text-sm text-gray-500 mt-2">
+
+                        Anytime.
+                        Anywhere.
+
+                    </p>
+
+                </div>
+
+                <!-- Floating Badge -->
+
+                <div
+                    class="absolute -right-5 bottom-20 bg-[#D4AF37] rounded-2xl shadow-xl p-5">
+
+                    <h4
+                        class="font-bold text-[#4E342E]">
+
+                        Secure Transactions
+
+                    </h4>
+
+                    <p
+                        class="text-sm mt-2">
+
+                        Protected by modern security.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     QUICK SERVICE HUBS
+     ----------------------------------------------------------
+     Purpose:
+     Help visitors quickly discover the banking services
+     that matter most to them.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Banking Made Simple
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Choose What You Need,
+
+                <span class="text-[#D4AF37]">
+
+                    When You Need It.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Whether you're managing your daily finances,
+                saving for tomorrow, growing your business or
+                accessing credit, M-RICH has a solution
+                designed for you.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Service Hub Cards
+        =========================================== -->
+
+        <div class="grid lg:grid-cols-2 gap-10 mt-20">
+
+            <!-- Everyday Banking -->
+
+            <article class="feature-card group">
+
+                <div class="flex items-center gap-4">
+
+                    <div class="icon-gold">
+
+                        💳
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-3xl font-bold">
+
+                            Everyday Banking
+
+                        </h3>
+
+                        <p class="text-gray-600 dark:text-gray-300">
+
+                            Fast, secure and convenient daily transactions.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mt-10">
+
+                    <span class="service-pill">💸 Transfer</span>
+
+                    <span class="service-pill">📱 Airtime</span>
+
+                    <span class="service-pill">🌐 Data</span>
+
+                    <span class="service-pill">💡 Electricity</span>
+
+                    <span class="service-pill">📺 Cable TV</span>
+
+                    <span class="service-pill">🎯 Bet Wallet</span>
+
+                    <span class="service-pill">📷 QR Pay</span>
+
+                    <span class="service-pill">🧾 Bills</span>
+
+                </div>
+
+                <a href="#daily-banking"
+                   class="inline-flex items-center mt-8 font-semibold text-[#D4AF37]">
+
+                    Explore Services →
+
+                </a>
+
+            </article>
+
+            <!-- Save & Grow -->
+
+            <article class="feature-card group">
+
+                <div class="flex items-center gap-4">
+
+                    <div class="icon-brown">
+
+                        📈
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-3xl font-bold">
+
+                            Save & Grow
+
+                        </h3>
+
+                        <p class="text-gray-600 dark:text-gray-300">
+
+                            Build wealth one goal at a time.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mt-10">
+
+                    <span class="service-pill">💰 Savings</span>
+
+                    <span class="service-pill">🎯 Target Savings</span>
+
+                    <span class="service-pill">👶 Children's Savings</span>
+
+                    <span class="service-pill">📈 Investments</span>
+
+                    <span class="service-pill">🏦 Fixed Savings</span>
+
+                    <span class="service-pill">🛡 Emergency Fund</span>
+
+                </div>
+
+                <a href="#savings"
+                   class="inline-flex items-center mt-8 font-semibold text-[#D4AF37]">
+
+                    Start Saving →
+
+                </a>
+
+            </article>
+
+            <!-- Borrow -->
+
+            <article class="feature-card group">
+
+                <div class="flex items-center gap-4">
+
+                    <div class="icon-gold">
+
+                        💰
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-3xl font-bold">
+
+                            Borrow
+
+                        </h3>
+
+                        <p class="text-gray-600 dark:text-gray-300">
+
+                            Flexible credit for life's opportunities.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mt-10">
+
+                    <span class="service-pill">👤 Personal Loan</span>
+
+                    <span class="service-pill">🏢 Business Loan</span>
+
+                    <span class="service-pill">💼 Salary Advance</span>
+
+                    <span class="service-pill">🎓 School Fees Loan</span>
+
+                    <span class="service-pill">🚗 Asset Finance</span>
+
+                    <span class="service-pill">🏠 Home Improvement</span>
+
+                </div>
+
+                <a href="#loans"
+                   class="inline-flex items-center mt-8 font-semibold text-[#D4AF37]">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Business Banking -->
+
+            <article class="feature-card group">
+
+                <div class="flex items-center gap-4">
+
+                    <div class="icon-brown">
+
+                        🏢
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-3xl font-bold">
+
+                            Business Banking
+
+                        </h3>
+
+                        <p class="text-gray-600 dark:text-gray-300">
+
+                            Powerful tools to help businesses grow.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 mt-10">
+
+                    <span class="service-pill">🏦 Business Account</span>
+
+                    <span class="service-pill">🖥 POS Solutions</span>
+
+                    <span class="service-pill">💳 Merchant Services</span>
+
+                    <span class="service-pill">👥 Payroll</span>
+
+                    <span class="service-pill">📤 Bulk Payments</span>
+
+                    <span class="service-pill">📊 Business Reports</span>
+
+                </div>
+
+                <a href="#business"
+                   class="inline-flex items-center mt-8 font-semibold text-[#D4AF37]">
+
+                    Explore Business →
+
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     EVERYDAY BANKING
+     ----------------------------------------------------------
+     Purpose:
+     Highlight the financial services customers use most often.
+=========================================================== -->
+
+<section id="daily-banking" class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- Section Header -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+                Everyday Banking
+            </span>
+
+            <h2 class="section-title mt-6">
+                Banking That Fits
+                <span class="text-[#D4AF37]">
+                    Into Everyday Life.
+                </span>
+            </h2>
+
+            <p class="section-text">
+                Manage your daily finances with secure, reliable
+                and fast digital banking services—available
+                whenever you need them.
+            </p>
+
+        </div>
+
+        <!-- Service Cards -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+
+            <!-- Instant Transfers -->
+
+            <article class="service-card">
+
+                <div class="service-icon">💸</div>
+
+                <h3 class="service-title">
+                    Instant Transfers
+                </h3>
+
+                <p class="service-description">
+                    Send money securely to any bank in Nigeria
+                    within seconds.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Airtime -->
+
+            <article class="service-card">
+
+                <div class="service-icon">📱</div>
+
+                <h3 class="service-title">
+                    Airtime Recharge
+                </h3>
+
+                <p class="service-description">
+                    Top up your mobile line anytime with quick,
+                    secure airtime purchases.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Data -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🌐</div>
+
+                <h3 class="service-title">
+                    Buy Data
+                </h3>
+
+                <p class="service-description">
+                    Purchase affordable data bundles from leading
+                    mobile networks instantly.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Electricity -->
+
+            <article class="service-card">
+
+                <div class="service-icon">💡</div>
+
+                <h3 class="service-title">
+                    Electricity Bills
+                </h3>
+
+                <p class="service-description">
+                    Pay electricity bills quickly and receive
+                    your token without delays.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Cable TV -->
+
+            <article class="service-card">
+
+                <div class="service-icon">📺</div>
+
+                <h3 class="service-title">
+                    Cable TV
+                </h3>
+
+                <p class="service-description">
+                    Renew subscriptions for your favourite TV
+                    providers in minutes.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Betting Wallet -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🎯</div>
+
+                <h3 class="service-title">
+                    Betting Wallet
+                </h3>
+
+                <p class="service-description">
+                    Fund supported betting wallets securely
+                    without switching apps.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- QR Payments -->
+
+            <article class="service-card">
+
+                <div class="service-icon">📷</div>
+
+                <h3 class="service-title">
+                    Scan & Pay
+                </h3>
+
+                <p class="service-description">
+                    Make fast, contactless payments by scanning
+                    merchant QR codes.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+            <!-- Bills -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🧾</div>
+
+                <h3 class="service-title">
+                    Bill Payments
+                </h3>
+
+                <p class="service-description">
+                    Pay utility bills and other essential
+                    services from one place.
+                </p>
+
+                <a href="#" class="service-link">
+                    Learn More →
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- Bottom Highlight -->
+
+        <div class="mt-20 bg-[#4E342E] rounded-4xl p-10 lg:p-14 text-white">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Fast. Secure. Reliable.
+
+                    </span>
+
+                    <h3 class="text-4xl font-bold mt-6">
+
+                        Your Everyday Banking,
+                        Reimagined.
+
+                    </h3>
+
+                    <p class="mt-6 text-gray-200 leading-8">
+
+                        Whether you're paying bills, sending money,
+                        buying airtime or managing daily expenses,
+                        M-RICH makes every transaction simple,
+                        secure and available 24 hours a day.
+
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-6">
+
+                    <div class="stats-card">
+
+                        <h4>24/7</h4>
+
+                        <p>Always Available</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>Fast</h4>
+
+                        <p>Instant Processing</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>Secure</h4>
+
+                        <p>Protected Transactions</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>Easy</h4>
+
+                        <p>User-Friendly Experience</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     SAVE, INVEST & GROW
+     ----------------------------------------------------------
+     Purpose:
+     Showcase savings and investment solutions that help
+     customers achieve their financial goals.
+=========================================================== -->
+
+<section id="savings" class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Save, Invest & Grow
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Every Dream Begins
+
+                <span class="text-[#D4AF37]">
+
+                    With One Deposit.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Whether you're saving for tomorrow, preparing for
+                your children's future or investing for long-term
+                growth, M-RICH provides flexible solutions that
+                help you build financial confidence.
+
+            </p>
+
+        </div>
+
+        <!-- Savings Cards -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Regular Savings -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    💰
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Regular Savings
+
+                </h3>
+
+                <p class="service-description">
+
+                    Build healthy saving habits with a flexible
+                    account designed for your everyday goals.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Target Savings -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    🎯
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Goal Savings
+
+                </h3>
+
+                <p class="service-description">
+
+                    Create dedicated savings plans for school
+                    fees, weddings, travel or your next big
+                    milestone.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Fixed Investment -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    📈
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Fixed Investment
+
+                </h3>
+
+                <p class="service-description">
+
+                    Grow your money over time with investment
+                    options designed for steady returns.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Children's Savings -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    👶
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Children's Savings
+
+                </h3>
+
+                <p class="service-description">
+
+                    Start building a brighter financial future
+                    for your children with dedicated savings
+                    plans.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Emergency Fund -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    🛡️
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Emergency Fund
+
+                </h3>
+
+                <p class="service-description">
+
+                    Prepare for unexpected expenses with a
+                    savings plan that helps you stay financially
+                    resilient.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Investment Plans -->
+
+            <article class="service-card">
+
+                <div class="service-icon">
+
+                    🚀
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Investment Opportunities
+
+                </h3>
+
+                <p class="service-description">
+
+                    Explore investment products designed to help
+                    you build wealth with confidence.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- Inspirational Banner -->
+
+        <div class="mt-20 bg-linear-to-r from-[#4E342E] to-[#6D4C41] rounded-4xl p-10 lg:p-14 text-center text-white">
+
+            <h3 class="text-3xl lg:text-4xl font-bold">
+
+                Small Deposits.
+                Big Possibilities.
+
+            </h3>
+
+            <p class="mt-6 text-lg leading-8 max-w-3xl mx-auto text-gray-200">
+
+                Every financial journey starts with a single
+                step. Consistent saving and thoughtful investing
+                today can create opportunities for tomorrow.
+
+            </p>
+
+            <div class="mt-10">
+
+                <a href="register.html" class="btn-primary">
+
+                    Start Saving Today
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     BORROW WITH CONFIDENCE
+     ----------------------------------------------------------
+     Purpose:
+     Showcase M-RICH lending solutions while promoting
+     responsible borrowing and financial growth.
+=========================================================== -->
+
+<section id="loans" class="py-24 bg-[#F8F5EF] dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Borrow With Confidence
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Financing Your Goals,
+
+                <span class="text-[#D4AF37]">
+
+                    Supporting Your Growth.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Whether you're investing in your education,
+                expanding a business or handling an unexpected
+                expense, M-RICH provides lending solutions that
+                are designed to help you move forward responsibly.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Loan Products
+        =========================================== -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Personal Loan -->
+
+            <article class="service-card">
+
+                <div class="service-icon">👤</div>
+
+                <h3 class="service-title">
+
+                    Personal Loan
+
+                </h3>
+
+                <p class="service-description">
+
+                    Flexible financing for important life events,
+                    planned expenses and personal financial goals.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Business Loan -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🏢</div>
+
+                <h3 class="service-title">
+
+                    Business Loan
+
+                </h3>
+
+                <p class="service-description">
+
+                    Access capital to purchase inventory,
+                    expand operations or invest in business
+                    opportunities.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Salary Advance -->
+
+            <article class="service-card">
+
+                <div class="service-icon">💼</div>
+
+                <h3 class="service-title">
+
+                    Salary Advance
+
+                </h3>
+
+                <p class="service-description">
+
+                    Short-term financing designed to help bridge
+                    temporary cash-flow needs before payday.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- School Fees Loan -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🎓</div>
+
+                <h3 class="service-title">
+
+                    School Fees Loan
+
+                </h3>
+
+                <p class="service-description">
+
+                    Support educational goals with financing that
+                    helps families manage tuition expenses.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Asset Finance -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🚗</div>
+
+                <h3 class="service-title">
+
+                    Asset Finance
+
+                </h3>
+
+                <p class="service-description">
+
+                    Finance productive assets that help improve
+                    your personal or business productivity.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Emergency Loan -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🛡️</div>
+
+                <h3 class="service-title">
+
+                    Emergency Loan
+
+                </h3>
+
+                <p class="service-description">
+
+                    Financial support for unexpected situations,
+                    subject to eligibility and responsible lending
+                    assessments.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- ==========================================
+             How It Works
+        =========================================== -->
+
+        <div class="mt-24">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    How Our Loan Process Works
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    A straightforward process designed for
+                    transparency and efficiency.
+
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-14">
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">📝</div>
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Apply
+
+                    </h4>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+
+                        Complete your loan application online.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">🔍</div>
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Review
+
+                    </h4>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+
+                        We assess your application and supporting information.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">✅</div>
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Approval
+
+                    </h4>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+
+                        Eligible applications receive a lending decision.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">💳</div>
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Disbursement
+
+                    </h4>
+
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+
+                        Funds are released after all approval requirements are met.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Responsible Borrowing
+        =========================================== -->
+
+        <div class="mt-24 bg-[#4E342E] rounded-4xl p-10 lg:p-14 text-white text-center">
+
+            <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                Responsible Lending
+
+            </span>
+
+            <h3 class="text-4xl font-bold mt-6">
+
+                Borrow for Progress,
+
+                <span class="text-[#D4AF37]">
+
+                    Repay with Confidence.
+
+                </span>
+
+            </h3>
+
+            <p class="mt-8 max-w-3xl mx-auto text-lg leading-8 text-gray-200">
+
+                We encourage customers to borrow responsibly.
+                Every loan application is assessed to help ensure
+                that the financing provided is appropriate,
+                affordable and supports long-term financial
+                wellbeing.
+
+            </p>
+
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-5">
+
+                <a href="#" class="btn-primary">
+
+                    Apply for a Loan
+
+                </a>
+
+                <a href="#" class="btn-secondary">
+
+                    Check Eligibility
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     BUSINESS BANKING
+     ----------------------------------------------------------
+     Purpose:
+     Showcase business-focused financial products and
+     digital tools for entrepreneurs and organizations.
+=========================================================== -->
+
+<section id="business" class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+                Business Banking
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Powering Businesses.
+
+                <span class="text-[#D4AF37]">
+                    Fueling Growth.
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                From startups to established businesses,
+                M-RICH provides modern banking solutions that
+                simplify operations and support sustainable
+                business growth.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Business Service Cards
+        =========================================== -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Business Account -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🏢</div>
+
+                <h3 class="service-title">
+                    Business Account
+                </h3>
+
+                <p class="service-description">
+
+                    Separate your business finances with an
+                    account built for professional money
+                    management.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- POS -->
+
+            <article class="service-card">
+
+                <div class="service-icon">💳</div>
+
+                <h3 class="service-title">
+                    POS Solutions
+                </h3>
+
+                <p class="service-description">
+
+                    Accept customer payments securely through
+                    reliable point-of-sale terminals.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Merchant -->
+
+            <article class="service-card">
+
+                <div class="service-icon">🛍️</div>
+
+                <h3 class="service-title">
+                    Merchant Payments
+                </h3>
+
+                <p class="service-description">
+
+                    Collect payments through multiple digital
+                    channels while providing customers with a
+                    seamless checkout experience.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Payroll -->
+
+            <article class="service-card">
+
+                <div class="service-icon">👥</div>
+
+                <h3 class="service-title">
+                    Payroll Management
+                </h3>
+
+                <p class="service-description">
+
+                    Pay employees accurately and on time with
+                    automated salary processing tools.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Bulk Payments -->
+
+            <article class="service-card">
+
+                <div class="service-icon">📤</div>
+
+                <h3 class="service-title">
+                    Bulk Payments
+                </h3>
+
+                <p class="service-description">
+
+                    Process multiple payments efficiently for
+                    suppliers, staff and business partners.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+            <!-- Reports -->
+
+            <article class="service-card">
+
+                <div class="service-icon">📊</div>
+
+                <h3 class="service-title">
+                    Business Insights
+                </h3>
+
+                <p class="service-description">
+
+                    Track transactions and monitor business
+                    performance with clear financial reports.
+
+                </p>
+
+                <a href="#" class="service-link">
+
+                    Learn More →
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- ==========================================
+             CTA Banner
+        =========================================== -->
+
+        <div class="mt-20 bg-[#4E342E] rounded-4xl p-10 lg:p-14 text-white">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Business Solutions
+
+                    </span>
+
+                    <h3 class="text-4xl font-bold mt-6">
+
+                        Focus On Growing
+                        Your Business.
+
+                    </h3>
+
+                    <p class="mt-6 text-gray-200 leading-8">
+
+                        Let M-RICH handle your financial
+                        operations while you concentrate on
+                        serving customers, expanding your
+                        business and achieving your goals.
+
+                    </p>
+
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-5 lg:justify-end">
+
+                    <a href="register.html"
+                       class="btn-primary">
+
+                        Open Business Account
+
+                    </a>
+
+                    <a href="#"
+                       class="btn-secondary">
+
+                        Talk To A Business Advisor
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     DIGITAL BANKING EXPERIENCE
+     ----------------------------------------------------------
+     Purpose:
+     Showcase M-RICH's technology, security and digital-first
+     banking experience.
+=========================================================== -->
+
+<section id="digital-banking" class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Digital Banking Experience
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Bank Smarter.
+
+                <span class="text-[#D4AF37]">
+
+                    Live Better.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Experience modern banking designed for speed,
+                convenience and security—wherever life takes you.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Main Grid
+        =========================================== -->
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center mt-20">
+
+            <!-- LEFT COLUMN -->
+
+            <div>
+
+                <h3 class="text-3xl font-bold">
+
+                    Smart Banking Features
+
+                </h3>
+
+                <div class="grid sm:grid-cols-2 gap-6 mt-8">
+
+                    <div class="feature-card">
+                        <div class="service-icon">🌙</div>
+                        <h4 class="service-title">Dark & Light Mode</h4>
+                        <p class="service-description">
+                            Choose the theme that matches your style and environment.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="service-icon">🔔</div>
+                        <h4 class="service-title">Instant Alerts</h4>
+                        <p class="service-description">
+                            Receive real-time notifications for every transaction.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="service-icon">👆</div>
+                        <h4 class="service-title">Biometric Login</h4>
+                        <p class="service-description">
+                            Sign in securely using your fingerprint or Face ID.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="service-icon">💳</div>
+                        <h4 class="service-title">Virtual Cards</h4>
+                        <p class="service-description">
+                            Shop online securely without exposing your physical card.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="service-icon">📷</div>
+                        <h4 class="service-title">QR Payments</h4>
+                        <p class="service-description">
+                            Scan merchant QR codes for quick and contactless payments.
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="service-icon">📜</div>
+                        <h4 class="service-title">Transaction History</h4>
+                        <p class="service-description">
+                            Easily review your account activity anytime.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+
+            <div class="relative">
+
+                <!-- Phone Mockup -->
+
+                <div class="bg-gray-900 rounded-[3rem] p-5 max-w-sm mx-auto shadow-2xl">
+
+                    <div class="bg-white rounded-[2.5rem] p-8">
+
+                        <div class="bg-[#4E342E] rounded-3xl p-6 text-white">
+
+                            <p class="text-sm">
+
+                                Available Balance
+
+                            </p>
+
+                            <h2 class="text-4xl font-bold mt-3">
+
+                                ₦••••••
+
+                            </h2>
+
+                        </div>
+
+                        <div class="mt-8">
+
+                            <h4 class="font-bold text-xl">
+
+                                Recent Activity
+
+                            </h4>
+
+                            <div class="space-y-4 mt-6">
+
+                                <div class="flex justify-between">
+
+                                    <span>Transfer</span>
+
+                                    <span class="text-green-600">✓</span>
+
+                                </div>
+
+                                <div class="flex justify-between">
+
+                                    <span>Airtime</span>
+
+                                    <span class="text-green-600">✓</span>
+
+                                </div>
+
+                                <div class="flex justify-between">
+
+                                    <span>Loan</span>
+
+                                    <span class="text-green-600">✓</span>
+
+                                </div>
+
+                                <div class="flex justify-between">
+
+                                    <span>Savings</span>
+
+                                    <span class="text-green-600">✓</span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating Security Card -->
+
+                <div class="absolute -left-6 top-12 bg-white dark:bg-gray-800 shadow-xl rounded-2xl p-5">
+
+                    <h4 class="font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                        🔒 Secure Login
+
+                    </h4>
+
+                    <p class="text-sm text-gray-500 mt-2">
+
+                        Multi-layer account protection.
+
+                    </p>
+
+                </div>
+
+                <!-- Floating Status Card -->
+
+                <div class="absolute -right-6 bottom-16 bg-[#D4AF37] rounded-2xl shadow-xl p-5">
+
+                    <h4 class="font-bold text-[#4E342E]">
+
+                        24/7 Banking
+
+                    </h4>
+
+                    <p class="text-sm mt-2">
+
+                        Always available.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Security Features
+        =========================================== -->
+
+        <div class="mt-24">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    Built Around Your Security
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Every transaction is protected using modern
+                    banking security practices.
+
+                </p>
+
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">🛡️</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        Data Encryption
+
+                    </h4>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">📱</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        OTP Verification
+
+                    </h4>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">🚨</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        Fraud Monitoring
+
+                    </h4>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">💻</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        Device Management
+
+                    </h4>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">🔐</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        Secure Authentication
+
+                    </h4>
+
+                </div>
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">🕒</div>
+
+                    <h4 class="mt-5 font-bold text-xl">
+
+                        24/7 System Monitoring
+
+                    </h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     WHY CHOOSE M-RICH
+     ----------------------------------------------------------
+     Purpose:
+     Reinforce trust by highlighting what makes M-RICH
+     different and why customers should bank with us.
+=========================================================== -->
+
+<section id="why-m-rich" class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Why Choose M-RICH
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                More Than A Bank.
+
+                <span class="text-[#D4AF37]">
+
+                    A Financial Partner.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                At M-RICH, we believe banking should be simple,
+                secure and accessible to everyone. Every product,
+                every service and every innovation is designed
+                to help individuals, families and businesses
+                achieve their financial goals.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Feature Cards
+        =========================================== -->
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Card 1 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    🤝
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Banking For Everyone
+
+                </h3>
+
+                <p class="service-description">
+
+                    Inclusive financial services designed for
+                    students, salary earners, entrepreneurs,
+                    families and growing businesses.
+
+                </p>
+
+            </article>
+
+            <!-- Card 2 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    ⚡
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Fast & Reliable
+
+                </h3>
+
+                <p class="service-description">
+
+                    Enjoy quick transactions, seamless payments
+                    and dependable digital banking whenever you
+                    need it.
+
+                </p>
+
+            </article>
+
+            <!-- Card 3 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    🔒
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Security First
+
+                </h3>
+
+                <p class="service-description">
+
+                    Your money and personal information are
+                    protected using modern security measures and
+                    responsible banking practices.
+
+                </p>
+
+            </article>
+
+            <!-- Card 4 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    📱
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Digital-First Experience
+
+                </h3>
+
+                <p class="service-description">
+
+                    Manage your finances anytime and anywhere
+                    using intuitive digital banking tools.
+
+                </p>
+
+            </article>
+
+            <!-- Card 5 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    💬
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Customer-Centered Support
+
+                </h3>
+
+                <p class="service-description">
+
+                    We're committed to providing responsive
+                    support and guidance whenever you need
+                    assistance.
+
+                </p>
+
+            </article>
+
+            <!-- Card 6 -->
+
+            <article class="feature-card">
+
+                <div class="service-icon">
+
+                    🌱
+
+                </div>
+
+                <h3 class="service-title">
+
+                    Built For Growth
+
+                </h3>
+
+                <p class="service-description">
+
+                    From your first savings account to expanding
+                    your business, M-RICH grows alongside your
+                    financial journey.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <!-- ==========================================
+             Brand Statement
+        =========================================== -->
+
+        <div class="mt-24 bg-linear-to-r from-[#4E342E] to-[#6D4C41] rounded-4xl p-10 lg:p-14 text-white">
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+                <!-- Left -->
+
+                <div>
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Our Promise
+
+                    </span>
+
+                    <h3 class="text-4xl lg:text-5xl font-bold mt-6 leading-tight">
+
+                        We're Building More Than Banking.
+
+                    </h3>
+
+                    <p class="mt-6 text-lg leading-8 text-gray-200">
+
+                        We're building opportunities, supporting
+                        ambitions and helping people move closer
+                        to the future they envision. Every
+                        interaction with M-RICH is guided by
+                        integrity, innovation and a commitment to
+                        helping our customers succeed.
+
+                    </p>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="grid grid-cols-2 gap-6">
+
+                    <div class="stats-card">
+
+                        <h4>24/7</h4>
+
+                        <p>Digital Banking</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>100%</h4>
+
+                        <p>Customer Focus</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>Secure</h4>
+
+                        <p>Every Transaction</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>One Goal</h4>
+
+                        <p>Helping Every Dream Grow</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FINAL CALL TO ACTION
+     ----------------------------------------------------------
+     Purpose:
+     Encourage visitors to download the app, open an account,
+     or contact M-RICH.
+=========================================================== -->
+
+<section id="download-app" class="py-24 bg-linear-to-br from-[#4E342E] to-[#6D4C41] text-white">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                Join M-RICH Today
+
+            </span>
+
+            <h2 class="text-5xl font-bold mt-8">
+
+                Your Financial Journey
+
+                <span class="text-[#D4AF37]">
+
+                    Starts Here.
+
+                </span>
+
+            </h2>
+
+            <p class="mt-8 text-lg text-gray-200 leading-8">
+
+                Open an account in minutes, manage your finances
+                from anywhere and enjoy modern banking designed
+                around your everyday needs.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Main CTA Grid
+        =========================================== -->
+
+        <div class="grid lg:grid-cols-2 gap-16 mt-20 items-center">
+
+            <!-- LEFT COLUMN -->
+
+            <div>
+
+                <h3 class="text-3xl font-bold">
+
+                    Download the M-RICH App
+
+                </h3>
+
+                <p class="mt-6 text-gray-200 leading-8">
+
+                    Bank anytime, anywhere. Send money,
+                    save, invest, pay bills and manage your
+                    finances from your mobile device.
+
+                </p>
+
+                <!-- Download Buttons -->
+
+                <div class="flex flex-col sm:flex-row gap-5 mt-10">
+
+                    <a href="#"
+                       class="btn-primary">
+
+                        Google Play
+
+                    </a>
+
+                    <a href="#"
+                       class="btn-secondary">
+
+                        App Store
+
+                    </a>
+
+                </div>
+
+                <!-- Trust Indicators -->
+
+                <div class="grid grid-cols-2 gap-6 mt-12">
+
+                    <div class="stats-card">
+
+                        <h4>🔒 Secure</h4>
+
+                        <p>Protected Banking</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>⚡ Fast</h4>
+
+                        <p>Instant Transactions</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>🌍 24/7</h4>
+
+                        <p>Always Available</p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4>🤝 Trusted</h4>
+
+                        <p>Built for Everyone</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+
+            <div class="bg-white rounded-4xl p-10 text-center text-gray-900 shadow-2xl">
+
+                <h3 class="text-3xl font-bold text-[#4E342E]">
+
+                    Scan to Download
+
+                </h3>
+
+                <p class="mt-4 text-gray-600">
+
+                    QR Code Placeholder
+
+                </p>
+
+                <!-- QR Placeholder -->
+
+                <div class="w-56 h-56 mx-auto mt-10 rounded-2xl border-4 border-dashed border-[#D4AF37] flex items-center justify-center">
+
+                    QR CODE
+
+                </div>
+
+                <div class="mt-10 space-y-4">
+
+                    <p>
+
+                        📧 support@mrichbank.com
+
+                    </p>
+
+                    <p>
+
+                        📞 +234 XXX XXX XXXX
+
+                    </p>
+
+                    <p>
+
+                        💬 Live Chat (Coming Soon)
+
+                    </p>
+
+                </div>
+
+                <div class="flex flex-col gap-4 mt-10">
+
+                    <a href="register.html"
+                       class="btn-primary">
+
+                        Open an Account
+
+                    </a>
+
+                    <a href="login.html"
+                       class="btn-secondary">
+
+                        Login to Banking
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Closing Statement
+        =========================================== -->
+
+        <div class="mt-24 text-center">
+
+            <h3 class="text-3xl font-bold">
+
+                M-RICH
+
+            </h3>
+
+            <p class="mt-6 text-xl text-[#D4AF37] font-semibold">
+
+                Helping Every Dream Grow.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FOOTER
+     ----------------------------------------------------------
+     Purpose:
+     Reusable footer for all public pages of the
+     M-RICH website.
+=========================================================== -->
+
+<footer class="bg-[#2D1F1A] text-gray-300">
+
+    <div class="container-custom py-20">
+
+        <!-- ==========================================
+             Main Footer Grid
+        =========================================== -->
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
+
+            <!-- Brand -->
+
+            <div class="lg:col-span-2">
+
+                <a href="index.html" class="flex items-center gap-3">
+
+                    <img
+                        src="./assets/icons/logo.svg"
+                        alt="M-RICH Logo"
+                        class="w-14 h-14">
+
+                    <div>
+
+                        <h2 class="text-3xl font-bold text-[#D4AF37]">
+
+                            M-RICH
+
+                        </h2>
+
+                        <p class="text-sm text-gray-400">
+
+                            Helping Every Dream Grow
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <p class="mt-6 leading-8">
+
+                    M-RICH Microfinance Bank provides secure,
+                    accessible and innovative financial solutions
+                    for individuals, families, entrepreneurs and
+                    businesses. Our mission is to make modern
+                    banking simple, inclusive and empowering.
+
+                </p>
+
+                <!-- Contact -->
+
+                <div class="mt-8 space-y-3">
+
+                    <p>📧 support@mrichbank.com</p>
+
+                    <p>📞 +234 XXX XXX XXXX</p>
+
+                    <p>📍 Head Office: [Office Address]</p>
+
+                </div>
+
+            </div>
+
+            <!-- Company -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Company
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="about.html" class="footer-link">About Us</a></li>
+
+                    <li><a href="services.html" class="footer-link">Services</a></li>
+
+                    <li><a href="#" class="footer-link">Careers</a></li>
+
+                    <li><a href="#" class="footer-link">News & Blog</a></li>
+
+                    <li><a href="#" class="footer-link">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Banking -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Banking
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="#" class="footer-link">Personal Banking</a></li>
+
+                    <li><a href="#" class="footer-link">Business Banking</a></li>
+
+                    <li><a href="#" class="footer-link">Savings</a></li>
+
+                    <li><a href="#" class="footer-link">Loans</a></li>
+
+                    <li><a href="#" class="footer-link">Investments</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Support -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Support
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="#" class="footer-link">Help Centre</a></li>
+
+                    <li><a href="#" class="footer-link">FAQs</a></li>
+
+                    <li><a href="#" class="footer-link">Security</a></li>
+
+                    <li><a href="#" class="footer-link">Privacy Policy</a></li>
+
+                    <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Newsletter
+        =========================================== -->
+
+        <div class="mt-16 border-t border-gray-700 pt-12">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <h3 class="text-2xl font-bold text-white">
+
+                        Stay Updated
+
+                    </h3>
+
+                    <p class="mt-4">
+
+                        Subscribe to receive product updates,
+                        financial tips and M-RICH news.
+
+                    </p>
+
+                </div>
+
+                <form class="flex flex-col sm:flex-row gap-4">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="flex-1 rounded-xl px-5 py-4 bg-gray-800 border border-gray-700 text-white outline-none focus:border-[#D4AF37]">
+
+                    <button
+                        type="submit"
+                        class="btn-primary">
+
+                        Subscribe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Bottom Footer
+        =========================================== -->
+
+        <div class="mt-16 border-t border-gray-700 pt-8">
+
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <div>
+
+                    <p>
+
+                        © 2026 M-RICH Microfinance Bank.
+                        All Rights Reserved.
+
+                    </p>
+
+                </div>
+
+                <div class="flex gap-6">
+
+                    <a href="#" class="footer-link">Facebook</a>
+
+                    <a href="#" class="footer-link">Instagram</a>
+
+                    <a href="#" class="footer-link">LinkedIn</a>
+
+                    <a href="#" class="footer-link">X</a>
+
+                    <a href="#" class="footer-link">YouTube</a>
+
+                </div>
+
+            </div>
+
+            <!-- Regulatory Notice -->
+
+            <div class="mt-8 text-center text-sm text-gray-500 leading-7">
+
+                <p>
+
+                    M-RICH Microfinance Bank is committed to
+                    responsible banking, customer protection and
+                    regulatory compliance.
+
+                </p>
+
+                <p class="mt-3">
+
+                    Regulatory licence numbers, NDIC membership
+                    details and other statutory disclosures will
+                    be displayed here once available.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Close Main -->
+</main>
+
+</body>
+</html>

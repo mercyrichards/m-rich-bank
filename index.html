@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- ===========================================================
+         M-RICH MICROFINANCE BANK
+         Landing Page
+         Version: 1.0
+         Author: M-RICH Development Team
+         Built with:
+         - HTML5
+         - Tailwind CSS
+         Mobile First Design
+    ============================================================ -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="M-RICH Microfinance Bank - Banking for Everyone. Transfer money, apply for loans, buy airtime, pay bills and manage your 
+        finances securely.">
+
+    <meta
+        name="keywords"
+        content="Bank, Fintech, Loan, Airtime, Finance, Savings, Nigeria, Banking">
+
+    <title>M-RICH | Banking for Everyone</title>
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind Output CSS -->
+
+    <link
+        rel="stylesheet"
+        href="./css/output.css">
+
+</head>
+
+<body
+    class="bg-[#FFFDF8] text-gray-800 font-['Inter'] dark:bg-gray-900 dark:text-white transition duration-300">
+
+<!-- ===========================================================
+     NAVIGATION STARTS HERE
+=========================================================== -->
+
+<header
+class="sticky top-0 z-50 bg-white/80 backdrop-blur-lg dark:bg-gray-900/90 border-b border-gray-200 dark:border-gray-800">
+
+<nav
+class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+
+<!-- ===========================
+     LOGO
+============================ -->
+
+<a
+href="index.html"
+class="flex items-center gap-3">
+
+<!-- Logo Container -->
+
+<div
+class="w-12 h-12 rounded-full bg-[#4E342E] flex items-center justify-center shadow-lg">
+
+<!-- SVG Logo -->
+
+<svg
+width="30"
+height="30"
+viewBox="0 0 100 100"
+fill="none"
+xmlns="http://www.w3.org/2000/svg">
+
+<path
+d="M50 12L80 85H68L60 66H40L32 85H20L50 12Z"
+fill="#D4AF37"/>
+
+<path
+d="M50 35L58 56H42L50 35Z"
+fill="#4E342E"/>
+
+</svg>
+
+</div>
+
+<!-- Company Name -->
+
+<div>
+
+<h1
+class="font-['Poppins'] text-xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+M-RICH
+
+</h1>
+
+<p
+class="text-xs text-gray-500">
+
+Banking for Everyone
+
+</p>
+
+</div>
+
+</a>
+
+<!-- ===========================
+Desktop Menu
+Hidden on Mobile
+============================ -->
+
+<ul
+class="hidden lg:flex items-center gap-8 font-medium">
+
+<li>
+
+<a
+href="index.html"
+class="hover:text-[#D4AF37] transition">
+
+Home
+
+</a>
+
+</li>
+
+<li>
+
+<a
+href="about.html"
+class="hover:text-[#D4AF37] transition">
+
+About
+
+</a>
+
+</li>
+
+<li>
+
+<a
+href="services.html"
+class="hover:text-[#D4AF37] transition">
+
+Services
+
+</a>
+
+</li>
+
+<li>
+
+<a
+href="loans.html"
+class="hover:text-[#D4AF37] transition">
+
+Loans
+
+</a>
+
+</li>
+
+<li>
+
+<a
+href="support.html"
+class="hover:text-[#D4AF37] transition">
+
+Support
+
+</a>
+
+</li>
+
+</ul>
+
+<!-- ===========================
+RIGHT SIDE BUTTONS
+============================ -->
+
+<div
+class="hidden lg:flex items-center gap-4">
+
+<!-- Theme Toggle -->
+
+<button
+id="theme-toggle"
+class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center hover:scale-105 transition">
+
+🌙
+
+</button>
+
+<!-- Login -->
+
+<a
+href="login.html"
+class="px-5 py-2 rounded-full border border-[#4E342E] hover:bg-[#4E342E] hover:text-white transition">
+
+Login
+
+</a>
+
+<!-- Open Account -->
+
+<a
+href="register.html"
+class="px-6 py-2 rounded-full bg-[#D4AF37] text-[#4E342E] font-semibold hover:scale-105 transition shadow">
+
+Open Account
+
+</a>
+
+</div>
+
+<!-- ===========================
+MOBILE MENU BUTTON
+============================ -->
+
+<button
+
+id="menu-btn"
+
+class="lg:hidden">
+
+<svg
+
+xmlns="http://www.w3.org/2000/svg"
+
+fill="none"
+
+viewBox="0 0 24 24"
+
+stroke-width="1.5"
+
+stroke="currentColor"
+
+class="w-8 h-8">
+
+<path
+
+stroke-linecap="round"
+
+stroke-linejoin="round"
+
+d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+
+</svg>
+
+</button>
+
+</nav>
+
+<!-- ===========================================
+MOBILE NAVIGATION MENU
+Initially Hidden
+JavaScript will control this menu.
+=========================================== -->
+
+<div
+
+id="mobile-menu"
+
+class="hidden lg:hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700">
+
+<div class="flex flex-col px-6 py-5 gap-5">
+
+<a href="index.html">Home</a>
+
+<a href="about.html">About</a>
+
+<a href="services.html">Services</a>
+
+<a href="loans.html">Loans</a>
+
+<a href="support.html">Support</a>
+
+<hr class="dark:border-gray-700">
+
+<a
+href="login.html"
+class="text-center py-3 rounded-lg border">
+
+Login
+
+</a>
+
+<a
+href="register.html"
+class="text-center py-3 rounded-lg bg-[#D4AF37] text-[#4E342E] font-semibold">
+
+Open Account
+
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ===========================================================
+MAIN CONTENT STARTS HERE
+Every major section will be inside the <main> tag.
+=========================================================== -->
+
+<main>
+    <!-- ===========================================================
+     HERO SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Introduce visitors to M-RICH.
+     Display our value proposition.
+     Encourage users to open an account or apply for a loan.
+     Mobile-first responsive layout.
+=========================================================== -->
+
+<section
+    class="relative overflow-hidden">
+
+    <!-- Decorative Background -->
+    <div
+        class="absolute inset-0 bg-linear-to-br from-[#FFF8E7] via-white to-[#F6EFE4] dark:from-gray-900 dark:via-gray-900 dark:to-gray-800 -z-10">
+    </div>
+
+    <!-- Hero Container -->
+
+    <div
+        class="max-w-7xl mx-auto px-5 py-16 lg:py-24">
+
+        <!-- Responsive Grid -->
+
+        <div
+            class="grid lg:grid-cols-2 gap-14 items-center">
+
+            <!-- ===========================================
+                 LEFT SIDE
+            ============================================ -->
+
+            <div>
+
+                <!-- Small Badge -->
+
+                <span
+                    class="inline-flex items-center gap-2 bg-[#D4AF37]/20 text-[#4E342E] dark:text-[#D4AF37] px-4 py-2 rounded-full text-sm font-medium">
+
+                    💳 Trusted Digital Banking
+
+                </span>
+
+                <!-- Main Heading -->
+
+                <h1
+                    class="mt-6 font-['Poppins'] text-5xl lg:text-6xl font-extrabold leading-tight">
+
+                    Banking
+
+                    <span class="text-[#D4AF37]">
+
+                        Made Simple
+
+                    </span>
+
+                    <br>
+
+                    For Everyone.
+
+                </h1>
+
+                <!-- Supporting Text -->
+
+                <p
+                    class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300 max-w-xl">
+
+                    Welcome to <strong>M-RICH Microfinance Bank</strong>,
+                    where secure digital banking meets convenience.
+
+                    Send money instantly, pay bills,
+                    purchase airtime and data,
+                    apply for loans,
+                    grow your savings,
+                    and manage your finances—
+                    all from one beautifully designed platform.
+
+                </p>
+
+                <!-- Call To Action Buttons -->
+
+                <div
+                    class="mt-10 flex flex-col sm:flex-row gap-4">
+
+                    <!-- Open Account -->
+
+                    <a
+                        href="register.html"
+                        class="bg-[#4E342E] text-white px-8 py-4 rounded-full font-semibold text-center hover:bg-[#3a261f] transition duration-300 shadow-lg">
+
+                        Open an Account
+
+                    </a>
+
+                    <!-- Loan Button -->
+
+                    <a
+                        href="loans.html"
+                        class="border-2 border-[#D4AF37] text-[#4E342E] dark:text-white px-8 py-4 rounded-full font-semibold text-center hover:bg-[#D4AF37] hover:text-[#4E342E] transition duration-300">
+
+                        Apply for a Loan
+
+                    </a>
+
+                </div>
+
+                <!-- Trust Indicators -->
+
+                <div
+                    class="grid grid-cols-3 gap-6 mt-14">
+
+                    <!-- Customers -->
+
+                    <div>
+
+                        <h2
+                            class="text-3xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                            100K+
+
+                        </h2>
+
+                        <p
+                            class="text-sm text-gray-500">
+
+                            Happy Customers
+
+                        </p>
+
+                    </div>
+
+                    <!-- Transactions -->
+
+                    <div>
+
+                        <h2
+                            class="text-3xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                            ₦5B+
+
+                        </h2>
+
+                        <p
+                            class="text-sm text-gray-500">
+
+                            Transactions
+
+                        </p>
+
+                    </div>
+
+                    <!-- Banking -->
+
+                    <div>
+
+                        <h2
+                            class="text-3xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                            24/7
+
+                        </h2>
+
+                        <p
+                            class="text-sm text-gray-500">
+
+                            Banking Access
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===========================================
+                 RIGHT SIDE
+            ============================================ -->
+
+            <div
+                class="relative">
+
+                <!-- Decorative Circle -->
+
+                <div
+                    class="absolute w-72 h-72 bg-[#D4AF37]/20 rounded-full blur-3xl top-10 right-10 -z-10">
+                </div>
+
+                <!-- Hero Image -->
+
+                <img
+                    src="./assets/images/hero-image.png"
+                    alt="Customer using the M-RICH mobile banking application"
+                    class="w-full rounded-3xl shadow-2xl">
+
+                <!-- Floating Card -->
+
+                <div
+                    class="absolute bottom-6 left-4 bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-5 w-64">
+
+                    <p
+                        class="text-sm text-gray-500">
+
+                        Account Balance
+
+                    </p>
+
+                    <h3
+                        class="text-3xl font-bold mt-2 text-[#4E342E] dark:text-[#D4AF37]">
+
+                        ₦2,580,400
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-green-600 font-medium">
+
+                        ▲ +₦250,000 Today
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================================================
+     QUICK SERVICES SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Display M-RICH's most frequently used banking services.
+     This section is mobile-first and designed to encourage
+     users to quickly access core banking features.
+
+     NOTE:
+     These repeated utility classes will later become reusable
+     component classes inside input.css.
+=========================================================== -->
+
+<section class="py-20 bg-[#FFFDF8] dark:bg-gray-900">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <!-- ===============================
+             Section Heading
+        ================================ -->
+
+        <div class="text-center mb-14">
+
+            <span
+                class="inline-block px-4 py-2 rounded-full bg-[#D4AF37]/20 text-[#4E342E] dark:text-[#D4AF37] text-sm font-semibold">
+
+                Banking Services
+
+            </span>
+
+            <h2
+                class="mt-5 text-4xl font-['Poppins'] font-bold">
+
+                Everything You Need,
+
+                <span class="text-[#D4AF37]">
+
+                    All in One Place.
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-5 max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+
+                Manage your finances effortlessly with secure,
+                reliable and lightning-fast banking services.
+                Whether you're sending money, paying bills,
+                applying for loans or growing your savings,
+                M-RICH is built for everyone.
+
+            </p>
+
+        </div>
+
+        <!-- ===============================
+             Services Grid
+        ================================ -->
+
+        <div
+            class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+            <!-- ===============================
+                 Service Card 1
+            ================================ -->
+
+            <a href="transfer.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] text-white flex items-center justify-center text-3xl">
+
+                    💸
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Transfer
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Send money instantly to any bank.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 2 -->
+
+            <a href="airtime.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    📱
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Airtime
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Recharge any mobile network instantly.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 3 -->
+
+            <a href="data.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] text-white flex items-center justify-center text-3xl">
+
+                    📶
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Data
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Affordable data bundles in seconds.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 4 -->
+
+            <a href="cable-tv.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    📺
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Cable TV
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Renew your TV subscription easily.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 5 -->
+
+            <a href="electricity.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] text-white flex items-center justify-center text-3xl">
+
+                    ⚡
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Electricity
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Buy prepaid electricity tokens anytime.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 6 -->
+
+            <a href="loans.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    💰
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Loans
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Apply and receive funds quickly.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 7 -->
+
+            <a href="betting.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] text-white flex items-center justify-center text-3xl">
+
+                    🎮
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Betting
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Fund your betting wallet securely.
+
+                </p>
+
+            </a>
+
+            <!-- Service Card 8 -->
+
+            <a href="savings.html"
+                class="group bg-white dark:bg-gray-800 rounded-3xl p-6 shadow-md hover:shadow-2xl hover:-translate-y-2 transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    🏦
+
+                </div>
+
+                <h3
+                    class="mt-6 font-semibold text-lg">
+
+                    Savings
+
+                </h3>
+
+                <p
+                    class="mt-2 text-sm text-gray-500">
+
+                    Save consistently and achieve your goals.
+
+                </p>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===========================================================
+     WHY CHOOSE M-RICH
+     -----------------------------------------------------------
+     Purpose:
+     Build trust and communicate M-RICH's key value
+     propositions through customer-focused benefit cards.
+
+     Future Improvement:
+     Repeated card styles will be extracted into reusable
+     component classes in input.css.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <!-- Section Header -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span
+                class="inline-block px-5 py-2 rounded-full bg-[#D4AF37]/20 text-[#4E342E] dark:text-[#D4AF37] text-sm font-semibold">
+
+                Why Choose M-RICH
+
+            </span>
+
+            <h2
+                class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold leading-tight">
+
+                More Than Banking.
+
+                <span class="text-[#D4AF37]">
+
+                    A Financial Partner
+
+                </span>
+
+                You Can Trust.
+
+            </h2>
+
+            <p
+                class="mt-6 text-lg text-gray-600 dark:text-gray-300">
+
+                At M-RICH, we combine modern technology,
+                secure banking, and exceptional customer care
+                to help individuals, families, and businesses
+                achieve financial confidence every day.
+
+            </p>
+
+        </div>
+
+        <!-- Feature Cards -->
+
+        <div
+            class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Card 1 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] flex items-center justify-center text-white text-3xl">
+
+                    🔒
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Secure Banking
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Your money and personal information are protected
+                    with advanced security measures, giving you peace
+                    of mind every time you bank.
+
+                </p>
+
+            </article>
+
+            <!-- Card 2 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    ⚡
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Fast & Reliable
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Complete transfers, bill payments, airtime
+                    purchases, and other transactions quickly
+                    with a platform designed for speed.
+
+                </p>
+
+            </article>
+
+            <!-- Card 3 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] flex items-center justify-center text-white text-3xl">
+
+                    💡
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Smart Financial Solutions
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    From flexible savings plans to accessible loans,
+                    M-RICH provides tools that help you manage,
+                    grow, and achieve your financial goals.
+
+                </p>
+
+            </article>
+
+            <!-- Card 4 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    🌍
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Banking for Everyone
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Whether you're a student, entrepreneur,
+                    salary earner, or business owner,
+                    M-RICH is designed to meet your financial needs.
+
+                </p>
+
+            </article>
+
+            <!-- Card 5 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] flex items-center justify-center text-white text-3xl">
+
+                    🤝
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Customer First
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    We believe great banking starts with listening.
+                    Our support team is committed to helping you
+                    whenever you need assistance.
+
+                </p>
+
+            </article>
+
+            <!-- Card 6 -->
+
+            <article
+                class="bg-[#FFFDF8] dark:bg-gray-900 rounded-3xl p-8 shadow-md hover:shadow-xl transition duration-300">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    📈
+
+                </div>
+
+                <h3
+                    class="mt-6 text-2xl font-semibold">
+
+                    Built for Growth
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Whether you're saving for the future,
+                    expanding a business, or investing in your dreams,
+                    M-RICH grows with you every step of the way.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     BANKING FEATURES
+     -----------------------------------------------------------
+     Purpose:
+     Showcase the broader M-RICH financial ecosystem.
+     These features represent long-term value beyond daily
+     transactions and reinforce M-RICH as a complete
+     digital banking platform.
+=========================================================== -->
+
+<section class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <!-- Section Heading -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span
+                class="inline-block px-5 py-2 rounded-full bg-[#D4AF37]/20 text-[#4E342E] font-semibold">
+
+                Helping Every Dream Grow
+
+            </span>
+
+            <h2
+                class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold">
+
+                Banking That Grows
+
+                <span class="text-[#D4AF37]">
+
+                    With You
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-6 text-lg text-gray-600 dark:text-gray-300">
+
+                M-RICH isn't just a place to keep your money.
+                It's where your financial journey begins,
+                grows and succeeds.
+
+            </p>
+
+        </div>
+
+        <!-- Feature Grid -->
+
+        <div
+            class="grid lg:grid-cols-2 gap-8 mt-16">
+
+            <!-- Savings -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    🌱 Grow Your Future
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Build healthy saving habits with flexible savings
+                    accounts designed around your goals.
+
+                </p>
+
+            </div>
+
+            <!-- Loans -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    🚀 Let's Help You Grow
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Personal and business loans that help you take
+                    the next step with confidence.
+
+                </p>
+
+            </div>
+
+            <!-- Business Banking -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    💼 Built for Businesses
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Powerful banking solutions for entrepreneurs,
+                    SMEs and growing companies.
+
+                </p>
+
+            </div>
+
+            <!-- Digital Payments -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    ⚡ Move Money Confidently
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Fast, secure payments whenever and wherever
+                    you need them.
+
+                </p>
+
+            </div>
+
+            <!-- Rewards -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    🎁 Earn Along the Way
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Enjoy cashback, loyalty rewards and exclusive
+                    benefits simply by banking with M-RICH.
+
+                </p>
+
+            </div>
+
+            <!-- Financial Education -->
+
+            <div class="bg-white dark:bg-gray-800 rounded-3xl p-8 shadow-lg">
+
+                <h3 class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    📚 Learn. Save. Prosper.
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Access financial tips and tools that empower
+                    you to make smarter money decisions.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     LOAN PROMOTION SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Inspire visitors to see M-RICH loans as a means to
+     achieve meaningful goals, rather than simply borrowing
+     money.
+=========================================================== -->
+
+<section class="py-24 bg-[#4E342E] text-white overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+            <!-- ======================================
+                 LEFT CONTENT
+            ======================================= -->
+
+            <div>
+
+                <!-- Badge -->
+
+                <span
+                    class="inline-flex items-center gap-2 bg-[#D4AF37]/20 text-[#F8E7A3] px-5 py-2 rounded-full text-sm font-semibold">
+
+                    💼 Flexible Loan Solutions
+
+                </span>
+
+                <!-- Heading -->
+
+                <h2
+                    class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold leading-tight">
+
+                    Your Dreams Deserve
+
+                    <span class="text-[#D4AF37]">
+
+                        More Than Hope.
+
+                    </span>
+
+                </h2>
+
+                <!-- Supporting Text -->
+
+                <p
+                    class="mt-6 text-lg leading-8 text-gray-200">
+
+                    Every great dream deserves an opportunity.
+
+                    Whether you're growing a business,
+                    paying school fees,
+                    expanding your farm,
+                    renovating your home,
+                    or responding to life's unexpected moments,
+                    M-RICH provides financing designed to help
+                    you move forward with confidence.
+
+                </p>
+
+                <!-- Loan Features -->
+
+                <div class="mt-10 space-y-5">
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#D4AF37] flex items-center justify-center text-[#4E342E] font-bold">
+
+                            ✓
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-semibold text-lg">
+
+                                Quick Approval Process
+
+                            </h3>
+
+                            <p class="text-gray-300">
+
+                                Apply online with a straightforward
+                                application process.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#D4AF37] flex items-center justify-center text-[#4E342E] font-bold">
+
+                            ✓
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-semibold text-lg">
+
+                                Flexible Repayment Plans
+
+                            </h3>
+
+                            <p class="text-gray-300">
+
+                                Choose repayment options that fit
+                                your financial situation.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div
+                            class="w-10 h-10 rounded-full bg-[#D4AF37] flex items-center justify-center text-[#4E342E] font-bold">
+
+                            ✓
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-semibold text-lg">
+
+                                Transparent Terms
+
+                            </h3>
+
+                            <p class="text-gray-300">
+
+                                Clear information about rates,
+                                repayment schedules, and fees so you
+                                can make informed decisions.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Buttons -->
+
+                <div class="mt-12 flex flex-col sm:flex-row gap-4">
+
+                    <a
+                        href="loans.html"
+                        class="bg-[#D4AF37] text-[#4E342E] font-semibold px-8 py-4 rounded-full text-center hover:scale-105 transition duration-300 shadow-lg">
+
+                        Explore Loan Options
+
+                    </a>
+
+                    <a
+                        href="contact.html"
+                        class="border border-[#D4AF37] px-8 py-4 rounded-full text-center hover:bg-[#D4AF37] hover:text-[#4E342E] transition duration-300">
+
+                        Speak to an Advisor
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ======================================
+                 RIGHT CONTENT
+            ======================================= -->
+
+            <div class="relative">
+
+                <!-- Decorative Background -->
+
+                <div
+                    class="absolute inset-0 bg-[#D4AF37]/10 rounded-full blur-3xl scale-110 -z-10">
+                </div>
+
+                <!-- Illustration -->
+
+                <img
+                    src="./assets/images/loan-promotion.png"
+                    alt="Entrepreneur planning business growth with M-RICH financing"
+                    class="rounded-3xl shadow-2xl w-full">
+
+                <!-- Floating Information Card -->
+
+                <div
+                    class="absolute bottom-6 left-6 bg-white dark:bg-gray-800 rounded-2xl p-5 shadow-xl max-w-xs">
+
+                    <h4 class="text-[#4E342E] dark:text-[#D4AF37] font-bold">
+
+                        Helping Every Dream Grow
+
+                    </h4>
+
+                    <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+
+                        Finance the next chapter of your journey with
+                        solutions tailored to your goals.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     TESTIMONIALS SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Build credibility through customer success stories.
+
+     NOTE:
+     These are placeholder testimonials for development.
+     Replace with real customer feedback before launch.
+=========================================================== -->
+
+<section class="py-24 bg-[#FFFDF8] dark:bg-gray-950">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <!-- ===============================
+             Section Heading
+        ================================ -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span
+                class="inline-flex items-center px-5 py-2 rounded-full bg-[#D4AF37]/20 text-[#4E342E] dark:text-[#D4AF37] font-semibold">
+
+                Customer Stories
+
+            </span>
+
+            <h2
+                class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold leading-tight">
+
+                Every Success Story
+
+                <span class="text-[#D4AF37]">
+
+                    Starts Somewhere
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-6 text-lg text-gray-600 dark:text-gray-300">
+
+                At M-RICH, we're proud to support people at every stage
+                of their financial journey. These stories illustrate the
+                kind of impact we strive to make every day.
+
+            </p>
+
+        </div>
+
+        <!-- ===============================
+             Testimonial Cards
+        ================================ -->
+
+        <div
+            class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+
+            <!-- Testimonial 1 -->
+
+            <article
+                class="bg-white dark:bg-gray-900 rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition duration-300">
+
+                <div class="flex text-[#D4AF37] text-xl">
+
+                    ★★★★★
+
+                </div>
+
+                <p
+                    class="mt-6 leading-8 text-gray-600 dark:text-gray-300 italic">
+
+                    "Opening my M-RICH account was simple.
+                    I can now send money, pay suppliers,
+                    and keep track of my business finances
+                    from one place. It saves me valuable time."
+
+                </p>
+
+                <div class="mt-8">
+
+                    <h4 class="font-semibold text-lg">
+
+                        Chinedu O.
+
+                    </h4>
+
+                    <p class="text-sm text-gray-500">
+
+                        Small Business Owner
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Testimonial 2 -->
+
+            <article
+                class="bg-white dark:bg-gray-900 rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition duration-300">
+
+                <div class="flex text-[#D4AF37] text-xl">
+
+                    ★★★★★
+
+                </div>
+
+                <p
+                    class="mt-6 leading-8 text-gray-600 dark:text-gray-300 italic">
+
+                    "I wanted a bank that fit my lifestyle.
+                    Paying utility bills, buying data,
+                    and transferring money are all quick
+                    and convenient with M-RICH."
+
+                </p>
+
+                <div class="mt-8">
+
+                    <h4 class="font-semibold text-lg">
+
+                        Adaeze E.
+
+                    </h4>
+
+                    <p class="text-sm text-gray-500">
+
+                        University Student
+
+                    </p>
+
+                </div>
+
+            </article>
+
+            <!-- Testimonial 3 -->
+
+            <article
+                class="bg-white dark:bg-gray-900 rounded-3xl shadow-lg p-8 hover:-translate-y-2 transition duration-300">
+
+                <div class="flex text-[#D4AF37] text-xl">
+
+                    ★★★★★
+
+                </div>
+
+                <p
+                    class="mt-6 leading-8 text-gray-600 dark:text-gray-300 italic">
+
+                    "The financial tools and savings options
+                    have helped me become more intentional
+                    with my money. It feels like banking that
+                    actually supports my goals."
+
+                </p>
+
+                <div class="mt-8">
+
+                    <h4 class="font-semibold text-lg">
+
+                        Fatima A.
+
+                    </h4>
+
+                    <p class="text-sm text-gray-500">
+
+                        Entrepreneur
+
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <!-- ===============================
+             Community Highlight
+        ================================ -->
+
+        <div
+            class="mt-20 bg-[#4E342E] rounded-3xl p-10 text-center text-white">
+
+            <h3
+                class="text-3xl font-['Poppins'] font-bold">
+
+                Join a Growing Community
+
+            </h3>
+
+            <p
+                class="mt-4 max-w-2xl mx-auto text-gray-200 leading-8">
+
+                Every account opened is another opportunity to help
+                someone save smarter, grow a business, support a family,
+                or take the next step toward their financial goals.
+
+            </p>
+
+            <a
+                href="register.html"
+                class="inline-block mt-8 bg-[#D4AF37] text-[#4E342E] font-semibold px-8 py-4 rounded-full hover:scale-105 transition duration-300">
+
+                Start Your Journey Today
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     SECURITY & MOBILE APP SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Reinforce customer trust before encouraging visitors to
+     download the M-RICH mobile application.
+=========================================================== -->
+
+<section class="py-24 bg-linear-to-br from-[#FFF8F0] to-white dark:from-gray-900 dark:to-gray-950">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- ===========================================
+                 LEFT COLUMN
+            ============================================ -->
+
+            <div>
+
+                <span
+                    class="inline-flex items-center gap-2 bg-[#D4AF37]/20 px-5 py-2 rounded-full text-[#4E342E] dark:text-[#D4AF37] font-semibold">
+
+                    🛡 Trusted Digital Banking
+
+                </span>
+
+                <h2
+                    class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold leading-tight">
+
+                    Security You Can Trust.
+
+                    <span class="text-[#D4AF37]">
+
+                        Banking You Can Depend On.
+
+                    </span>
+
+                </h2>
+
+                <p
+                    class="mt-6 text-lg text-gray-600 dark:text-gray-300 leading-8">
+
+                    At M-RICH, protecting your money and your
+                    personal information isn't just a feature—
+                    it's our responsibility.
+
+                    Every transaction is backed by modern security
+                    practices designed to keep your banking
+                    experience safe and reliable.
+
+                </p>
+
+                <!-- Trust Pillars -->
+
+                <div class="grid grid-cols-2 gap-5 mt-10">
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-5 shadow">
+
+                        <h3 class="font-semibold">
+
+                            🛡 Secure
+
+                        </h3>
+
+                        <p class="text-sm mt-2 text-gray-500">
+
+                            Protected accounts and encrypted
+                            transactions.
+
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-5 shadow">
+
+                        <h3 class="font-semibold">
+
+                            ⚡ Fast
+
+                        </h3>
+
+                        <p class="text-sm mt-2 text-gray-500">
+
+                            Quick payments and seamless transfers.
+
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-5 shadow">
+
+                        <h3 class="font-semibold">
+
+                            🤝 Reliable
+
+                        </h3>
+
+                        <p class="text-sm mt-2 text-gray-500">
+
+                            Banking available whenever you need it.
+
+                        </p>
+
+                    </div>
+
+                    <div class="bg-white dark:bg-gray-800 rounded-2xl p-5 shadow">
+
+                        <h3 class="font-semibold">
+
+                            🌱 Growth-Focused
+
+                        </h3>
+
+                        <p class="text-sm mt-2 text-gray-500">
+
+                            Products designed to help you succeed.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===========================================
+                 RIGHT COLUMN
+            ============================================ -->
+
+            <div class="relative">
+
+                <!-- Mobile App Image -->
+
+                <img
+                    src="./assets/images/mobile-app.png"
+                    alt="M-RICH Mobile Banking App"
+                    class="rounded-3xl shadow-2xl">
+
+                <!-- Floating Security Card -->
+
+                <div
+                    class="absolute -bottom-8 left-8 bg-white dark:bg-gray-800 rounded-3xl shadow-xl p-6 w-72">
+
+                    <h4
+                        class="text-xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                        Your Security Matters
+
+                    </h4>
+
+                    <ul class="mt-4 space-y-3 text-gray-600 dark:text-gray-300">
+
+                        <li>✔ End-to-end encryption</li>
+
+                        <li>✔ Secure authentication</li>
+
+                        <li>✔ Fraud monitoring</li>
+
+                        <li>✔ Real-time alerts</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     DOWNLOAD APP
+=========================================================== -->
+
+<section class="py-24 bg-[#4E342E] text-white">
+
+    <div class="max-w-7xl mx-auto px-5 text-center">
+
+        <span
+            class="inline-block px-5 py-2 rounded-full bg-[#D4AF37]/20 text-[#F8E7A3]">
+
+            Banking Anywhere
+
+        </span>
+
+        <h2
+            class="mt-6 text-5xl font-['Poppins'] font-bold">
+
+            Your Bank.
+
+            <span class="text-[#D4AF37]">
+
+                In Your Pocket.
+
+            </span>
+
+        </h2>
+
+        <p
+            class="mt-6 max-w-3xl mx-auto text-lg leading-8 text-gray-200">
+
+            Bank wherever life takes you.
+
+            Send money.
+
+            Pay bills.
+
+            Buy airtime.
+
+            Purchase data.
+
+            Manage your savings.
+
+            Apply for loans.
+
+            All from one beautifully designed mobile app.
+
+        </p>
+
+        <!-- Download Buttons -->
+
+        <div
+            class="flex flex-col sm:flex-row justify-center gap-6 mt-12">
+
+            <a
+                href="#"
+                class="bg-white text-[#4E342E] px-8 py-4 rounded-full font-semibold hover:scale-105 transition">
+
+                📱 Download for Android
+
+            </a>
+
+            <a
+                href="#"
+                class="border border-[#D4AF37] px-8 py-4 rounded-full hover:bg-[#D4AF37] hover:text-[#4E342E] transition">
+
+                🍎 Download for iPhone
+
+            </a>
+
+        </div>
+
+        <!-- App Statistics -->
+
+        <div
+            class="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-20">
+
+            <div>
+
+                <h3 class="text-4xl font-bold text-[#D4AF37]">
+
+                    4.9★
+
+                </h3>
+
+                <p class="mt-2">
+
+                    App Rating
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3 class="text-4xl font-bold text-[#D4AF37]">
+
+                    100K+
+
+                </h3>
+
+                <p class="mt-2">
+
+                    Downloads
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3 class="text-4xl font-bold text-[#D4AF37]">
+
+                    24/7
+
+                </h3>
+
+                <p class="mt-2">
+
+                    Banking
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3 class="text-4xl font-bold text-[#D4AF37]">
+
+                    99.9%
+
+                </h3>
+
+                <p class="mt-2">
+
+                    Service Availability
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     NEWSLETTER SECTION
+     -----------------------------------------------------------
+     Purpose:
+     Encourage visitors to stay informed about financial
+     education, new products, and community updates.
+=========================================================== -->
+
+<section class="py-24 bg-[#FFFDF8] dark:bg-gray-950">
+
+    <div class="max-w-4xl mx-auto px-5">
+
+        <div
+            class="bg-linear-to-r from-[#4E342E] to-[#6B4A3A] rounded-4xl p-10 lg:p-14 text-center shadow-2xl">
+
+            <!-- Badge -->
+
+            <span
+                class="inline-flex items-center px-5 py-2 rounded-full bg-[#D4AF37]/20 text-[#F8E7A3] font-medium">
+
+                ✉ Stay Connected
+
+            </span>
+
+            <!-- Heading -->
+
+            <h2
+                class="mt-6 text-4xl lg:text-5xl font-['Poppins'] font-bold text-white">
+
+                Grow With M-RICH
+
+            </h2>
+
+            <!-- Description -->
+
+            <p
+                class="mt-6 max-w-2xl mx-auto text-lg text-gray-200 leading-8">
+
+                Receive financial tips, product updates,
+                exclusive offers and practical insights that
+                help you make informed money decisions.
+
+            </p>
+
+            <!-- Newsletter Form -->
+
+            <form
+                class="mt-10 flex flex-col md:flex-row gap-4 justify-center">
+
+                <input
+                    type="email"
+                    placeholder="Enter your email address"
+                    class="flex-1 rounded-full px-6 py-4 text-gray-800 outline-none">
+
+                <button
+                    class="bg-[#D4AF37] text-[#4E342E] font-semibold px-8 py-4 rounded-full hover:scale-105 transition duration-300">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+            <p
+                class="mt-5 text-sm text-gray-300">
+
+                We respect your privacy.
+                You can unsubscribe at any time.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================================================
+     FOOTER
+     -----------------------------------------------------------
+     Purpose:
+     Provide navigation, contact information,
+     legal resources, and social links.
+=========================================================== -->
+
+<footer
+    class="bg-[#2D1E17] text-white">
+
+    <div
+        class="max-w-7xl mx-auto px-5 py-20">
+
+        <!-- Footer Grid -->
+
+        <div
+            class="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
+
+            <!-- Brand -->
+
+            <div class="lg:col-span-2">
+
+                <h2
+                    class="font-['Poppins'] text-3xl font-bold text-[#D4AF37]">
+
+                    M-RICH
+
+                </h2>
+
+                <p
+                    class="mt-5 text-gray-300 leading-8">
+
+                    Helping Every Dream Grow.
+
+                    M-RICH is committed to providing secure,
+                    inclusive and innovative banking solutions
+                    that empower individuals, families and
+                    businesses to achieve more.
+
+                </p>
+
+                <!-- Social Icons Placeholder -->
+
+                <div
+                    class="flex gap-4 mt-8">
+
+                    <a href="#" class="hover:text-[#D4AF37]">Facebook</a>
+
+                    <a href="#" class="hover:text-[#D4AF37]">Instagram</a>
+
+                    <a href="#" class="hover:text-[#D4AF37]">LinkedIn</a>
+
+                    <a href="#" class="hover:text-[#D4AF37]">X</a>
+
+                </div>
+
+            </div>
+
+            <!-- Company -->
+
+            <div>
+
+                <h3 class="text-lg font-semibold text-[#D4AF37]">
+
+                    Company
+
+                </h3>
+
+                <ul class="mt-5 space-y-3">
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="careers.html">Careers</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                    <li><a href="blog.html">Blog</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Services -->
+
+            <div>
+
+                <h3 class="text-lg font-semibold text-[#D4AF37]">
+
+                    Banking
+
+                </h3>
+
+                <ul class="mt-5 space-y-3">
+
+                    <li><a href="transfer.html">Transfer</a></li>
+
+                    <li><a href="airtime.html">Airtime</a></li>
+
+                    <li><a href="data.html">Data</a></li>
+
+                    <li><a href="loans.html">Loans</a></li>
+
+                    <li><a href="rewards.html">Rewards</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Support -->
+
+            <div>
+
+                <h3 class="text-lg font-semibold text-[#D4AF37]">
+
+                    Support
+
+                </h3>
+
+                <ul class="mt-5 space-y-3">
+
+                    <li><a href="support.html">Help Center</a></li>
+
+                    <li><a href="faq.html">FAQs</a></li>
+
+                    <li><a href="privacy.html">Privacy</a></li>
+
+                    <li><a href="terms.html">Terms</a></li>
+
+                    <li><a href="settings.html">Settings</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+
+        <hr
+            class="border-gray-700 my-12">
+
+        <!-- Bottom Footer -->
+
+        <div
+            class="flex flex-col lg:flex-row justify-between items-center gap-6">
+
+            <p
+                class="text-gray-400 text-center lg:text-left">
+
+                © 2026 M-RICH Microfinance Bank.
+                All Rights Reserved.
+
+            </p>
+
+            <div
+                class="flex flex-wrap justify-center gap-6">
+
+                <a href="menu.html">Menu</a>
+
+                <a href="scan.html">Scan</a>
+
+                <a href="finance.html">Finance</a>
+
+                <a href="rewards.html">Rewards</a>
+
+                <a href="support.html">Support</a>
+
+                <a href="settings.html">Settings</a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Closing Main Tag -->
+</main>
+
+<!-- JavaScript -->
+
+<script src="./assets/js/app.js"></script>
+
+</body>
+
+</html>

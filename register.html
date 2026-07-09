@@ -1,0 +1,2338 @@
+<!-- ==========================================================
+     M-RICH MICROFINANCE BANK
+     FILE: register.html
+     PURPOSE:
+     Customer account registration page.
+
+     This page allows new customers to securely
+     create an M-RICH account.
+
+     Author:
+     M-RICH Frontend Team
+
+     Tech Stack:
+     HTML5
+     Tailwind CSS
+=========================================================== -->
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Mobile Responsive -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser Compatibility -->
+    <meta
+        http-equiv="X-UA-Compatible"
+        content="IE=edge">
+
+    <!-- SEO -->
+    <title>
+
+        Open an Account | M-RICH Microfinance Bank
+
+    </title>
+
+    <meta
+        name="description"
+        content="Open your M-RICH Microfinance Bank account and enjoy secure digital banking, savings, transfers, loans and more.">
+
+    <meta
+        name="keywords"
+        content="M-RICH, Open Account, Digital Banking, Microfinance Bank, Nigeria">
+
+    <meta
+        name="author"
+        content="M-RICH Frontend Team">
+
+    <!-- Tailwind CSS -->
+    <link
+        rel="stylesheet"
+        href="./css/output.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body
+    class="bg-[#F8F5EF] dark:bg-gray-950
+           text-[#2D1F1A] dark:text-white
+           font-[Poppins]
+           transition-colors duration-300">
+
+<!-- ==========================================================
+     PAGE WRAPPER
+=========================================================== -->
+
+<div class="min-h-screen flex flex-col">
+
+    <!-- ======================================================
+         NAVIGATION
+    ======================================================= -->
+
+    <header
+        class="sticky top-0 z-50
+               bg-white/90 dark:bg-gray-900/90
+               backdrop-blur-lg
+               border-b border-gray-200
+               dark:border-gray-800">
+
+        <nav
+            class="container-custom
+                   flex
+                   items-center
+                   justify-between
+                   h-20">
+
+            <!-- ==========================================
+                 Logo
+            =========================================== -->
+
+            <a
+                href="index.html"
+                class="flex items-center gap-3">
+
+                <img
+                    src="./assets/images/M-Rich-logo.jpeg"
+                    alt="M-RICH Logo"
+                    class="w-12 h-12">
+
+                <div>
+
+                    <h1
+                        class="text-2xl
+                               font-extrabold
+                               tracking-wide">
+
+                        M-RICH
+
+                    </h1>
+
+                    <p
+                        class="text-xs
+                               text-[#D4AF37]">
+
+                        Helping Every Dream Grow
+
+                    </p>
+
+                </div>
+
+            </a>
+
+            <!-- ==========================================
+                 Desktop Navigation
+            =========================================== -->
+
+            <ul
+                class="hidden lg:flex items-center gap-8">
+
+                <li>
+
+                    <a
+                        href="index.html"
+                        class="nav-link">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a
+                        href="about.html"
+                        class="nav-link">
+
+                        About
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a
+                        href="services.html"
+                        class="nav-link">
+
+                        Services
+
+                    </a>
+
+                </li>
+
+                <li>
+
+                    <a
+                        href="register.html"
+                        class="btn-secondary">
+
+                        Open Account
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+            <!-- ==========================================
+                 Right Controls
+            =========================================== -->
+
+            <div
+                class="flex items-center gap-3">
+
+                <!-- Dark Mode Toggle -->
+
+                <button
+                    id="theme-toggle"
+                    aria-label="Toggle Theme"
+                    class="w-11 h-11
+                           rounded-full
+                           bg-[#4E342E]
+                           text-white
+                           hover:scale-105
+                           transition">
+
+                    🌙
+
+                </button>
+
+                <!-- Mobile Menu -->
+
+                <button
+                    id="mobile-menu-button"
+                    aria-label="Open Mobile Menu"
+                    class="lg:hidden
+                           w-11
+                           h-11
+                           rounded-full
+                           bg-[#D4AF37]
+                           text-[#4E342E]
+                           font-bold">
+
+                    ☰
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ======================================================
+         MAIN CONTENT
+         Part 2 begins here.
+    ======================================================= -->
+
+    <main class="flex-1">
+
+        <!-- Hero Section Starts Here -->
+
+        <!-- ==========================================================
+     HERO SECTION
+     ----------------------------------------------------------
+     Purpose:
+     Welcome new customers and introduce the
+     M-RICH account opening experience.
+=========================================================== -->
+
+<section class="py-16 lg:py-24">
+
+    <div class="container-custom">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- ==========================================
+                 LEFT COLUMN
+                 Welcome Message
+            =========================================== -->
+
+            <div>
+
+                <!-- Badge -->
+
+                <span class="section-badge">
+
+                    Open Your Account Today
+
+                </span>
+
+                <!-- Main Heading -->
+
+                <h1
+                    class="mt-8
+                           text-4xl
+                           md:text-5xl
+                           lg:text-6xl
+                           font-extrabold
+                           leading-tight">
+
+                    Welcome to
+
+                    <span class="text-[#D4AF37]">
+
+                        M-RICH.
+
+                    </span>
+
+                    <br>
+
+                    Banking Made for Everyone.
+
+                </h1>
+
+                <!-- Description -->
+
+                <p
+                    class="mt-8
+                           text-lg
+                           leading-8
+                           text-gray-600
+                           dark:text-gray-300">
+
+                    Opening your M-RICH account is the first
+                    step towards smarter banking.
+
+                    Whether you're saving for tomorrow,
+                    growing a business,
+                    supporting your family
+                    or managing your daily finances,
+
+                    we're here to help every dream grow.
+
+                </p>
+
+                <!-- Brand Promise -->
+
+                <div
+                    class="mt-10
+                           bg-white
+                           dark:bg-gray-900
+                           rounded-3xl
+                           shadow-lg
+                           p-8">
+
+                    <h3 class="text-2xl font-bold">
+
+                        Why Join M-RICH?
+
+                    </h3>
+
+                    <p
+                        class="mt-5
+                               leading-8
+                               text-gray-600
+                               dark:text-gray-300">
+
+                        We believe banking should be simple,
+                        secure and inclusive.
+
+                        Our goal is to make financial services
+                        accessible to students,
+                        entrepreneurs,
+                        professionals,
+                        families
+                        and growing businesses.
+
+                    </p>
+
+                </div>
+
+                <!-- Quick Benefits -->
+
+                <div
+                    class="grid
+                           grid-cols-2
+                           gap-5
+                           mt-10">
+
+                    <div class="feature-card">
+
+                        <div class="service-icon">
+
+                            ⚡
+
+                        </div>
+
+                        <h4 class="font-bold mt-4">
+
+                            Instant Banking
+
+                        </h4>
+
+                        <p class="text-sm mt-2">
+
+                            Fast and reliable transactions.
+
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="service-icon">
+
+                            💳
+
+                        </div>
+
+                        <h4 class="font-bold mt-4">
+
+                            Smart Payments
+
+                        </h4>
+
+                        <p class="text-sm mt-2">
+
+                            Bills, airtime and transfers.
+
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="service-icon">
+
+                            💰
+
+                        </div>
+
+                        <h4 class="font-bold mt-4">
+
+                            Savings
+
+                        </h4>
+
+                        <p class="text-sm mt-2">
+
+                            Build wealth one step at a time.
+
+                        </p>
+
+                    </div>
+
+                    <div class="feature-card">
+
+                        <div class="service-icon">
+
+                            🚀
+
+                        </div>
+
+                        <h4 class="font-bold mt-4">
+
+                            Business Growth
+
+                        </h4>
+
+                        <p class="text-sm mt-2">
+
+                            Financial solutions that scale.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ==========================================
+                 RIGHT COLUMN
+                 Registration Form Starts Here
+            =========================================== -->
+
+            <div>
+
+                <!-- Registration Card Starts Here -->
+
+                <!-- ==========================================================
+     REGISTRATION CARD
+     ----------------------------------------------------------
+     Step 1 of 4
+     Personal Information
+=========================================================== -->
+
+<div class="auth-card p-8 lg:p-10">
+
+    <!-- ==========================================
+         Progress Indicator
+    =========================================== -->
+
+    <div>
+
+        <div class="flex items-center justify-between">
+
+            <span class="text-sm font-semibold text-[#D4AF37]">
+
+                Step 1 of 4
+
+            </span>
+
+            <span class="text-sm text-gray-500 dark:text-gray-400">
+
+                Personal Information
+
+            </span>
+
+        </div>
+
+        <!-- Progress Bar -->
+
+        <div class="w-full h-3 bg-gray-200 dark:bg-gray-700 rounded-full mt-4">
+
+            <div class="w-1/4 h-full bg-[#D4AF37] rounded-full"></div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+         Card Heading
+    =========================================== -->
+
+    <div class="mt-10 text-center">
+
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#D4AF37]/20">
+
+            <img
+                src="./assets/icons/logo.svg"
+                alt="M-RICH Logo"
+                class="w-10 h-10">
+
+        </div>
+
+        <h2 class="mt-6 text-3xl font-bold">
+
+            Let's Get to Know You
+
+        </h2>
+
+        <p class="mt-3 text-gray-600 dark:text-gray-400">
+
+            Tell us a little about yourself to begin
+            opening your M-RICH account.
+
+        </p>
+
+    </div>
+
+    <!-- ==========================================
+         Registration Form
+    =========================================== -->
+
+    <form
+        id="register-form"
+        class="mt-10 space-y-6">
+
+        <!-- First Name + Last Name -->
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <div>
+
+                <label
+                    for="first-name"
+                    class="auth-label">
+
+                    First Name
+
+                </label>
+
+                <input
+                    id="first-name"
+                    name="first-name"
+                    type="text"
+                    class="auth-input"
+                    placeholder="Enter first name"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label
+                    for="last-name"
+                    class="auth-label">
+
+                    Last Name
+
+                </label>
+
+                <input
+                    id="last-name"
+                    name="last-name"
+                    type="text"
+                    class="auth-input"
+                    placeholder="Enter last name"
+                    required>
+
+            </div>
+
+        </div>
+
+        <!-- Email -->
+
+        <div>
+
+            <label
+                for="email"
+                class="auth-label">
+
+                Email Address
+
+            </label>
+
+            <input
+                id="email"
+                name="email"
+                type="email"
+                class="auth-input"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required>
+
+        </div>
+
+        <!-- Phone Number -->
+
+        <div>
+
+            <label
+                for="phone"
+                class="auth-label">
+
+                Phone Number
+
+            </label>
+
+            <input
+                id="phone"
+                name="phone"
+                type="tel"
+                class="auth-input"
+                placeholder="+234 XXX XXX XXXX"
+                autocomplete="tel"
+                required>
+
+        </div>
+
+        <!-- Date of Birth + Gender -->
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <div>
+
+                <label
+                    for="dob"
+                    class="auth-label">
+
+                    Date of Birth
+
+                </label>
+
+                <input
+                    id="dob"
+                    name="dob"
+                    type="date"
+                    class="auth-input"
+                    required>
+
+            </div>
+
+            <div>
+
+                <label
+                    for="gender"
+                    class="auth-label">
+
+                    Gender
+
+                </label>
+
+                <select
+                    id="gender"
+                    name="gender"
+                    class="auth-input"
+                    required>
+
+                    <option value="">Select Gender</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Prefer not to say</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <!-- Referral Code -->
+
+        <div>
+
+            <label
+                for="referral"
+                class="auth-label">
+
+                Referral Code
+                <span class="text-gray-500">(Optional)</span>
+
+            </label>
+
+            <input
+                id="referral"
+                name="referral"
+                type="text"
+                class="auth-input"
+                placeholder="Enter referral code if you have one">
+
+        </div>
+
+        <!-- Information Notice -->
+
+        <div class="rounded-2xl bg-[#FFF8F0] dark:bg-gray-800 border border-[#D4AF37]/30 p-5">
+
+            <div class="flex gap-4">
+
+                <span class="text-2xl">
+
+                    ℹ️
+
+                </span>
+
+                <p class="text-sm leading-7 text-gray-600 dark:text-gray-300">
+
+                    Please ensure your information matches your
+                    official identity documents. This helps us
+                    verify your account quickly and securely.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Continue Button -->
+
+        <button
+            type="button"
+            class="btn-primary w-full py-4">
+
+            Continue to Identity Verification →
+
+        </button>
+
+    </form>
+
+    <!-- Existing Customer -->
+
+    <div class="mt-8 text-center">
+
+        <p class="text-gray-600 dark:text-gray-400">
+
+            Already have an account?
+
+            <a
+                href="login.html"
+                class="font-semibold text-[#4E342E] dark:text-[#D4AF37] hover:underline">
+
+                Sign In
+
+            </a>
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- End Registration Card -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     IDENTITY VERIFICATION
+     ----------------------------------------------------------
+     Step 2 of 4
+     Know Your Customer (KYC)
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <div class="max-w-4xl mx-auto">
+
+            <!-- ==========================================
+                 Registration Card
+            =========================================== -->
+
+            <div class="auth-card p-8 lg:p-10">
+
+                <!-- Progress -->
+
+                <div>
+
+                    <div class="flex justify-between">
+
+                        <span class="text-sm font-semibold text-[#D4AF37]">
+
+                            Step 2 of 4
+
+                        </span>
+
+                        <span class="text-sm text-gray-500 dark:text-gray-400">
+
+                            Identity Verification
+
+                        </span>
+
+                    </div>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 dark:bg-gray-700 mt-4">
+
+                        <div class="w-2/4 h-full rounded-full bg-[#D4AF37]"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Heading -->
+
+                <div class="mt-10 text-center">
+
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#D4AF37]/20">
+
+                        🪪
+
+                    </div>
+
+                    <h2 class="mt-6 text-3xl font-bold">
+
+                        Verify Your Identity
+
+                    </h2>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-400 leading-8">
+
+                        To keep your account secure and comply
+                        with banking regulations, we need to
+                        verify your identity before activating
+                        your account.
+
+                    </p>
+
+                </div>
+
+                <!-- ==========================================
+                     Verification Form
+                =========================================== -->
+
+                <form class="mt-10 space-y-6">
+
+                    <!-- BVN -->
+
+                    <div>
+
+                        <label
+                            for="bvn"
+                            class="auth-label">
+
+                            Bank Verification Number (BVN)
+
+                        </label>
+
+                        <input
+                            id="bvn"
+                            type="text"
+                            maxlength="11"
+                            placeholder="Enter your 11-digit BVN"
+                            class="auth-input"
+                            required>
+
+                    </div>
+
+                    <!-- NIN -->
+
+                    <div>
+
+                        <label
+                            for="nin"
+                            class="auth-label">
+
+                            National Identification Number (NIN)
+
+                        </label>
+
+                        <input
+                            id="nin"
+                            type="text"
+                            placeholder="Enter your NIN"
+
+                            class="auth-input">
+
+                    </div>
+
+                    <!-- ID Type -->
+
+                    <div>
+
+                        <label
+                            for="id-type"
+                            class="auth-label">
+
+                            Means of Identification
+
+                        </label>
+
+                        <select
+                            id="id-type"
+                            class="auth-input">
+
+                            <option value="">
+
+                                Select an ID
+
+                            </option>
+
+                            <option>
+
+                                National ID Card
+
+                            </option>
+
+                            <option>
+
+                                International Passport
+
+                            </option>
+
+                            <option>
+
+                                Driver's Licence
+
+                            </option>
+
+                            <option>
+
+                                Voter's Card
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Upload -->
+
+                    <div>
+
+                        <label
+                            for="id-upload"
+                            class="auth-label">
+
+                            Upload ID Document
+
+                        </label>
+
+                        <input
+                            id="id-upload"
+                            type="file"
+                            class="auth-input">
+
+                        <p class="mt-2 text-sm text-gray-500">
+
+                            Accepted formats:
+                            JPG,
+                            PNG,
+                            PDF
+                            (Maximum 5MB)
+
+                        </p>
+
+                    </div>
+
+                    <!-- Address -->
+
+                    <div>
+
+                        <label
+                            for="address"
+                            class="auth-label">
+
+                            Residential Address
+
+                        </label>
+
+                        <textarea
+                            id="address"
+                            rows="4"
+                            placeholder="Enter your current residential address"
+
+                            class="auth-input"></textarea>
+
+                    </div>
+
+                    <!-- Notice -->
+
+                    <div class="rounded-2xl border border-[#D4AF37]/30 bg-[#FFF8F0] dark:bg-gray-800 p-6">
+
+                        <div class="flex gap-4">
+
+                            <span class="text-3xl">
+
+                                🔒
+
+                            </span>
+
+                            <div>
+
+                                <h3 class="font-semibold">
+
+                                    Your Information Is Safe
+
+                                </h3>
+
+                                <p class="mt-3 text-sm leading-7 text-gray-600 dark:text-gray-300">
+
+                                    Your personal information is
+                                    encrypted and securely stored.
+                                    It is used solely for identity
+                                    verification and regulatory
+                                    compliance.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+
+                        <button
+                            type="button"
+                            class="btn-secondary flex-1">
+
+                            ← Previous
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn-primary flex-1">
+
+                            Continue →
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     STEP 3 — ACCOUNT PREFERENCES
+     ----------------------------------------------------------
+     Purpose:
+     Allow customers to personalize their M-RICH
+     banking experience.
+=========================================================== -->
+
+<section class="py-24 bg-[#F8F5EF] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <div class="max-w-5xl mx-auto">
+
+            <div class="auth-card p-8 lg:p-10">
+
+                <!-- Progress Indicator -->
+
+                <div>
+
+                    <div class="flex justify-between">
+
+                        <span class="text-sm font-semibold text-[#D4AF37]">
+
+                            Step 3 of 4
+
+                        </span>
+
+                        <span class="text-sm text-gray-500 dark:text-gray-400">
+
+                            Customize Your Banking
+
+                        </span>
+
+                    </div>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 dark:bg-gray-700 mt-4">
+
+                        <div class="w-3/4 h-full rounded-full bg-[#D4AF37]"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Heading -->
+
+                <div class="text-center mt-10">
+
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#D4AF37]/20">
+
+                        ⚙️
+
+                    </div>
+
+                    <h2 class="mt-6 text-3xl font-bold">
+
+                        Customize Your Banking Experience
+
+                    </h2>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        Choose the options that best match your
+                        lifestyle. You can update these settings
+                        later from your M-RICH dashboard.
+
+                    </p>
+
+                </div>
+
+                <!-- Preferences Form -->
+
+                <form class="space-y-8 mt-10">
+
+                    <!-- Account Type -->
+
+                    <div>
+
+                        <label class="auth-label">
+
+                            Preferred Account Type
+
+                        </label>
+
+                        <div class="grid md:grid-cols-3 gap-5 mt-4">
+
+                            <label class="feature-card cursor-pointer">
+
+                                <input type="radio"
+                                       name="account-type"
+                                       value="savings"
+                                       class="mb-4">
+
+                                <h3 class="font-bold text-lg">
+
+                                    Savings
+
+                                </h3>
+
+                                <p class="mt-2 text-sm">
+
+                                    Ideal for personal savings and
+                                    everyday banking.
+
+                                </p>
+
+                            </label>
+
+                            <label class="feature-card cursor-pointer">
+
+                                <input type="radio"
+                                       name="account-type"
+                                       value="current"
+                                       class="mb-4">
+
+                                <h3 class="font-bold text-lg">
+
+                                    Current
+
+                                </h3>
+
+                                <p class="mt-2 text-sm">
+
+                                    Suitable for professionals and
+                                    frequent transactions.
+
+                                </p>
+
+                            </label>
+
+                            <label class="feature-card cursor-pointer">
+
+                                <input type="radio"
+                                       name="account-type"
+                                       value="business"
+                                       class="mb-4">
+
+                                <h3 class="font-bold text-lg">
+
+                                    Business
+
+                                </h3>
+
+                                <p class="mt-2 text-sm">
+
+                                    Built for entrepreneurs and
+                                    growing businesses.
+
+                                </p>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Notifications -->
+
+                    <div>
+
+                        <label class="auth-label">
+
+                            How would you like to receive alerts?
+
+                        </label>
+
+                        <div class="grid sm:grid-cols-2 gap-4 mt-4">
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                SMS Notifications
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Email Notifications
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Push Notifications
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Monthly Statements
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Debit Card -->
+
+                    <div>
+
+                        <label class="auth-label">
+
+                            Debit Card Preference
+
+                        </label>
+
+                        <select class="auth-input">
+
+                            <option>
+
+                                Select Card Type
+
+                            </option>
+
+                            <option>
+
+                                Standard Debit Card
+
+                            </option>
+
+                            <option>
+
+                                Premium Debit Card
+
+                            </option>
+
+                            <option>
+
+                                Virtual Card Only
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Preferred Branch -->
+
+                    <div>
+
+                        <label class="auth-label">
+
+                            Preferred Branch (Optional)
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="auth-input"
+                            placeholder="Choose your preferred branch">
+
+                    </div>
+
+                    <!-- Financial Goals -->
+
+                    <div>
+
+                        <label class="auth-label">
+
+                            What are your financial goals?
+
+                        </label>
+
+                        <div class="grid md:grid-cols-2 gap-4 mt-4">
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Save Money
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Grow My Business
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Access Loans
+
+                            </label>
+
+                            <label class="flex items-center gap-3">
+
+                                <input type="checkbox">
+
+                                Daily Banking
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Personalization Notice -->
+
+                    <div class="rounded-2xl bg-[#FFF8F0] dark:bg-gray-800 border border-[#D4AF37]/30 p-6">
+
+                        <div class="flex gap-4">
+
+                            <span class="text-3xl">
+
+                                ✨
+
+                            </span>
+
+                            <div>
+
+                                <h3 class="font-semibold">
+
+                                    Tailored for You
+
+                                </h3>
+
+                                <p class="mt-3 text-sm leading-7 text-gray-600 dark:text-gray-300">
+
+                                    Your preferences help us
+                                    personalize your banking
+                                    experience, recommend relevant
+                                    services and keep you informed
+                                    about features that match your
+                                    financial goals.
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Navigation Buttons -->
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+
+                        <button
+                            type="button"
+                            class="btn-secondary flex-1">
+
+                            ← Previous
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn-primary flex-1">
+
+                            Continue to Security →
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     STEP 4 — SECURITY & CONSENT
+     ----------------------------------------------------------
+     Purpose:
+     Allow customers to secure their account and
+     accept the required banking agreements before
+     account creation.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <div class="max-w-4xl mx-auto">
+
+            <div class="auth-card p-8 lg:p-10">
+
+                <!-- Progress Indicator -->
+
+                <div>
+
+                    <div class="flex justify-between">
+
+                        <span class="text-sm font-semibold text-[#D4AF37]">
+
+                            Step 4 of 4
+
+                        </span>
+
+                        <span class="text-sm text-gray-500 dark:text-gray-400">
+
+                            Security & Consent
+
+                        </span>
+
+                    </div>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 dark:bg-gray-700 mt-4">
+
+                        <div class="w-full h-full rounded-full bg-[#D4AF37]"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Heading -->
+
+                <div class="mt-10 text-center">
+
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-[#D4AF37]/20">
+
+                        🔐
+
+                    </div>
+
+                    <h2 class="mt-6 text-3xl font-bold">
+
+                        Secure Your New Account
+
+                    </h2>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        You're almost done. Create a strong password,
+                        review the required agreements and complete
+                        your M-RICH account registration.
+
+                    </p>
+
+                </div>
+
+                <!-- Security Form -->
+
+                <form class="space-y-8 mt-10">
+
+                    <!-- Password -->
+
+                    <div>
+
+                        <label for="password" class="auth-label">
+
+                            Create Password
+
+                        </label>
+
+                        <div class="relative">
+
+                            <input
+                                id="password"
+                                type="password"
+                                class="auth-input pr-14"
+                                placeholder="Create a strong password"
+                                required>
+
+                            <button
+                                type="button"
+                                class="absolute right-5 top-1/2 -translate-y-1/2 text-gray-500 hover:text-[#D4AF37]">
+
+                                👁️
+
+                            </button>
+
+                        </div>
+
+                        <p class="mt-3 text-sm text-gray-500">
+
+                            Use at least 8 characters with uppercase,
+                            lowercase, numbers and special characters.
+
+                        </p>
+
+                    </div>
+
+                    <!-- Password Strength Placeholder -->
+
+                    <div>
+
+                        <div class="flex justify-between text-sm">
+
+                            <span>Password Strength</span>
+
+                            <span class="text-[#D4AF37]">
+
+                                Ready for JavaScript
+
+                            </span>
+
+                        </div>
+
+                        <div class="w-full h-3 rounded-full bg-gray-200 dark:bg-gray-700 mt-3">
+
+                            <div class="w-0 h-full rounded-full bg-green-500"
+                                 id="password-strength-bar">
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Confirm Password -->
+
+                    <div>
+
+                        <label
+                            for="confirm-password"
+                            class="auth-label">
+
+                            Confirm Password
+
+                        </label>
+
+                        <div class="relative">
+
+                            <input
+                                id="confirm-password"
+                                type="password"
+                                class="auth-input pr-14"
+                                placeholder="Re-enter your password"
+                                required>
+
+                            <button
+                                type="button"
+                                class="absolute right-5 top-1/2 -translate-y-1/2 text-gray-500 hover:text-[#D4AF37]">
+
+                                👁️
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Security Tips -->
+
+                    <div class="rounded-2xl bg-[#FFF8F0] dark:bg-gray-800 border border-[#D4AF37]/30 p-6">
+
+                        <div class="flex gap-4">
+
+                            <span class="text-3xl">
+
+                                🛡️
+
+                            </span>
+
+                            <div>
+
+                                <h3 class="font-semibold">
+
+                                    Keep Your Account Secure
+
+                                </h3>
+
+                                <ul class="mt-4 space-y-3 text-sm leading-7 text-gray-600 dark:text-gray-300">
+
+                                    <li>• Never share your password or OTP.</li>
+                                    <li>• Use a unique password for M-RICH.</li>
+                                    <li>• Log out from shared devices.</li>
+                                    <li>• Report suspicious activity immediately.</li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Agreements -->
+
+                    <div class="space-y-5">
+
+                        <label class="flex items-start gap-3">
+
+                            <input type="checkbox" required class="mt-1">
+
+                            <span>
+
+                                I have read and agree to the
+                                <a href="#" class="text-[#D4AF37] hover:underline">
+                                    Terms & Conditions
+                                </a>
+                                and understand my responsibilities as an M-RICH customer.
+
+                            </span>
+
+                        </label>
+
+                        <label class="flex items-start gap-3">
+
+                            <input type="checkbox" required class="mt-1">
+
+                            <span>
+
+                                I have read the
+                                <a href="#" class="text-[#D4AF37] hover:underline">
+                                    Privacy Policy
+                                </a>
+                                and consent to the processing of my personal information in accordance with applicable regulations.
+
+                            </span>
+
+                        </label>
+
+                        <label class="flex items-start gap-3">
+
+                            <input type="checkbox" class="mt-1">
+
+                            <span>
+
+                                I would like to receive updates about new products, promotions and financial education from M-RICH.
+
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                    <!-- Buttons -->
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-6">
+
+                        <button
+                            type="button"
+                            class="btn-secondary flex-1">
+
+                            ← Previous
+
+                        </button>
+
+                        <button
+                            type="submit"
+                            class="btn-primary flex-1">
+
+                            Create My M-RICH Account
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     REGISTRATION SUCCESS PREVIEW
+     ----------------------------------------------------------
+     Purpose:
+     Explain what happens after registration and
+     reassure customers throughout the onboarding
+     process.
+=========================================================== -->
+
+<section class="py-24 bg-[#F8F5EF] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="max-w-3xl mx-auto text-center">
+
+            <span class="section-badge">
+
+                You're Almost There
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Welcome to the
+
+                <span class="text-[#D4AF37]">
+
+                    M-RICH Family.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                After submitting your application, we'll review
+                your information and guide you through the
+                remaining steps until your account is fully
+                activated.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Timeline
+        =========================================== -->
+
+        <div class="max-w-5xl mx-auto mt-20">
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Step 1 -->
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">
+
+                        📝
+
+                    </div>
+
+                    <h3 class="service-title mt-6">
+
+                        Application Submitted
+
+                    </h3>
+
+                    <p class="service-description">
+
+                        Your account opening request is securely
+                        received by M-RICH.
+
+                    </p>
+
+                </div>
+
+                <!-- Step 2 -->
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">
+
+                        🪪
+
+                    </div>
+
+                    <h3 class="service-title mt-6">
+
+                        Identity Review
+
+                    </h3>
+
+                    <p class="service-description">
+
+                        We verify your identity and supporting
+                        information to keep banking secure.
+
+                    </p>
+
+                </div>
+
+                <!-- Step 3 -->
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">
+
+                        📱
+
+                    </div>
+
+                    <h3 class="service-title mt-6">
+
+                        Account Activation
+
+                    </h3>
+
+                    <p class="service-description">
+
+                        Once approved, you'll receive confirmation
+                        by SMS and email with your account details.
+
+                    </p>
+
+                </div>
+
+                <!-- Step 4 -->
+
+                <div class="feature-card text-center">
+
+                    <div class="service-icon mx-auto">
+
+                        🚀
+
+                    </div>
+
+                    <h3 class="service-title mt-6">
+
+                        Start Banking
+
+                    </h3>
+
+                    <p class="service-description">
+
+                        Log in and begin transferring money,
+                        saving, paying bills and growing your
+                        finances.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             What You Can Do
+        =========================================== -->
+
+        <div class="mt-20 rounded-4xl bg-white dark:bg-gray-950 shadow-xl p-10 lg:p-16">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <!-- Left -->
+
+                <div>
+
+                    <span class="section-badge">
+
+                        Once Your Account Is Active
+
+                    </span>
+
+                    <h3 class="text-4xl font-bold mt-6">
+
+                        Everything You Need,
+                        All in One Place.
+
+                    </h3>
+
+                    <p class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                        Your M-RICH account gives you access to a
+                        complete digital banking experience
+                        designed for individuals, families,
+                        entrepreneurs and businesses.
+
+                    </p>
+
+                </div>
+
+                <!-- Right -->
+
+                <div class="grid grid-cols-2 gap-5">
+
+                    <div class="stats-card">
+
+                        💸
+
+                        <h4 class="font-bold mt-3">
+
+                            Instant Transfers
+
+                        </h4>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        💰
+
+                        <h4 class="font-bold mt-3">
+
+                            Smart Savings
+
+                        </h4>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        💳
+
+                        <h4 class="font-bold mt-3">
+
+                            Debit Cards
+
+                        </h4>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        💡
+
+                        <h4 class="font-bold mt-3">
+
+                            Bill Payments
+
+                        </h4>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        📲
+
+                        <h4 class="font-bold mt-3">
+
+                            Airtime & Data
+
+                        </h4>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        📈
+
+                        <h4 class="font-bold mt-3">
+
+                            Loans & Finance
+
+                        </h4>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Final Call to Action
+        =========================================== -->
+
+        <div class="mt-20 rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-12 lg:p-16 text-center">
+
+            <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                Helping Every Dream Grow
+
+            </span>
+
+            <h3 class="text-4xl lg:text-5xl font-bold mt-8 leading-tight">
+
+                Your Financial Journey
+                Starts Here.
+
+            </h3>
+
+            <p class="mt-8 max-w-3xl mx-auto text-lg leading-9 text-gray-200">
+
+                Thank you for choosing M-RICH Microfinance Bank.
+                We're committed to delivering secure, innovative
+                and inclusive financial services that help you
+                achieve your goals today and build a stronger
+                tomorrow.
+
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-5 mt-10">
+
+                <a href="login.html"
+                   class="btn-primary">
+
+                    Sign In
+
+                </a>
+
+                <a href="services.html"
+                   class="btn-secondary">
+
+                    Explore Our Services
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FOOTER
+     ----------------------------------------------------------
+     Purpose:
+     Reusable footer for all public pages of the
+     M-RICH website.
+=========================================================== -->
+
+<footer class="bg-[#2D1F1A] text-gray-300">
+
+    <div class="container-custom py-20">
+
+        <!-- ==========================================
+             Main Footer Grid
+        =========================================== -->
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12">
+
+            <!-- Brand -->
+
+            <div class="lg:col-span-2">
+
+                <a href="index.html" class="flex items-center gap-3">
+
+                    <img
+                        src="./assets/icons/logo.svg"
+                        alt="M-RICH Logo"
+                        class="w-14 h-14">
+
+                    <div>
+
+                        <h2 class="text-3xl font-bold text-[#D4AF37]">
+
+                            M-RICH
+
+                        </h2>
+
+                        <p class="text-sm text-gray-400">
+
+                            Helping Every Dream Grow
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <p class="mt-6 leading-8">
+
+                    M-RICH Microfinance Bank provides secure,
+                    accessible and innovative financial solutions
+                    for individuals, families, entrepreneurs and
+                    businesses. Our mission is to make modern
+                    banking simple, inclusive and empowering.
+
+                </p>
+
+                <!-- Contact -->
+
+                <div class="mt-8 space-y-3">
+
+                    <p>📧 support@mrichbank.com</p>
+
+                    <p>📞 +234 XXX XXX XXXX</p>
+
+                    <p>📍 Head Office: [Office Address]</p>
+
+                </div>
+
+            </div>
+
+            <!-- Company -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Company
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="about.html" class="footer-link">About Us</a></li>
+
+                    <li><a href="services.html" class="footer-link">Services</a></li>
+
+                    <li><a href="#" class="footer-link">Careers</a></li>
+
+                    <li><a href="#" class="footer-link">News & Blog</a></li>
+
+                    <li><a href="#" class="footer-link">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Banking -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Banking
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="#" class="footer-link">Personal Banking</a></li>
+
+                    <li><a href="#" class="footer-link">Business Banking</a></li>
+
+                    <li><a href="#" class="footer-link">Savings</a></li>
+
+                    <li><a href="#" class="footer-link">Loans</a></li>
+
+                    <li><a href="#" class="footer-link">Investments</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Support -->
+
+            <div>
+
+                <h3 class="text-xl font-semibold text-white">
+
+                    Support
+
+                </h3>
+
+                <ul class="mt-6 space-y-4">
+
+                    <li><a href="#" class="footer-link">Help Centre</a></li>
+
+                    <li><a href="#" class="footer-link">FAQs</a></li>
+
+                    <li><a href="#" class="footer-link">Security</a></li>
+
+                    <li><a href="#" class="footer-link">Privacy Policy</a></li>
+
+                    <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Newsletter
+        =========================================== -->
+
+        <div class="mt-16 border-t border-gray-700 pt-12">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <h3 class="text-2xl font-bold text-white">
+
+                        Stay Updated
+
+                    </h3>
+
+                    <p class="mt-4">
+
+                        Subscribe to receive product updates,
+                        financial tips and M-RICH news.
+
+                    </p>
+
+                </div>
+
+                <form class="flex flex-col sm:flex-row gap-4">
+
+                    <input
+                        type="email"
+                        placeholder="Enter your email"
+                        class="flex-1 rounded-xl px-5 py-4 bg-gray-800 border border-gray-700 text-white outline-none focus:border-[#D4AF37]">
+
+                    <button
+                        type="submit"
+                        class="btn-primary">
+
+                        Subscribe
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Bottom Footer
+        =========================================== -->
+
+        <div class="mt-16 border-t border-gray-700 pt-8">
+
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-6">
+
+                <div>
+
+                    <p>
+
+                        © 2026 M-RICH Microfinance Bank.
+                        All Rights Reserved.
+
+                    </p>
+
+                </div>
+
+                <div class="flex gap-6">
+
+                    <a href="#" class="footer-link">Facebook</a>
+
+                    <a href="#" class="footer-link">Instagram</a>
+
+                    <a href="#" class="footer-link">LinkedIn</a>
+
+                    <a href="#" class="footer-link">X</a>
+
+                    <a href="#" class="footer-link">YouTube</a>
+
+                </div>
+
+            </div>
+
+            <!-- Regulatory Notice -->
+
+            <div class="mt-8 text-center text-sm text-gray-500 leading-7">
+
+                <p>
+
+                    M-RICH Microfinance Bank is committed to
+                    responsible banking, customer protection and
+                    regulatory compliance.
+
+                </p>
+
+                <p class="mt-3">
+
+                    Regulatory licence numbers, NDIC membership
+                    details and other statutory disclosures will
+                    be displayed here once available.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- Close Main -->
+</main>
+
+</body>
+</html>

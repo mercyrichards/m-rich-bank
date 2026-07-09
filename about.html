@@ -1,0 +1,2411 @@
+<!DOCTYPE html>
+
+<!-- ==========================================================
+     M-RICH MICROFINANCE BANK
+     ABOUT PAGE
+
+     File: about.html
+
+     Purpose:
+     Introduces visitors to the M-RICH story,
+     mission, values and commitment.
+
+     Author:
+     Mercy Rich & Development Team
+
+     Mobile First
+     Built with HTML + Tailwind CSS
+=========================================================== -->
+
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta
+        name="description"
+        content="Learn about M-RICH Microfinance Bank, our mission, values, story and commitment to helping every dream grow.">
+
+    <meta
+        name="keywords"
+        content="Microfinance Bank, Digital Banking, Nigeria, Loans, Savings, M-RICH">
+
+    <meta
+        name="author"
+        content="M-RICH Development Team">
+
+    <!-- Browser Theme Color -->
+    <meta
+        name="theme-color"
+        content="#4E342E">
+
+    <!-- Title -->
+    <title>
+        About Us | M-RICH Microfinance Bank
+    </title>
+
+    <!-- Google Fonts -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind Output CSS -->
+
+    <link
+        rel="stylesheet"
+        href="./css/output.css">
+
+    <!-- Favicon -->
+
+    <link
+        rel="icon"
+        href="./assets/icons/favicon.ico">
+
+</head>
+
+<body
+    class="bg-white dark:bg-gray-950 text-gray-900 dark:text-white">
+
+<!-- ==========================================================
+     HEADER / NAVIGATION
+
+     NOTE:
+     This navbar is identical across all pages.
+     Eventually it will become a reusable component when we
+     migrate to a component-based framework.
+=========================================================== -->
+
+<header
+    class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-sm">
+
+    <nav
+        class="container-custom h-20 flex justify-between items-center">
+
+        <!-- Logo -->
+
+        <a
+            href="index.html"
+            class="flex items-center gap-3">
+
+            <img
+                src="./assets/images/M-Rich-logo.jpeg"
+                alt="M-RICH Logo"
+                class="w-12 h-12">
+
+            <div>
+
+                <h1
+                    class="text-2xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                    M-RICH
+
+                </h1>
+
+                <p
+                    class="text-xs text-gray-500">
+
+                    Helping Every Dream Grow
+
+                </p>
+
+            </div>
+
+        </a>
+
+        <!-- Desktop Navigation -->
+
+        <div
+            class="hidden lg:flex items-center gap-8">
+
+            <a href="index.html" class="nav-link">Home</a>
+
+            <a href="about.html"
+                class="text-[#D4AF37] font-semibold">
+
+                About
+
+            </a>
+
+            <a href="services.html" class="nav-link">Services</a>
+
+            <a href="login.html" class="nav-link">Login</a>
+
+            <a href="register.html"
+                class="btn-primary">
+
+                Open Account
+
+            </a>
+
+        </div>
+
+        <!-- Mobile Menu Button -->
+
+        <button
+            id="menu-btn"
+            class="lg:hidden">
+
+            <!-- We'll replace this with an SVG icon later -->
+
+            ☰
+
+        </button>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- ==========================================================
+     ABOUT HERO SECTION
+     ----------------------------------------------------------
+     Purpose:
+     Introduce visitors to the purpose behind M-RICH.
+     This section focuses on storytelling rather than
+     describing banking products.
+=========================================================== -->
+
+<section
+    class="relative overflow-hidden bg-linear-to-br from-[#FFF8F0] via-white to-[#F7F2EB] dark:from-gray-950 dark:via-gray-900 dark:to-gray-950">
+
+    <!-- Decorative Background Shapes -->
+
+    <div
+        class="absolute -top-24 -right-24 w-96 h-96 bg-[#D4AF37]/10 rounded-full blur-3xl">
+    </div>
+
+    <div
+        class="absolute -bottom-32 -left-32 w-96 h-96 bg-[#4E342E]/10 rounded-full blur-3xl">
+    </div>
+
+    <!-- Hero Container -->
+
+    <div
+        class="container-custom py-20 lg:py-28">
+
+        <div
+            class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- ======================================
+                 LEFT COLUMN
+            ======================================= -->
+
+            <div>
+
+                <!-- Page Label -->
+
+                <span
+                    class="section-badge">
+
+                    Our Story
+
+                </span>
+
+                <!-- Main Heading -->
+
+                <h1
+                    class="mt-8 text-5xl lg:text-6xl font-bold leading-tight">
+
+                    Every Dream
+
+                    <span class="text-[#D4AF37]">
+
+                        Begins With Belief.
+
+                    </span>
+
+                </h1>
+
+                <!-- Story -->
+
+                <p
+                    class="mt-8 text-lg leading-9 text-gray-600 dark:text-gray-300">
+
+                    Behind every successful entrepreneur,
+                    every thriving family,
+                    every growing business,
+                    and every brighter future,
+                    there is a decision to believe in something bigger.
+
+                </p>
+
+                <p
+                    class="mt-6 text-lg leading-9 text-gray-600 dark:text-gray-300">
+
+                    At <strong>M-RICH Microfinance Bank</strong>,
+                    we believe banking should never stand in the way
+                    of your dreams.
+                    It should empower them.
+
+                    That's why we're building a banking experience
+                    that is simple, secure, inclusive,
+                    and designed to help every individual,
+                    family and business move forward with confidence.
+
+                </p>
+
+                <!-- Brand Statement -->
+
+                <div
+                    class="mt-10 border-l-4 border-[#D4AF37] pl-6">
+
+                    <p
+                        class="text-2xl font-semibold leading-relaxed">
+
+                        "Helping Every Dream Grow."
+
+                    </p>
+
+                    <p
+                        class="mt-3 text-gray-500">
+
+                        More than our slogan.
+                        It's our commitment.
+
+                    </p>
+
+                </div>
+
+                <!-- CTA Buttons -->
+
+                <div
+                    class="mt-12 flex flex-col sm:flex-row gap-5">
+
+                    <a
+                        href="register.html"
+                        class="btn-primary">
+
+                        Start Your Journey
+
+                    </a>
+
+                    <a
+                        href="services.html"
+                        class="btn-secondary">
+
+                        Explore Our Services
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ======================================
+                 RIGHT COLUMN
+            ======================================= -->
+
+            <div
+                class="relative">
+
+                <!-- Image Grid -->
+
+                <div
+                    class="grid grid-cols-2 gap-5">
+
+                    <!-- Image 1 -->
+
+                    <img
+                        src="./assets/images/happy enterpreneur.jpeg"
+                        alt="Young entrepreneur using M-RICH banking services"
+                        class="rounded-3xl shadow-xl h-64 w-full object-cover">
+
+                    <!-- Image 2 -->
+
+                    <img
+                        src="./assets/images/happy family.jpeg"
+                        alt="Family planning their financial future"
+                        class="rounded-3xl shadow-xl h-80 w-full object-cover mt-10">
+
+                    <!-- Image 3 -->
+
+                    <img
+                        src="./assets/images/Small business owner.jpg"
+                        alt="Small business owner"
+                        class="rounded-3xl shadow-xl h-80 w-full object-cover -mt-10">
+
+                    <!-- Image 4 -->
+
+                    <img
+                        src="./assets/images/Happy student.jpeg"
+                        alt="Student achieving educational goals"
+                        class="rounded-3xl shadow-xl h-64 w-full object-cover">
+
+                </div>
+
+                <!-- Floating Brand Card -->
+
+                <div
+                    class="absolute bottom-8 left-8 bg-white dark:bg-gray-900 rounded-3xl shadow-2xl p-6 max-w-xs">
+
+                    <h3
+                        class="text-xl font-bold text-[#4E342E] dark:text-[#D4AF37]">
+
+                        Banking for Everyone
+
+                    </h3>
+
+                    <p
+                        class="mt-3 text-gray-600 dark:text-gray-300 text-sm leading-7">
+
+                        Whether you're opening your very first account
+                        or growing a successful business,
+                        M-RICH is here to support your journey.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     OUR JOURNEY
+     ----------------------------------------------------------
+     Purpose:
+     Tell the story behind M-RICH through a meaningful timeline.
+     Rather than focusing on company age, this section explains
+     how the vision for M-RICH came to life.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ===========================
+             Section Header
+        ============================ -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Our Journey
+
+            </span>
+
+            <h2
+                class="section-title mt-6">
+
+                Every Great Institution
+
+                <span class="text-[#D4AF37]">
+
+                    Begins With An Idea
+
+                </span>
+
+            </h2>
+
+            <p
+                class="section-text">
+
+                M-RICH wasn't created simply to become another
+                financial institution.
+
+                It was created because people deserve banking
+                that understands their dreams and helps them
+                achieve them.
+
+            </p>
+
+        </div>
+
+        <!-- ===========================
+             Timeline
+        ============================ -->
+
+        <div class="mt-20 relative">
+
+            <!-- Vertical Line -->
+
+            <div
+                class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-[#D4AF37]/30 -translate-x-1/2">
+            </div>
+
+            <!-- Timeline Item 1 -->
+
+            <div
+                class="relative grid md:grid-cols-2 gap-10 items-center mb-20">
+
+                <div class="md:text-right">
+
+                    <div
+                        class="inline-flex w-16 h-16 rounded-full bg-[#4E342E] text-white items-center justify-center text-2xl font-bold">
+
+                        01
+
+                    </div>
+
+                    <h3
+                        class="mt-6 text-2xl font-bold">
+
+                        A Vision Was Born
+
+                    </h3>
+
+                    <p
+                        class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        We imagined a bank where technology,
+                        trust and opportunity come together
+                        to help ordinary people accomplish
+                        extraordinary goals.
+
+                    </p>
+
+                </div>
+
+                <div></div>
+
+            </div>
+
+            <!-- Timeline Item 2 -->
+
+            <div
+                class="relative grid md:grid-cols-2 gap-10 items-center mb-20">
+
+                <div></div>
+
+                <div>
+
+                    <div
+                        class="inline-flex w-16 h-16 rounded-full bg-[#D4AF37] text-[#4E342E] items-center justify-center text-2xl font-bold">
+
+                        02
+
+                    </div>
+
+                    <h3
+                        class="mt-6 text-2xl font-bold">
+
+                        Listening To Communities
+
+                    </h3>
+
+                    <p
+                        class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        We recognized that people wanted more
+                        than banking.
+                        They wanted financial guidance,
+                        accessibility,
+                        speed and genuine support.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Timeline Item 3 -->
+
+            <div
+                class="relative grid md:grid-cols-2 gap-10 items-center mb-20">
+
+                <div class="md:text-right">
+
+                    <div
+                        class="inline-flex w-16 h-16 rounded-full bg-[#4E342E] text-white items-center justify-center text-2xl font-bold">
+
+                        03
+
+                    </div>
+
+                    <h3
+                        class="mt-6 text-2xl font-bold">
+
+                        Building For Everyone
+
+                    </h3>
+
+                    <p
+                        class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        Every product, every service and every
+                        experience is designed with one goal:
+                        making banking simple, inclusive and
+                        empowering for everyone.
+
+                    </p>
+
+                </div>
+
+                <div></div>
+
+            </div>
+
+            <!-- Timeline Item 4 -->
+
+            <div
+                class="relative grid md:grid-cols-2 gap-10 items-center">
+
+                <div></div>
+
+                <div>
+
+                    <div
+                        class="inline-flex w-16 h-16 rounded-full bg-[#D4AF37] text-[#4E342E] items-center justify-center text-2xl font-bold">
+
+                        04
+
+                    </div>
+
+                    <h3
+                        class="mt-6 text-2xl font-bold">
+
+                        The Future Starts Today
+
+                    </h3>
+
+                    <p
+                        class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        Our journey is only beginning.
+                        Every customer who joins M-RICH
+                        becomes part of a shared mission to
+                        build stronger businesses,
+                        healthier finances and brighter futures.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     MISSION • VISION • CORE VALUES
+     ----------------------------------------------------------
+     Purpose:
+     Define the purpose, direction and guiding principles
+     of M-RICH Microfinance Bank.
+=========================================================== -->
+
+<section class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- Section Header -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                What Drives Us
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Built On Purpose.
+
+                <span class="text-[#D4AF37]">
+
+                    Driven By Values.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Every decision we make is guided by a commitment
+                to help people build stronger financial futures.
+                Our mission, vision and values shape how we serve
+                our customers and our communities.
+
+            </p>
+
+        </div>
+
+        <!-- Mission & Vision -->
+
+        <div class="grid lg:grid-cols-2 gap-8 mt-16">
+
+            <!-- Mission -->
+
+            <article class="feature-card">
+
+                <div class="icon-brown">
+
+                    🎯
+
+                </div>
+
+                <h3 class="mt-6 text-3xl font-bold">
+
+                    Our Mission
+
+                </h3>
+
+                <p class="mt-5 text-gray-600 dark:text-gray-300 leading-8">
+
+                    To make banking simple, accessible and
+                    trustworthy, empowering individuals,
+                    families and businesses to grow with
+                    confidence every day.
+
+                </p>
+
+            </article>
+
+            <!-- Vision -->
+
+            <article class="feature-card">
+
+                <div class="icon-gold">
+
+                    🌍
+
+                </div>
+
+                <h3 class="mt-6 text-3xl font-bold">
+
+                    Our Vision
+
+                </h3>
+
+                <p class="mt-5 text-gray-600 dark:text-gray-300 leading-8">
+
+                    To become Africa's most trusted
+                    growth-focused digital bank,
+                    helping millions of people transform
+                    ambition into achievement.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <!-- Core Values -->
+
+        <div class="mt-20">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    Our Core Values
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    These principles guide every decision,
+                    every product and every customer experience.
+
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-12">
+
+                <!-- Trust -->
+
+                <article class="feature-card">
+
+                    <div class="icon-brown">🤝</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Trust
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        We earn confidence through honesty,
+                        transparency and responsible banking.
+
+                    </p>
+
+                </article>
+
+                <!-- Simplicity -->
+
+                <article class="feature-card">
+
+                    <div class="icon-gold">✨</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Simplicity
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        Banking should be clear,
+                        intuitive and easy to use.
+
+                    </p>
+
+                </article>
+
+                <!-- Innovation -->
+
+                <article class="feature-card">
+
+                    <div class="icon-brown">💡</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Innovation
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        We embrace technology to solve real
+                        financial challenges.
+
+                    </p>
+
+                </article>
+
+                <!-- Inclusion -->
+
+                <article class="feature-card">
+
+                    <div class="icon-gold">🌍</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Inclusion
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        Banking should be available to everyone,
+                        regardless of background.
+
+                    </p>
+
+                </article>
+
+                <!-- Excellence -->
+
+                <article class="feature-card">
+
+                    <div class="icon-brown">🏆</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Excellence
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        We continuously improve to deliver
+                        exceptional experiences.
+
+                    </p>
+
+                </article>
+
+                <!-- Growth -->
+
+                <article class="feature-card">
+
+                    <div class="icon-gold">🌱</div>
+
+                    <h4 class="mt-5 text-2xl font-bold">
+
+                        Growth
+
+                    </h4>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                        Your progress inspires ours.
+                        When you succeed, we succeed.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     WHY M-RICH EXISTS
+     ----------------------------------------------------------
+     Purpose:
+     Explain the deeper purpose behind M-RICH and reinforce
+     the brand promise of helping every dream grow.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- =========================================
+             Section Header
+        ========================================== -->
+
+        <div class="text-center max-w-4xl mx-auto">
+
+            <span class="section-badge">
+
+                Why We Exist
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Banking Should Build
+
+                <span class="text-[#D4AF37]">
+
+                    Better Futures.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                M-RICH exists because financial services should
+                do more than process transactions. They should
+                create opportunities, inspire confidence and help
+                people build the future they imagine for themselves.
+
+            </p>
+
+        </div>
+
+        <!-- =========================================
+             Brand Story
+        ========================================== -->
+
+        <div class="mt-20 grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- Left -->
+
+            <div>
+
+                <img
+                    src="./assets/images/why-mrich.jpg"
+                    alt="Customers building a better future with M-RICH"
+                    class="rounded-3xl shadow-2xl w-full object-cover">
+
+            </div>
+
+            <!-- Right -->
+
+            <div>
+
+                <h3 class="text-4xl font-bold leading-tight">
+
+                    We Don't Just Open Accounts.
+
+                    <span class="text-[#D4AF37]">
+
+                        We Open Possibilities.
+
+                    </span>
+
+                </h3>
+
+                <p class="mt-8 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    Every savings account represents a dream.
+                    Every loan supports an ambition.
+                    Every transfer strengthens a relationship.
+                    Every investment reflects hope for tomorrow.
+
+                </p>
+
+                <p class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    That's why M-RICH is committed to making
+                    banking more accessible, more human and
+                    more empowering for every customer we serve.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- =========================================
+             Our Beliefs
+        ========================================== -->
+
+        <div class="mt-24">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    What We Believe
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    These beliefs influence every product,
+                    service and experience we create.
+
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mt-14">
+
+                <!-- Belief 1 -->
+
+                <div class="feature-card flex gap-5">
+
+                    <div class="icon-gold shrink-0">
+
+                        01
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-2xl font-bold">
+
+                            We Believe Everyone Deserves Opportunity
+
+                        </h4>
+
+                        <p class="mt-3 text-gray-600 dark:text-gray-300 leading-7">
+
+                            Banking should help people unlock
+                            opportunities regardless of where
+                            they begin.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Belief 2 -->
+
+                <div class="feature-card flex gap-5">
+
+                    <div class="icon-brown shrink-0">
+
+                        02
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-2xl font-bold">
+
+                            We Believe Trust Is Earned
+
+                        </h4>
+
+                        <p class="mt-3 text-gray-600 dark:text-gray-300 leading-7">
+
+                            Every interaction is an opportunity
+                            to build confidence through honesty,
+                            security and transparency.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Belief 3 -->
+
+                <div class="feature-card flex gap-5">
+
+                    <div class="icon-gold shrink-0">
+
+                        03
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-2xl font-bold">
+
+                            We Believe Technology Should Empower
+
+                        </h4>
+
+                        <p class="mt-3 text-gray-600 dark:text-gray-300 leading-7">
+
+                            Innovation should remove barriers,
+                            simplify banking and save valuable
+                            time for our customers.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Belief 4 -->
+
+                <div class="feature-card flex gap-5">
+
+                    <div class="icon-brown shrink-0">
+
+                        04
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-2xl font-bold">
+
+                            We Believe Growth Is For Everyone
+
+                        </h4>
+
+                        <p class="mt-3 text-gray-600 dark:text-gray-300 leading-7">
+
+                            Whether you're starting small or
+                            thinking big, M-RICH is here to
+                            support your next step.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- =========================================
+             Brand Quote
+        ========================================== -->
+
+        <div class="mt-24">
+
+            <div class="bg-[#4E342E] rounded-4xl p-12 text-center text-white shadow-xl">
+
+                <p class="text-3xl lg:text-4xl font-bold leading-relaxed">
+
+                    "We measure our success by the progress
+                    our customers make."
+
+                </p>
+
+                <p class="mt-6 text-[#F5E8C7] text-lg">
+
+                    — The M-RICH Promise
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     GROWING TOGETHER
+     ----------------------------------------------------------
+     Purpose:
+     Showcase M-RICH's commitments and provide a framework
+     for displaying verified growth metrics as the institution
+     expands.
+=========================================================== -->
+
+<section class="py-24 bg-[#FFF8F0] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Growing Together
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Every Number
+
+                <span class="text-[#D4AF37]">
+
+                    Represents A Dream.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                At M-RICH, we don't measure success only by
+                financial growth. We measure it by the people
+                we empower, the businesses we support and the
+                communities we help build.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Our Commitments
+        =========================================== -->
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+
+            <article class="feature-card text-center">
+
+                <div class="icon-brown mx-auto">
+
+                    🛡
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Security First
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Protecting every customer,
+                    every account and every transaction.
+
+                </p>
+
+            </article>
+
+            <article class="feature-card text-center">
+
+                <div class="icon-gold mx-auto">
+
+                    📱
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Mobile First
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Banking designed for today's
+                    connected world.
+
+                </p>
+
+            </article>
+
+            <article class="feature-card text-center">
+
+                <div class="icon-brown mx-auto">
+
+                    ⚡
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Fast Service
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Quick, reliable and seamless
+                    banking experiences.
+
+                </p>
+
+            </article>
+
+            <article class="feature-card text-center">
+
+                <div class="icon-gold mx-auto">
+
+                    ❤️
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Customer First
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Every decision begins
+                    with our customers.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <!-- ==========================================
+             Launch Metrics
+             NOTE:
+             Replace these values with verified figures
+             after launch.
+        =========================================== -->
+
+        <div class="mt-24">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    Our Growth Journey
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    The figures below are sample placeholders
+                    for development. Replace them with verified
+                    metrics as M-RICH grows.
+
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-14">
+
+                <!-- Metric 1 -->
+
+                <div class="feature-card text-center">
+
+                    <h3 class="text-5xl font-bold text-[#D4AF37]">
+
+                        0+
+
+                    </h3>
+
+                    <p class="mt-4 font-semibold">
+
+                        Customers (Launch)
+
+                    </p>
+
+                </div>
+
+                <!-- Metric 2 -->
+
+                <div class="feature-card text-center">
+
+                    <h3 class="text-5xl font-bold text-[#D4AF37]">
+
+                        0+
+
+                    </h3>
+
+                    <p class="mt-4 font-semibold">
+
+                        Loans Processed
+
+                    </p>
+
+                </div>
+
+                <!-- Metric 3 -->
+
+                <div class="feature-card text-center">
+
+                    <h3 class="text-5xl font-bold text-[#D4AF37]">
+
+                        24/7
+
+                    </h3>
+
+                    <p class="mt-4 font-semibold">
+
+                        Digital Banking
+
+                    </p>
+
+                </div>
+
+                <!-- Metric 4 -->
+
+                <div class="feature-card text-center">
+
+                    <h3 class="text-5xl font-bold text-[#D4AF37]">
+
+                        100%
+
+                    </h3>
+
+                    <p class="mt-4 font-semibold">
+
+                        Commitment To Growth
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Closing Statement
+        =========================================== -->
+
+        <div class="mt-24 text-center">
+
+            <div class="bg-white dark:bg-gray-800 rounded-4xl p-12 shadow-xl">
+
+                <h3 class="text-3xl lg:text-4xl font-bold">
+
+                    The Best Numbers
+
+                    <span class="text-[#D4AF37]">
+
+                        Are Yet To Come.
+
+                    </span>
+
+                </h3>
+
+                <p class="mt-6 max-w-3xl mx-auto text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    Every account opened,
+                    every business supported,
+                    every dream achieved
+                    becomes another milestone
+                    in the M-RICH story.
+
+                    We're just getting started.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     LEADERSHIP & TEAM
+     ----------------------------------------------------------
+     Purpose:
+     Introduce the leadership philosophy and the people
+     behind M-RICH.
+=========================================================== -->
+
+<section class="py-24 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Leadership & Team
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                People First.
+
+                <span class="text-[#D4AF37]">
+
+                    Always.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                Behind every product, every service and every
+                customer experience is a team committed to
+                building trust, creating opportunities and
+                helping every dream grow.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Leadership Philosophy
+        =========================================== -->
+
+        <div class="mt-20 bg-[#4E342E] rounded-4xl p-12 text-white shadow-xl">
+
+            <h3 class="text-3xl lg:text-4xl font-bold">
+
+                Our Leadership Philosophy
+
+            </h3>
+
+            <p class="mt-8 text-lg leading-8 text-gray-200">
+
+                We believe leadership is about service.
+                Every decision we make should improve the lives
+                of our customers, strengthen our communities and
+                create lasting value.
+
+            </p>
+
+            <p class="mt-6 text-lg leading-8 text-gray-200">
+
+                We listen carefully, act responsibly and remain
+                accountable because trust is earned through
+                consistent actions—not promises.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Executive Team
+             Replace placeholder content with actual
+             executives when available.
+        =========================================== -->
+
+        <div class="mt-24">
+
+            <div class="text-center">
+
+                <h3 class="text-4xl font-bold">
+
+                    Meet Our Leadership Team
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    The profiles below are placeholders for
+                    development and should be updated with the
+                    bank's actual leadership team.
+
+                </p>
+
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-14">
+
+                <!-- CEO -->
+
+                <article class="feature-card text-center">
+
+                    <img
+                        src="./assets/images/Mercy.jpg"
+                        alt="Chief Executive Officer"
+                        class="w-40 h-40 rounded-full object-cover mx-auto">
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                       Nnam Mercy
+
+                    </h4>
+
+                    <p class="text-[#D4AF37] font-semibold mt-2">
+
+                        Chief Executive Officer
+
+                    </p>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 text-sm leading-7">
+
+                        Providing strategic direction and
+                        ensuring M-RICH delivers on its mission.
+
+                    </p>
+
+                </article>
+
+                <!-- COO -->
+
+                <article class="feature-card text-center">
+
+                    <img
+                        src="./assets/images/Aminyene Mirayibu.jpeg"
+                        alt="Chief Operating Officer"
+                        class="w-40 h-40 rounded-full object-cover mx-auto">
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Aminyene Mirayibu
+
+                    </h4>
+
+                    <p class="text-[#D4AF37] font-semibold mt-2">
+
+                        Chief Operating Officer
+
+                    </p>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 text-sm leading-7">
+
+                        Leading operational excellence and
+                        delivering exceptional customer service.
+
+                    </p>
+
+                </article>
+
+                <!-- CTO -->
+
+                <article class="feature-card text-center">
+
+                    <img
+                        src="./assets/images/Kamsiyochukwu Chidera.jpeg"
+                        alt="Chief Technology Officer"
+                        class="w-40 h-40 rounded-full object-cover mx-auto">
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Kamsiyochukwu Chidera
+
+                    </h4>
+
+                    <p class="text-[#D4AF37] font-semibold mt-2">
+
+                        Chief Technology Officer
+
+                    </p>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 text-sm leading-7">
+
+                        Building secure, reliable and innovative
+                        digital banking solutions.
+
+                    </p>
+
+                </article>
+
+                <!-- CFO -->
+
+                <article class="feature-card text-center">
+
+                    <img
+                        src="./assets/images/Chidalu Mfoniso.jpg"
+                        alt="Chief Financial Officer"
+                        class="w-40 h-40 rounded-full object-cover mx-auto">
+
+                    <h4 class="mt-6 text-2xl font-bold">
+
+                        Chidalu Mfoniso
+
+                    </h4>
+
+                    <p class="text-[#D4AF37] font-semibold mt-2">
+
+                        Chief Financial Officer
+
+                    </p>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 text-sm leading-7">
+
+                        Maintaining financial strength,
+                        transparency and sustainable growth.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Our People
+        =========================================== -->
+
+        <div class="mt-24 bg-[#FFF8F0] dark:bg-gray-900 rounded-4xl p-12">
+
+            <div class="text-center max-w-3xl mx-auto">
+
+                <h3 class="text-3xl lg:text-4xl font-bold">
+
+                    More Than A Team
+
+                </h3>
+
+                <p class="mt-8 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    Every member of M-RICH contributes to a
+                    culture of integrity, innovation and service.
+                    Whether supporting customers, developing new
+                    technology or strengthening operations, we
+                    work together with one purpose:
+
+                    <span class="font-semibold text-[#4E342E] dark:text-[#D4AF37]">
+                        Helping Every Dream Grow.
+                    </span>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     COMMUNITY COMMITMENT
+     ----------------------------------------------------------
+     Purpose:
+     Demonstrate M-RICH's long-term commitment to people,
+     education and sustainable community development.
+=========================================================== -->
+
+<section class="py-24 bg-linear-to-br from-[#FFF8F0] via-white to-[#F8F5EF] dark:from-gray-900 dark:via-gray-950 dark:to-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Heading
+        =========================================== -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Growing Stronger Together
+
+            </span>
+
+            <h2 class="section-title mt-6">
+
+                Our Commitment
+
+                <span class="text-[#D4AF37]">
+
+                    Goes Beyond Banking.
+
+                </span>
+
+            </h2>
+
+            <p class="section-text">
+
+                We believe stronger communities create stronger
+                economies. That's why we're committed to helping
+                people gain knowledge, build businesses and
+                unlock opportunities that last for generations.
+
+            </p>
+
+        </div>
+
+        <!-- ==========================================
+             Community Pillars
+        =========================================== -->
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+
+            <!-- Financial Literacy -->
+
+            <article class="feature-card text-center">
+
+                <div class="icon-gold mx-auto">
+
+                    📚
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Financial Literacy
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+
+                    Through workshops, digital content and
+                    practical education, we aim to help people
+                    make informed financial decisions.
+
+                </p>
+
+            </article>
+
+            <!-- Entrepreneurship -->
+
+            <article class="feature-card text-center">
+
+                <div class="icon-brown mx-auto">
+
+                    🚀
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Entrepreneurship
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+
+                    We support entrepreneurs with banking
+                    solutions, financial tools and opportunities
+                    that help businesses grow sustainably.
+
+                </p>
+
+            </article>
+
+            <!-- Youth Development -->
+
+            <article class="feature-card text-center">
+
+                <div class="icon-gold mx-auto">
+
+                    🎓
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Youth Development
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+
+                    We invest in the next generation by promoting
+                    financial education, digital skills and
+                    entrepreneurial thinking.
+
+                </p>
+
+            </article>
+
+            <!-- Community Growth -->
+
+            <article class="feature-card text-center">
+
+                <div class="icon-brown mx-auto">
+
+                    🌍
+
+                </div>
+
+                <h3 class="mt-6 text-2xl font-bold">
+
+                    Community Growth
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300 leading-7">
+
+                    We seek partnerships that strengthen local
+                    communities and create opportunities for
+                    shared progress.
+
+                </p>
+
+            </article>
+
+        </div>
+
+        <!-- ==========================================
+             Community Promise
+        =========================================== -->
+
+        <div class="mt-24 grid lg:grid-cols-2 gap-12 items-center">
+
+            <!-- Image -->
+
+            <div>
+
+                <img
+                    src="./assets/images/community.jpg"
+                    alt="M-RICH supporting local communities"
+                    class="rounded-4xl shadow-2xl w-full object-cover">
+
+            </div>
+
+            <!-- Text -->
+
+            <div>
+
+                <span class="section-badge">
+
+                    Our Promise
+
+                </span>
+
+                <h3 class="mt-6 text-4xl font-bold leading-tight">
+
+                    When Communities Grow,
+
+                    <span class="text-[#D4AF37]">
+
+                        We All Grow.
+
+                    </span>
+
+                </h3>
+
+                <p class="mt-8 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    We are committed to building lasting
+                    relationships with the people and
+                    communities we serve. Success isn't only
+                    measured by financial results—it is also
+                    reflected in the opportunities created,
+                    businesses supported and lives positively
+                    impacted.
+
+                </p>
+
+                <p class="mt-6 text-lg leading-8 text-gray-600 dark:text-gray-300">
+
+                    Our vision is to be remembered not only as
+                    a trusted financial institution, but also
+                    as a partner that contributed to stronger
+                    communities and brighter futures.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             Community Quote
+        =========================================== -->
+
+        <div class="mt-24">
+
+            <div class="bg-[#4E342E] rounded-4xl p-12 text-center text-white shadow-xl">
+
+                <p class="text-3xl lg:text-4xl font-bold leading-relaxed">
+
+                    "Helping every dream grow means investing
+                    in the people and communities behind those
+                    dreams."
+
+                </p>
+
+                <p class="mt-6 text-[#F5E8C7] text-lg">
+
+                    — M-RICH Community Commitment
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     CALL TO ACTION
+     ----------------------------------------------------------
+     Purpose:
+     Encourage visitors to become part of the M-RICH journey.
+=========================================================== -->
+
+<section class="py-24 bg-[#4E342E] text-white relative overflow-hidden">
+
+    <!-- Decorative Background -->
+
+    <div
+        class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#D4AF37]/20 blur-3xl">
+    </div>
+
+    <div
+        class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-white/10 blur-3xl">
+    </div>
+
+    <div class="container-custom relative z-10">
+
+        <!-- Heading -->
+
+        <div class="max-w-4xl mx-auto text-center">
+
+            <span
+                class="inline-block px-5 py-2 rounded-full bg-[#D4AF37] text-[#4E342E] font-semibold">
+
+                Join the M-RICH Family
+
+            </span>
+
+            <h2
+                class="mt-8 text-5xl lg:text-6xl font-bold leading-tight">
+
+                Your Journey
+
+                <span class="text-[#D4AF37]">
+
+                    Starts With One Decision.
+
+                </span>
+
+            </h2>
+
+            <p
+                class="mt-8 text-lg lg:text-xl leading-9 text-gray-200">
+
+                Whether you're saving for tomorrow,
+                growing your business,
+                supporting your family
+                or pursuing your biggest ambitions,
+                M-RICH is ready to grow with you.
+
+            </p>
+
+        </div>
+
+        <!-- CTA Cards -->
+
+        <div
+            class="grid md:grid-cols-3 gap-8 mt-20">
+
+            <!-- Card 1 -->
+
+            <article
+                class="bg-white text-gray-900 rounded-4xl p-8 shadow-2xl">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    💳
+
+                </div>
+
+                <h3
+                    class="mt-8 text-2xl font-bold">
+
+                    Open an Account
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 leading-8">
+
+                    Start your financial journey with a secure,
+                    simple and reliable banking experience.
+
+                </p>
+
+                <a
+                    href="register.html"
+                    class="btn-primary mt-8 inline-flex">
+
+                    Get Started
+
+                </a>
+
+            </article>
+
+            <!-- Card 2 -->
+
+            <article
+                class="bg-white text-gray-900 rounded-4xl p-8 shadow-2xl">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#4E342E] text-white flex items-center justify-center text-3xl">
+
+                    🚀
+
+                </div>
+
+                <h3
+                    class="mt-8 text-2xl font-bold">
+
+                    Explore Services
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 leading-8">
+
+                    Discover digital banking,
+                    savings,
+                    transfers,
+                    loans and more.
+
+                </p>
+
+                <a
+                    href="services.html"
+                    class="btn-secondary mt-8 inline-flex">
+
+                    View Services
+
+                </a>
+
+            </article>
+
+            <!-- Card 3 -->
+
+            <article
+                class="bg-white text-gray-900 rounded-4xl p-8 shadow-2xl">
+
+                <div
+                    class="w-16 h-16 rounded-2xl bg-[#D4AF37] flex items-center justify-center text-3xl">
+
+                    🤝
+
+                </div>
+
+                <h3
+                    class="mt-8 text-2xl font-bold">
+
+                    Speak With Us
+
+                </h3>
+
+                <p
+                    class="mt-4 text-gray-600 leading-8">
+
+                    Our support team is ready to answer your
+                    questions and guide you every step of the way.
+
+                </p>
+
+                <a
+                    href="contact.html"
+                    class="btn-primary mt-8 inline-flex">
+
+                    Contact Us
+
+                </a>
+
+            </article>
+
+        </div>
+
+        <!-- Closing Statement -->
+
+        <div
+            class="mt-20 max-w-3xl mx-auto text-center">
+
+            <h3
+                class="text-3xl font-bold">
+
+                Banking for Everyone.
+
+                <span class="text-[#D4AF37]">
+
+                    Growing With Everyone.
+
+                </span>
+
+            </h3>
+
+            <p
+                class="mt-6 text-lg leading-8 text-gray-200">
+
+                At M-RICH, we believe every dream deserves the
+                opportunity to grow. We're here to provide the
+                tools, support and trusted partnership that help
+                turn aspirations into achievements.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FOOTER
+     ----------------------------------------------------------
+     Reusable Footer
+     Use this footer across all pages.
+=========================================================== -->
+
+<footer
+    class="bg-gray-950 text-gray-300">
+
+    <div
+        class="container-custom py-20">
+
+        <div
+            class="grid gap-12 md:grid-cols-2 lg:grid-cols-6">
+
+            <!-- =====================================
+                 Brand
+            ====================================== -->
+
+            <div class="lg:col-span-2">
+
+                <a
+                    href="index.html"
+                    class="flex items-center gap-3">
+
+                    <img
+                        src="./assets/icons/logo.svg"
+                        alt="M-RICH Logo"
+                        class="w-14">
+
+                    <div>
+
+                        <h3
+                            class="text-3xl font-bold text-white">
+
+                            M-RICH
+
+                        </h3>
+
+                        <p
+                            class="text-[#D4AF37]">
+
+                            Helping Every Dream Grow
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <p
+                    class="mt-8 leading-8">
+
+                    M-RICH is building a modern banking experience
+                    that empowers individuals, families and
+                    businesses through secure, accessible and
+                    innovative financial solutions.
+
+                </p>
+
+                <!-- Social -->
+
+                <div
+                    class="flex gap-4 mt-8">
+
+                    <a href="#"
+                        class="footer-social">
+
+                        FB
+
+                    </a>
+
+                    <a href="#"
+                        class="footer-social">
+
+                        IN
+
+                    </a>
+
+                    <a href="#"
+                        class="footer-social">
+
+                        IG
+
+                    </a>
+
+                    <a href="#"
+                        class="footer-social">
+
+                        X
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Company -->
+
+            <div>
+
+                <h4
+                    class="footer-title">
+
+                    Company
+
+                </h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="about.html">About Us</a></li>
+
+                    <li><a href="#">Careers</a></li>
+
+                    <li><a href="#">News</a></li>
+
+                    <li><a href="#">Blog</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Products -->
+
+            <div>
+
+                <h4
+                    class="footer-title">
+
+                    Products
+
+                </h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="services.html">Savings</a></li>
+
+                    <li><a href="services.html">Loans</a></li>
+
+                    <li><a href="services.html">Transfers</a></li>
+
+                    <li><a href="services.html">Bill Payments</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Support -->
+
+            <div>
+
+                <h4
+                    class="footer-title">
+
+                    Support
+
+                </h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">Help Centre</a></li>
+
+                    <li><a href="#">FAQs</a></li>
+
+                    <li><a href="#">Security</a></li>
+
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Legal -->
+
+            <div>
+
+                <h4
+                    class="footer-title">
+
+                    Legal
+
+                </h4>
+
+                <ul class="footer-links">
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                    <li><a href="#">Terms of Use</a></li>
+
+                    <li><a href="#">Cookies</a></li>
+
+                    <li><a href="#">Compliance</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+
+        <div
+            class="border-t border-gray-800 my-12">
+        </div>
+
+        <!-- Bottom Footer -->
+
+        <div
+            class="flex flex-col lg:flex-row justify-between gap-6 items-center">
+
+            <p
+                class="text-sm text-gray-500 text-center lg:text-left">
+
+                © 2026 M-RICH Microfinance Bank.
+                All Rights Reserved.
+
+            </p>
+
+            <p
+                class="text-sm text-gray-500 text-center">
+
+                Banking for Everyone • Helping Every Dream Grow
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+</main>
+
+<!-- JavaScript -->
+
+<script src="./assets/js/app.js"></script>
+
+</body>
+
+</html>

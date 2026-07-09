@@ -1,0 +1,3590 @@
+<!-- ==========================================================
+     M-RICH MICROFINANCE BANK
+     FILE: dashboard.html
+
+     PURPOSE:
+     Customer dashboard after successful login.
+
+     AUTHOR:
+     M-RICH Frontend Team
+
+     TECH STACK:
+     HTML5
+     Tailwind CSS
+
+     NOTE:
+     This is the authenticated area of the application.
+=========================================================== -->
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser Compatibility -->
+    <meta
+        http-equiv="X-UA-Compatible"
+        content="IE=edge">
+
+    <!-- SEO -->
+
+    <title>
+
+        Dashboard | M-RICH Microfinance Bank
+
+    </title>
+
+    <meta
+        name="description"
+        content="Manage your M-RICH Microfinance Bank account securely. Transfer funds, pay bills, save, apply for loans and monitor your finances.">
+
+    <meta
+        name="author"
+        content="M-RICH Frontend Team">
+
+    <!-- Tailwind CSS -->
+
+    <link
+        rel="stylesheet"
+        href="./css/output.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body
+class="bg-[#F8F5EF]
+dark:bg-gray-950
+text-[#2D1F1A]
+dark:text-white
+font-[Poppins]
+transition-colors
+duration-300">
+
+<!-- ==========================================================
+     PAGE WRAPPER
+=========================================================== -->
+
+<div class="min-h-screen flex flex-col">
+
+<!-- ==========================================================
+     DASHBOARD HEADER
+=========================================================== -->
+
+<header
+class="sticky
+top-0
+z-50
+bg-white/90
+dark:bg-gray-900/90
+backdrop-blur-lg
+border-b
+border-gray-200
+dark:border-gray-800">
+
+<div class="container-custom">
+
+<div class="flex items-center justify-between h-20">
+
+<!-- ==========================================
+     LEFT SIDE
+=========================================== -->
+
+<div class="flex items-center gap-4">
+
+<!-- Mobile Menu Button -->
+
+<button
+id="mobile-menu-button"
+class="lg:hidden text-3xl">
+
+☰
+
+</button>
+
+<!-- Logo -->
+
+<a
+href="dashboard.html"
+class="flex items-center gap-3">
+
+<img
+src="./assets/images/M-Rich-logo.jpeg"
+alt="M-RICH Logo"
+class="w-12 h-12">
+
+<div>
+
+<h2 class="font-bold text-xl">
+
+M-RICH
+
+</h2>
+
+<p class="text-xs text-gray-500">
+
+Microfinance Bank
+
+</p>
+
+</div>
+
+</a>
+
+</div>
+
+<!-- ==========================================
+     DESKTOP NAVIGATION
+=========================================== -->
+
+<nav
+class="hidden
+lg:flex
+items-center
+gap-8">
+
+<a href="dashboard.html" class="nav-link">
+
+🏠 Dashboard
+
+</a>
+
+<a href="#" class="nav-link">
+
+💸 Transfer
+
+</a>
+
+<a href="#" class="nav-link">
+
+💳 Cards
+
+</a>
+
+<a href="#" class="nav-link">
+
+💰 Loans
+
+</a>
+
+<a href="#" class="nav-link">
+
+📊 Savings
+
+</a>
+
+<a href="#" class="nav-link">
+
+🎁 Rewards
+
+</a>
+
+</nav>
+
+<!-- ==========================================
+     RIGHT SIDE
+=========================================== -->
+
+<div class="flex items-center gap-4">
+
+<!-- Search -->
+
+<div class="hidden md:block relative">
+
+<input
+type="search"
+placeholder="Search..."
+class="auth-input pl-10 w-64">
+
+<span
+class="absolute
+left-4
+top-1/2
+-transform
+-translate-y-1/2">
+
+🔍
+
+</span>
+
+</div>
+
+<!-- Notifications -->
+
+<button
+class="relative text-2xl">
+
+🔔
+
+<span
+class="absolute
+-top-1
+-right-1
+w-2.5
+h-2.5
+bg-red-500
+rounded-full">
+
+</span>
+
+</button>
+
+<!-- Theme Toggle -->
+
+<button
+id="theme-toggle"
+class="text-2xl">
+
+🌙
+
+</button>
+
+<!-- User Profile -->
+
+<button
+class="flex items-center gap-3">
+
+<img
+src="./assets/images/avatar-placeholder.png"
+alt="Profile Picture"
+class="w-11 h-11 rounded-full border-2 border-[#D4AF37]">
+
+<div class="hidden md:block text-left">
+
+<h3 class="font-semibold">
+
+Mercy
+
+</h3>
+
+<p class="text-xs text-gray-500">
+
+Verified Customer
+
+</p>
+
+</div>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ==========================================================
+     MOBILE NAVIGATION
+=========================================================== -->
+
+<div
+id="mobile-menu"
+class="hidden lg:hidden bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800">
+
+<div class="container-custom py-6">
+
+<nav class="flex flex-col gap-5">
+
+<a href="dashboard.html" class="nav-link">
+
+🏠 Dashboard
+
+</a>
+
+<a href="#" class="nav-link">
+
+💸 Transfer
+
+</a>
+
+<a href="#" class="nav-link">
+
+💳 Cards
+
+</a>
+
+<a href="#" class="nav-link">
+
+💰 Loans
+
+</a>
+
+<a href="#" class="nav-link">
+
+📊 Savings
+
+</a>
+
+<a href="#" class="nav-link">
+
+🎁 Rewards
+
+</a>
+
+<a href="#" class="nav-link">
+
+⚙ Settings
+
+</a>
+
+<a href="index.html" class="nav-link">
+
+🚪 Logout
+
+</a>
+
+</nav>
+
+</div>
+
+</div>
+
+<!-- ==========================================================
+     MAIN CONTENT
+     Dashboard sections begin below.
+=========================================================== -->
+
+<main class="flex-1">
+
+<!-- Part 2 Starts Here -->
+
+<!-- ==========================================================
+     DASHBOARD HERO
+     ----------------------------------------------------------
+     Purpose:
+     Welcome the customer and display their
+     primary banking information.
+=========================================================== -->
+
+<section class="py-10 lg:py-14">
+
+    <div class="container-custom">
+
+        <div class="grid lg:grid-cols-3 gap-8">
+
+            <!-- ==========================================
+                 LEFT COLUMN
+                 Welcome Section
+            =========================================== -->
+
+            <div class="lg:col-span-2">
+
+                <span class="section-badge">
+
+                    Welcome Back 👋
+
+                </span>
+
+                <h1 class="mt-6 text-4xl lg:text-5xl font-extrabold leading-tight">
+
+                    Good Morning,
+
+                    <span class="text-[#D4AF37]">
+
+                        Mercy
+
+                    </span>
+
+                </h1>
+
+                <p class="mt-5 text-lg text-gray-600 dark:text-gray-300 leading-8">
+
+                    Welcome back to M-RICH Microfinance Bank.
+                    Every step you take today brings you closer
+                    to achieving your financial goals.
+
+                </p>
+
+                <!-- Status -->
+
+                <div class="flex flex-wrap gap-4 mt-8">
+
+                    <div class="stats-card">
+
+                        ✅ Verified Account
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        📅 Thursday, 9 July 2026
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        🔒 Secure Session
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ==========================================
+                 RIGHT COLUMN
+                 Motivation Card
+            =========================================== -->
+
+            <div>
+
+                <div class="rounded-3xl bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-8 shadow-xl">
+
+                    <span class="text-[#D4AF37] font-semibold">
+
+                        Today's Inspiration
+
+                    </span>
+
+                    <h3 class="mt-6 text-3xl font-bold leading-snug">
+
+                        Helping Every Dream Grow.
+
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-200">
+
+                        Small financial decisions made consistently
+                        create extraordinary results over time.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             PRIMARY ACCOUNT CARD
+        =========================================== -->
+
+        <div class="mt-12">
+
+            <div class="rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white shadow-2xl p-8 lg:p-10">
+
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+
+                    <!-- Balance -->
+
+                    <div>
+
+                        <p class="text-gray-200">
+
+                            Available Balance
+
+                        </p>
+
+                        <h2
+                            id="balance"
+                            class="mt-3 text-5xl font-extrabold">
+
+                            ₦1,250,000.00
+
+                        </h2>
+
+                        <button
+                            id="toggle-balance"
+                            class="mt-5 text-[#D4AF37] hover:underline">
+
+                            👁 Hide Balance
+
+                        </button>
+
+                    </div>
+
+                    <!-- Account Details -->
+
+                    <div class="grid sm:grid-cols-2 gap-8">
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Number
+
+                            </p>
+
+                            <div class="flex items-center gap-3 mt-2">
+
+                                <span class="text-2xl font-bold">
+
+                                    1234567890
+
+                                </span>
+
+                                <button
+                                    title="Copy"
+                                    class="text-[#D4AF37]">
+
+                                    📋
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Type
+
+                            </p>
+
+                            <h3 class="mt-2 text-2xl font-bold">
+
+                                Savings
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Quick Actions -->
+
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-5 mt-12">
+
+                    <a href="#" class="feature-card text-center">
+
+                        💸
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Transfer
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📲
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Airtime
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        🌐
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Data
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💡
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Bills
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💰
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Loans
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📷
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Scan & Pay
+
+                        </h4>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     DASHBOARD HERO
+     ----------------------------------------------------------
+     Purpose:
+     Welcome the customer and display their
+     primary banking information.
+=========================================================== -->
+
+<section class="py-10 lg:py-14">
+
+    <div class="container-custom">
+
+        <div class="grid lg:grid-cols-3 gap-8">
+
+            <!-- ==========================================
+                 LEFT COLUMN
+                 Welcome Section
+            =========================================== -->
+
+            <div class="lg:col-span-2">
+
+                <span class="section-badge">
+
+                    Welcome Back 👋
+
+                </span>
+
+                <h1 class="mt-6 text-4xl lg:text-5xl font-extrabold leading-tight">
+
+                    Good Morning,
+
+                    <span class="text-[#D4AF37]">
+
+                        Mercy
+
+                    </span>
+
+                </h1>
+
+                <p class="mt-5 text-lg text-gray-600 dark:text-gray-300 leading-8">
+
+                    Welcome back to M-RICH Microfinance Bank.
+                    Every step you take today brings you closer
+                    to achieving your financial goals.
+
+                </p>
+
+                <!-- Status -->
+
+                <div class="flex flex-wrap gap-4 mt-8">
+
+                    <div class="stats-card">
+
+                        ✅ Verified Account
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        📅 Thursday, 9 July 2026
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        🔒 Secure Session
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ==========================================
+                 RIGHT COLUMN
+                 Motivation Card
+            =========================================== -->
+
+            <div>
+
+                <div class="rounded-3xl bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-8 shadow-xl">
+
+                    <span class="text-[#D4AF37] font-semibold">
+
+                        Today's Inspiration
+
+                    </span>
+
+                    <h3 class="mt-6 text-3xl font-bold leading-snug">
+
+                        Helping Every Dream Grow.
+
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-200">
+
+                        Small financial decisions made consistently
+                        create extraordinary results over time.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             PRIMARY ACCOUNT CARD
+        =========================================== -->
+
+        <div class="mt-12">
+
+            <div class="rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white shadow-2xl p-8 lg:p-10">
+
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+
+                    <!-- Balance -->
+
+                    <div>
+
+                        <p class="text-gray-200">
+
+                            Available Balance
+
+                        </p>
+
+                        <h2
+                            id="balance"
+                            class="mt-3 text-5xl font-extrabold">
+
+                            ₦1,250,000.00
+
+                        </h2>
+
+                        <button
+                            id="toggle-balance"
+                            class="mt-5 text-[#D4AF37] hover:underline">
+
+                            👁 Hide Balance
+
+                        </button>
+
+                    </div>
+
+                    <!-- Account Details -->
+
+                    <div class="grid sm:grid-cols-2 gap-8">
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Number
+
+                            </p>
+
+                            <div class="flex items-center gap-3 mt-2">
+
+                                <span class="text-2xl font-bold">
+
+                                    1234567890
+
+                                </span>
+
+                                <button
+                                    title="Copy"
+                                    class="text-[#D4AF37]">
+
+                                    📋
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Type
+
+                            </p>
+
+                            <h3 class="mt-2 text-2xl font-bold">
+
+                                Savings
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Quick Actions -->
+
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-5 mt-12">
+
+                    <a href="#" class="feature-card text-center">
+
+                        💸
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Transfer
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📲
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Airtime
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        🌐
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Data
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💡
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Bills
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💰
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Loans
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📷
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Scan & Pay
+
+                        </h4>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     M-RICH FINANCIAL HUB
+     ----------------------------------------------------------
+     Purpose:
+     Central location for all everyday banking
+     services and transactions.
+=========================================================== -->
+
+<section class="py-20 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             Section Header
+        =========================================== -->
+
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+
+            <div>
+
+                <span class="section-badge">
+
+                    M-RICH Financial Hub
+
+                </span>
+
+                <h2 class="section-title mt-5">
+
+                    Everything You Need,
+                    All in One Place.
+
+                </h2>
+
+                <p class="section-text">
+
+                    Access your everyday banking services quickly
+                    from one convenient dashboard.
+
+                </p>
+
+            </div>
+
+            <button class="btn-secondary">
+
+                View All Services
+
+            </button>
+
+        </div>
+
+        <!-- ==========================================
+             Services Grid
+        =========================================== -->
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mt-14">
+
+            <!-- Transfer -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    💸
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Transfer
+
+                </h3>
+
+                <p class="service-description">
+
+                    Send money instantly.
+
+                </p>
+
+            </a>
+
+            <!-- Airtime -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    📱
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Airtime
+
+                </h3>
+
+                <p class="service-description">
+
+                    Recharge any network.
+
+                </p>
+
+            </a>
+
+            <!-- Data -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    🌐
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Data
+
+                </h3>
+
+                <p class="service-description">
+
+                    Buy internet bundles.
+
+                </p>
+
+            </a>
+
+            <!-- Electricity -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    ⚡
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Electricity
+
+                </h3>
+
+                <p class="service-description">
+
+                    Pay utility bills.
+
+                </p>
+
+            </a>
+
+            <!-- Cable TV -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    📺
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Cable TV
+
+                </h3>
+
+                <p class="service-description">
+
+                    Renew subscriptions.
+
+                </p>
+
+            </a>
+
+            <!-- Betting -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    🎯
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Betting
+
+                </h3>
+
+                <p class="service-description">
+
+                    Fund betting wallets.
+
+                </p>
+
+            </a>
+
+            <!-- Loans -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    💰
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Loans
+
+                </h3>
+
+                <p class="service-description">
+
+                    Apply in minutes.
+
+                </p>
+
+            </a>
+
+            <!-- Savings -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    🏦
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Savings
+
+                </h3>
+
+                <p class="service-description">
+
+                    Grow your savings.
+
+                </p>
+
+            </a>
+
+            <!-- Cards -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    💳
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Cards
+
+                </h3>
+
+                <p class="service-description">
+
+                    Manage your cards.
+
+                </p>
+
+            </a>
+
+            <!-- Scan & Pay -->
+
+            <a href="#" class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    📷
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Scan & Pay
+
+                </h3>
+
+                <p class="service-description">
+
+                    Fast QR payments.
+
+                </p>
+
+            </a>
+
+        </div>
+
+        <!-- ==========================================
+             Featured Service Banner
+        =========================================== -->
+
+        <div class="mt-16 rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-10 lg:p-14">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Featured Service
+
+                    </span>
+
+                    <h3 class="text-4xl font-bold mt-6">
+
+                        Get Instant Access
+                        to M-RICH Quick Loans.
+
+                    </h3>
+
+                    <p class="mt-6 text-lg leading-8 text-gray-200">
+
+                        Eligible customers can apply for personal
+                        and business loans directly from the
+                        dashboard with a fast and transparent
+                        application process.
+
+                    </p>
+
+                    <button class="btn-primary mt-8">
+
+                        Apply Now
+
+                    </button>
+
+                </div>
+
+                <div class="rounded-3xl bg-white/10 backdrop-blur-md p-8">
+
+                    <h4 class="text-2xl font-bold">
+
+                        Why Customers Choose Our Loans
+
+                    </h4>
+
+                    <ul class="mt-6 space-y-4 text-gray-200">
+
+                        <li>✔ Competitive interest rates</li>
+                        <li>✔ Flexible repayment options</li>
+                        <li>✔ Fast approval process</li>
+                        <li>✔ No hidden charges</li>
+                        <li>✔ Transparent terms and conditions</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     DASHBOARD HERO
+     ----------------------------------------------------------
+     Purpose:
+     Welcome the customer and display their
+     primary banking information.
+=========================================================== -->
+
+<section class="py-10 lg:py-14">
+
+    <div class="container-custom">
+
+        <div class="grid lg:grid-cols-3 gap-8">
+
+            <!-- ==========================================
+                 LEFT COLUMN
+                 Welcome Section
+            =========================================== -->
+
+            <div class="lg:col-span-2">
+
+                <span class="section-badge">
+
+                    Welcome Back 👋
+
+                </span>
+
+                <h1 class="mt-6 text-4xl lg:text-5xl font-extrabold leading-tight">
+
+                    Good Morning,
+
+                    <span class="text-[#D4AF37]">
+
+                        Mercy
+
+                    </span>
+
+                </h1>
+
+                <p class="mt-5 text-lg text-gray-600 dark:text-gray-300 leading-8">
+
+                    Welcome back to M-RICH Microfinance Bank.
+                    Every step you take today brings you closer
+                    to achieving your financial goals.
+
+                </p>
+
+                <!-- Status -->
+
+                <div class="flex flex-wrap gap-4 mt-8">
+
+                    <div class="stats-card">
+
+                        ✅ Verified Account
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        📅 Thursday, 9 July 2026
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        🔒 Secure Session
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ==========================================
+                 RIGHT COLUMN
+                 Motivation Card
+            =========================================== -->
+
+            <div>
+
+                <div class="rounded-3xl bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-8 shadow-xl">
+
+                    <span class="text-[#D4AF37] font-semibold">
+
+                        Today's Inspiration
+
+                    </span>
+
+                    <h3 class="mt-6 text-3xl font-bold leading-snug">
+
+                        Helping Every Dream Grow.
+
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-200">
+
+                        Small financial decisions made consistently
+                        create extraordinary results over time.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             PRIMARY ACCOUNT CARD
+        =========================================== -->
+
+        <div class="mt-12">
+
+            <div class="rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white shadow-2xl p-8 lg:p-10">
+
+                <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+
+                    <!-- Balance -->
+
+                    <div>
+
+                        <p class="text-gray-200">
+
+                            Available Balance
+
+                        </p>
+
+                        <h2
+                            id="balance"
+                            class="mt-3 text-5xl font-extrabold">
+
+                            ₦1,250,000.00
+
+                        </h2>
+
+                        <button
+                            id="toggle-balance"
+                            class="mt-5 text-[#D4AF37] hover:underline">
+
+                            👁 Hide Balance
+
+                        </button>
+
+                    </div>
+
+                    <!-- Account Details -->
+
+                    <div class="grid sm:grid-cols-2 gap-8">
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Number
+
+                            </p>
+
+                            <div class="flex items-center gap-3 mt-2">
+
+                                <span class="text-2xl font-bold">
+
+                                    1234567890
+
+                                </span>
+
+                                <button
+                                    title="Copy"
+                                    class="text-[#D4AF37]">
+
+                                    📋
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div>
+
+                            <p class="text-gray-200">
+
+                                Account Type
+
+                            </p>
+
+                            <h3 class="mt-2 text-2xl font-bold">
+
+                                Savings
+
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Quick Actions -->
+
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-5 mt-12">
+
+                    <a href="#" class="feature-card text-center">
+
+                        💸
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Transfer
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📲
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Airtime
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        🌐
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Data
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💡
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Bills
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        💰
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Loans
+
+                        </h4>
+
+                    </a>
+
+                    <a href="#" class="feature-card text-center">
+
+                        📷
+
+                        <h4 class="mt-3 font-semibold">
+
+                            Scan & Pay
+
+                        </h4>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     RECENT TRANSACTIONS & ACTIVITY CENTER
+=========================================================== -->
+
+<section class="py-20 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- Section Header -->
+
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+
+            <div>
+
+                <span class="section-badge">
+
+                    Recent Transactions
+
+                </span>
+
+                <h2 class="section-title mt-5">
+
+                    Your Latest Account Activity
+
+                </h2>
+
+                <p class="section-text">
+
+                    Review recent payments, transfers and deposits.
+                    Use the search and filters to quickly find a
+                    specific transaction.
+
+                </p>
+
+            </div>
+
+            <a href="#" class="btn-primary">
+
+                View Full Statement
+
+            </a>
+
+        </div>
+
+        <!-- Search & Filters -->
+
+        <div class="mt-12 grid lg:grid-cols-4 gap-4">
+
+            <input
+                type="search"
+                placeholder="Search transaction..."
+                class="auth-input lg:col-span-2">
+
+            <select class="auth-input">
+
+                <option>All Types</option>
+                <option>Transfer</option>
+                <option>Deposit</option>
+                <option>Withdrawal</option>
+                <option>Bill Payment</option>
+
+            </select>
+
+            <select class="auth-input">
+
+                <option>Last 30 Days</option>
+                <option>Today</option>
+                <option>This Week</option>
+                <option>This Month</option>
+
+            </select>
+
+        </div>
+
+        <!-- Transaction Table -->
+
+        <div class="mt-10 overflow-x-auto rounded-4xl shadow-xl bg-white dark:bg-gray-900">
+
+            <table class="min-w-full">
+
+                <thead class="bg-[#4E342E] text-white">
+
+                    <tr>
+
+                        <th class="px-6 py-5 text-left">Transaction</th>
+                        <th class="px-6 py-5 text-left">Reference</th>
+                        <th class="px-6 py-5 text-left">Date</th>
+                        <th class="px-6 py-5 text-left">Status</th>
+                        <th class="px-6 py-5 text-right">Amount</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr class="border-b border-gray-200 dark:border-gray-700">
+
+                        <td class="px-6 py-5">
+
+                            <div>
+
+                                <h4 class="font-semibold">
+
+                                    Transfer to Ada Stores
+
+                                </h4>
+
+                                <p class="text-sm text-gray-500">
+
+                                    Bank Transfer
+
+                                </p>
+
+                            </div>
+
+                        </td>
+
+                        <td class="px-6 py-5">TRX-240701</td>
+
+                        <td class="px-6 py-5">
+
+                            09 Jul 2026
+
+                        </td>
+
+                        <td class="px-6 py-5">
+
+                            <span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm">
+
+                                Successful
+
+                            </span>
+
+                        </td>
+
+                        <td class="px-6 py-5 text-right font-bold text-red-500">
+
+                            - ₦25,000
+
+                        </td>
+
+                    </tr>
+
+                    <tr class="border-b border-gray-200 dark:border-gray-700">
+
+                        <td class="px-6 py-5">
+
+                            <div>
+
+                                <h4 class="font-semibold">
+
+                                    Salary Payment
+
+                                </h4>
+
+                                <p class="text-sm text-gray-500">
+
+                                    Credit
+
+                                </p>
+
+                            </div>
+
+                        </td>
+
+                        <td class="px-6 py-5">TRX-240702</td>
+
+                        <td class="px-6 py-5">
+
+                            08 Jul 2026
+
+                        </td>
+
+                        <td class="px-6 py-5">
+
+                            <span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm">
+
+                                Successful
+
+                            </span>
+
+                        </td>
+
+                        <td class="px-6 py-5 text-right font-bold text-green-600">
+
+                            + ₦850,000
+
+                        </td>
+
+                    </tr>
+
+                    <tr class="border-b border-gray-200 dark:border-gray-700">
+
+                        <td class="px-6 py-5">
+
+                            <div>
+
+                                <h4 class="font-semibold">
+
+                                    Electricity Bill
+
+                                </h4>
+
+                                <p class="text-sm text-gray-500">
+
+                                    Utility Payment
+
+                                </p>
+
+                            </div>
+
+                        </td>
+
+                        <td class="px-6 py-5">TRX-240703</td>
+
+                        <td class="px-6 py-5">
+
+                            07 Jul 2026
+
+                        </td>
+
+                        <td class="px-6 py-5">
+
+                            <span class="px-3 py-1 rounded-full bg-yellow-100 text-yellow-700 text-sm">
+
+                                Pending
+
+                            </span>
+
+                        </td>
+
+                        <td class="px-6 py-5 text-right font-bold text-red-500">
+
+                            - ₦18,500
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td class="px-6 py-5">
+
+                            <div>
+
+                                <h4 class="font-semibold">
+
+                                    Savings Deposit
+
+                                </h4>
+
+                                <p class="text-sm text-gray-500">
+
+                                    Automatic Savings
+
+                                </p>
+
+                            </div>
+
+                        </td>
+
+                        <td class="px-6 py-5">TRX-240704</td>
+
+                        <td class="px-6 py-5">
+
+                            06 Jul 2026
+
+                        </td>
+
+                        <td class="px-6 py-5">
+
+                            <span class="px-3 py-1 rounded-full bg-green-100 text-green-700 text-sm">
+
+                                Successful
+
+                            </span>
+
+                        </td>
+
+                        <td class="px-6 py-5 text-right font-bold text-green-600">
+
+                            + ₦50,000
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Footer Actions -->
+
+        <div class="mt-10 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+            <p class="text-gray-500">
+
+                Showing the 4 most recent transactions.
+
+            </p>
+
+            <div class="flex gap-4">
+
+                <button class="btn-secondary">
+
+                    Download PDF
+
+                </button>
+
+                <button class="btn-primary">
+
+                    View All Transactions
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FINANCIAL GROWTH CENTER
+     ----------------------------------------------------------
+     Purpose:
+     Display savings goals, loan status and
+     financial growth opportunities.
+=========================================================== -->
+
+<section class="py-20 bg-[#F8F5EF] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             SECTION HEADER
+        =========================================== -->
+
+        <div class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6">
+
+            <div>
+
+                <span class="section-badge">
+
+                    Financial Growth Center
+
+                </span>
+
+                <h2 class="section-title mt-5">
+
+                    Build Today. Grow Tomorrow.
+
+                </h2>
+
+                <p class="section-text">
+
+                    Keep track of your savings goals, monitor your loan progress,
+                    and discover opportunities to strengthen your financial future.
+
+                </p>
+
+            </div>
+
+            <button class="btn-secondary">
+
+                Create New Goal
+
+            </button>
+
+        </div>
+
+        <!-- ==========================================
+             SAVINGS GOALS
+        =========================================== -->
+
+        <div class="mt-14">
+
+            <h3 class="text-2xl font-bold mb-8">
+
+                My Savings Goals
+
+            </h3>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+
+                <!-- Emergency Fund -->
+
+                <div class="feature-card">
+
+                    <div class="flex justify-between items-center">
+
+                        <h4 class="font-bold text-xl">
+
+                            Emergency Fund
+
+                        </h4>
+
+                        <span class="text-green-600 font-semibold">
+
+                            75%
+
+                        </span>
+
+                    </div>
+
+                    <p class="mt-4 text-gray-500">
+
+                        ₦750,000 of ₦1,000,000 saved
+
+                    </p>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 mt-6">
+
+                        <div class="w-3/4 h-full rounded-full bg-green-500"></div>
+
+                    </div>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Add Savings
+
+                    </button>
+
+                </div>
+
+                <!-- Education -->
+
+                <div class="feature-card">
+
+                    <div class="flex justify-between items-center">
+
+                        <h4 class="font-bold text-xl">
+
+                            Education Fund
+
+                        </h4>
+
+                        <span class="text-[#D4AF37] font-semibold">
+
+                            45%
+
+                        </span>
+
+                    </div>
+
+                    <p class="mt-4 text-gray-500">
+
+                        ₦450,000 of ₦1,000,000 saved
+
+                    </p>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 mt-6">
+
+                        <div class="w-[45%] h-full rounded-full bg-[#D4AF37]"></div>
+
+                    </div>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Add Savings
+
+                    </button>
+
+                </div>
+
+                <!-- Vacation -->
+
+                <div class="feature-card">
+
+                    <div class="flex justify-between items-center">
+
+                        <h4 class="font-bold text-xl">
+
+                            Vacation
+
+                        </h4>
+
+                        <span class="text-blue-600 font-semibold">
+
+                            30%
+
+                        </span>
+
+                    </div>
+
+                    <p class="mt-4 text-gray-500">
+
+                        ₦300,000 of ₦1,000,000 saved
+
+                    </p>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200 mt-6">
+
+                        <div class="w-[30%] h-full rounded-full bg-blue-500"></div>
+
+                    </div>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Add Savings
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             LOAN OVERVIEW
+        =========================================== -->
+
+        <div class="mt-20 grid lg:grid-cols-2 gap-10">
+
+            <!-- Active Loan -->
+
+            <div class="rounded-4xl bg-white dark:bg-gray-950 shadow-xl p-8">
+
+                <div class="flex items-center justify-between">
+
+                    <h3 class="text-2xl font-bold">
+
+                        Active Loan
+
+                    </h3>
+
+                    <span class="px-4 py-2 rounded-full bg-green-100 text-green-700 text-sm">
+
+                        Active
+
+                    </span>
+
+                </div>
+
+                <div class="mt-8 space-y-6">
+
+                    <div class="flex justify-between">
+
+                        <span>Loan Amount</span>
+
+                        <strong>₦2,000,000</strong>
+
+                    </div>
+
+                    <div class="flex justify-between">
+
+                        <span>Outstanding Balance</span>
+
+                        <strong>₦850,000</strong>
+
+                    </div>
+
+                    <div class="flex justify-between">
+
+                        <span>Next Repayment</span>
+
+                        <strong>25 Jul 2026</strong>
+
+                    </div>
+
+                    <div class="flex justify-between">
+
+                        <span>Repayment Progress</span>
+
+                        <strong>58%</strong>
+
+                    </div>
+
+                    <div class="w-full h-3 rounded-full bg-gray-200">
+
+                        <div class="w-[58%] h-full rounded-full bg-green-500"></div>
+
+                    </div>
+
+                    <button class="btn-primary w-full">
+
+                        Make Repayment
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Loan Offer -->
+
+            <div class="rounded-4xl bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white shadow-xl p-8">
+
+                <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                    Exclusive Offer
+
+                </span>
+
+                <h3 class="text-3xl font-bold mt-6">
+
+                    You're Eligible for a Higher Credit Limit
+
+                </h3>
+
+                <p class="mt-6 leading-8 text-gray-200">
+
+                    Based on your strong repayment history and healthy
+                    financial activity, you may qualify for a larger
+                    personal or business loan.
+
+                </p>
+
+                <ul class="mt-8 space-y-4 text-gray-200">
+
+                    <li>✔ Fast approval process</li>
+                    <li>✔ Competitive interest rates</li>
+                    <li>✔ Flexible repayment plans</li>
+                    <li>✔ No hidden charges</li>
+
+                </ul>
+
+                <button class="btn-primary mt-10">
+
+                    Check Eligibility
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     CUSTOMER EXPERIENCE CENTER
+     ----------------------------------------------------------
+     Purpose:
+     Display rewards, notifications and security
+     information in one unified section.
+=========================================================== -->
+
+<section class="py-20 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             SECTION HEADER
+        =========================================== -->
+
+        <div class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6">
+
+            <div>
+
+                <span class="section-badge">
+
+                    Customer Experience Center
+
+                </span>
+
+                <h2 class="section-title mt-5">
+
+                    Stay Rewarded. Stay Informed. Stay Secure.
+
+                </h2>
+
+                <p class="section-text">
+
+                    Manage your rewards, review important account
+                    notifications and monitor your security settings
+                    from one convenient location.
+
+                </p>
+
+            </div>
+
+            <button class="btn-secondary">
+
+                View All Notifications
+
+            </button>
+
+        </div>
+
+        <!-- ==========================================
+             THREE COLUMN LAYOUT
+        =========================================== -->
+
+        <div class="grid lg:grid-cols-3 gap-8 mt-14">
+
+            <!-- Rewards -->
+
+            <div class="rounded-4xl bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white shadow-xl p-8">
+
+                <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                    My Rewards
+
+                </span>
+
+                <h3 class="text-3xl font-bold mt-6">
+
+                    Reward Points
+
+                </h3>
+
+                <h2 class="text-5xl font-extrabold mt-5">
+
+                    8,450
+
+                </h2>
+
+                <p class="mt-6 text-gray-200 leading-8">
+
+                    Earn points whenever you transfer funds,
+                    save consistently or use eligible M-RICH
+                    banking services.
+
+                </p>
+
+                <div class="mt-8 space-y-3">
+
+                    <div class="flex justify-between">
+                        <span>Cashback</span>
+                        <strong>₦12,500</strong>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Referrals</span>
+                        <strong>15 Friends</strong>
+                    </div>
+
+                    <div class="flex justify-between">
+                        <span>Membership</span>
+                        <strong>Gold</strong>
+                    </div>
+
+                </div>
+
+                <button class="btn-primary w-full mt-10">
+
+                    Redeem Rewards
+
+                </button>
+
+            </div>
+
+            <!-- Notifications -->
+
+            <div class="rounded-4xl bg-white dark:bg-gray-900 shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold">
+
+                    Recent Notifications
+
+                </h3>
+
+                <div class="mt-8 space-y-6">
+
+                    <div class="border-l-4 border-green-500 pl-4">
+
+                        <h4 class="font-semibold">
+
+                            Salary Received
+
+                        </h4>
+
+                        <p class="text-sm text-gray-500 mt-2">
+
+                            ₦850,000 has been credited to your account.
+
+                        </p>
+
+                    </div>
+
+                    <div class="border-l-4 border-[#D4AF37] pl-4">
+
+                        <h4 class="font-semibold">
+
+                            Savings Goal Updated
+
+                        </h4>
+
+                        <p class="text-sm text-gray-500 mt-2">
+
+                            Congratulations! Your Emergency Fund
+                            is now 75% complete.
+
+                        </p>
+
+                    </div>
+
+                    <div class="border-l-4 border-blue-500 pl-4">
+
+                        <h4 class="font-semibold">
+
+                            Loan Reminder
+
+                        </h4>
+
+                        <p class="text-sm text-gray-500 mt-2">
+
+                            Your next repayment is due on
+                            25 July 2026.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Security -->
+
+            <div class="rounded-4xl bg-white dark:bg-gray-900 shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold">
+
+                    Security Center
+
+                </h3>
+
+                <div class="mt-8 space-y-6">
+
+                    <div class="flex justify-between items-center">
+
+                        <span>Two-Factor Authentication</span>
+
+                        <span class="text-green-600 font-semibold">
+
+                            Enabled
+
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between items-center">
+
+                        <span>Biometric Login</span>
+
+                        <span class="text-green-600 font-semibold">
+
+                            Active
+
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between items-center">
+
+                        <span>Last Login</span>
+
+                        <span>
+
+                            Today, 8:45 AM
+
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between items-center">
+
+                        <span>Trusted Devices</span>
+
+                        <span>
+
+                            2 Devices
+
+                        </span>
+
+                    </div>
+
+                    <div class="flex justify-between items-center">
+
+                        <span>Security Status</span>
+
+                        <span class="text-green-600 font-semibold">
+
+                            Excellent
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-10 space-y-4">
+
+                    <button class="btn-primary w-full">
+
+                        Manage Security
+
+                    </button>
+
+                    <button class="btn-secondary w-full">
+
+                        Report Suspicious Activity
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             SECURITY REMINDER
+        =========================================== -->
+
+        <div class="mt-16 rounded-4xl bg-[#FFF8F0] dark:bg-gray-900 border border-[#D4AF37]/30 p-8">
+
+            <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+
+                <div>
+
+                    <h3 class="text-2xl font-bold">
+
+                        Your Security Is Our Priority
+
+                    </h3>
+
+                    <p class="mt-4 text-gray-600 dark:text-gray-300 leading-8">
+
+                        Never share your password, PIN, OTP or verification
+                        codes with anyone. M-RICH will never ask for these
+                        details by phone, email or social media.
+
+                    </p>
+
+                </div>
+
+                <button class="btn-primary">
+
+                    Learn More
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     SUPPORT & HELP CENTER
+=========================================================== -->
+
+<section class="py-20 bg-[#F8F5EF] dark:bg-gray-900">
+
+    <div class="container-custom">
+
+        <!-- Section Header -->
+
+        <div class="text-center max-w-3xl mx-auto">
+
+            <span class="section-badge">
+
+                Support Center
+
+            </span>
+
+            <h2 class="section-title mt-5">
+
+                We're Here Whenever You Need Us
+
+            </h2>
+
+            <p class="section-text">
+
+                Whether you need assistance with your account,
+                have questions about our services, or want to
+                report suspicious activity, our support team is
+                ready to help.
+
+            </p>
+
+        </div>
+
+        <!-- Support Options -->
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-14">
+
+            <div class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    💬
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Live Chat
+
+                </h3>
+
+                <p class="service-description">
+
+                    Chat instantly with our customer support team.
+
+                </p>
+
+                <button class="btn-primary mt-6 w-full">
+
+                    Start Chat
+
+                </button>
+
+            </div>
+
+            <div class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    📞
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Call Support
+
+                </h3>
+
+                <p class="service-description">
+
+                    Speak directly with a support representative.
+
+                </p>
+
+                <button class="btn-primary mt-6 w-full">
+
+                    Call Now
+
+                </button>
+
+            </div>
+
+            <div class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    ❓
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    FAQs
+
+                </h3>
+
+                <p class="service-description">
+
+                    Find answers to frequently asked questions.
+
+                </p>
+
+                <button class="btn-primary mt-6 w-full">
+
+                    Browse FAQs
+
+                </button>
+
+            </div>
+
+            <div class="feature-card text-center">
+
+                <div class="service-icon mx-auto">
+
+                    🚨
+
+                </div>
+
+                <h3 class="service-title mt-5">
+
+                    Report Fraud
+
+                </h3>
+
+                <p class="service-description">
+
+                    Report suspicious activity on your account.
+
+                </p>
+
+                <button class="btn-primary mt-6 w-full">
+
+                    Report Now
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Help Cards -->
+
+        <div class="grid lg:grid-cols-2 gap-10 mt-16">
+
+            <div class="rounded-4xl bg-white dark:bg-gray-950 shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold">
+
+                    Branch & ATM Locator
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Find the nearest M-RICH branch or ATM quickly
+                    using our location services.
+
+                </p>
+
+                <div class="mt-8 h-64 rounded-2xl border-2 border-dashed border-gray-300 dark:border-gray-700 flex items-center justify-center">
+
+                    🗺️ Interactive Map Placeholder
+
+                </div>
+
+            </div>
+
+            <div class="rounded-4xl bg-white dark:bg-gray-950 shadow-xl p-8">
+
+                <h3 class="text-2xl font-bold">
+
+                    Share Your Feedback
+
+                </h3>
+
+                <p class="mt-4 text-gray-600 dark:text-gray-300">
+
+                    Your suggestions help us improve the M-RICH
+                    banking experience.
+
+                </p>
+
+                <textarea
+                    rows="6"
+                    class="auth-input mt-8"
+                    placeholder="Tell us how we can improve..."></textarea>
+
+                <button class="btn-primary mt-6">
+
+                    Submit Feedback
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     PROMOTIONS & PERSONALIZED OFFERS
+     ----------------------------------------------------------
+     Purpose:
+     Showcase personalized financial products,
+     exclusive promotions and limited-time offers.
+=========================================================== -->
+
+<section class="py-20 bg-white dark:bg-gray-950">
+
+    <div class="container-custom">
+
+        <!-- ==========================================
+             SECTION HEADER
+        =========================================== -->
+
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+
+            <div>
+
+                <span class="section-badge">
+
+                    Personalized For You
+
+                </span>
+
+                <h2 class="section-title mt-5">
+
+                    Opportunities to Help Every Dream Grow
+
+                </h2>
+
+                <p class="section-text">
+
+                    Based on your banking activity, we've selected products,
+                    rewards and financial opportunities that may be valuable
+                    to you.
+
+                </p>
+
+            </div>
+
+            <button class="btn-secondary">
+
+                View All Offers
+
+            </button>
+
+        </div>
+
+        <!-- ==========================================
+             OFFER CARDS
+        =========================================== -->
+
+        <div class="grid lg:grid-cols-3 gap-8 mt-14">
+
+            <!-- Personal Loan -->
+
+            <div class="rounded-4xl overflow-hidden shadow-xl bg-white dark:bg-gray-900">
+
+                <div class="bg-linear-to-r from-[#4E342E] to-[#6D4C41] text-white p-8">
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Recommended
+
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-6">
+
+                        Personal Loan
+
+                    </h3>
+
+                    <p class="mt-5 leading-8 text-gray-200">
+
+                        You may qualify for up to
+                        <strong>₦5,000,000</strong> with flexible
+                        repayment options.
+
+                    </p>
+
+                </div>
+
+                <div class="p-8">
+
+                    <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+
+                        <li>✔ Fast approval</li>
+                        <li>✔ Competitive interest rates</li>
+                        <li>✔ Flexible repayment plans</li>
+                        <li>✔ Transparent pricing</li>
+
+                    </ul>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Apply Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Investment -->
+
+            <div class="rounded-4xl overflow-hidden shadow-xl bg-white dark:bg-gray-900">
+
+                <div class="bg-linear-to-r from-[#D4AF37] to-[#E8C766] text-[#4E342E] p-8">
+
+                    <span class="font-semibold">
+
+                        Investment Opportunity
+
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-6">
+
+                        Fixed Deposit
+
+                    </h3>
+
+                    <p class="mt-5 leading-8">
+
+                        Earn attractive returns while keeping
+                        your investment secure.
+
+                    </p>
+
+                </div>
+
+                <div class="p-8">
+
+                    <div class="flex justify-between">
+
+                        <span>Interest Rate</span>
+
+                        <strong>Up to 8.5% p.a.</strong>
+
+                    </div>
+
+                    <div class="flex justify-between mt-4">
+
+                        <span>Minimum Deposit</span>
+
+                        <strong>₦100,000</strong>
+
+                    </div>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Start Investing
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Referral -->
+
+            <div class="rounded-4xl overflow-hidden shadow-xl bg-white dark:bg-gray-900">
+
+                <div class="bg-linear-to-r from-green-600 to-green-500 text-white p-8">
+
+                    <span class="font-semibold">
+
+                        Referral Program
+
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-6">
+
+                        Invite Friends
+
+                    </h3>
+
+                    <p class="mt-5 leading-8">
+
+                        Share M-RICH with friends and earn rewards
+                        whenever they successfully join.
+
+                    </p>
+
+                </div>
+
+                <div class="p-8">
+
+                    <div class="grid grid-cols-2 gap-4 text-center">
+
+                        <div>
+
+                            <h4 class="text-3xl font-bold">
+
+                                15
+
+                            </h4>
+
+                            <p class="text-sm text-gray-500">
+
+                                Referrals
+
+                            </p>
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="text-3xl font-bold">
+
+                                ₦25k
+
+                            </h4>
+
+                            <p class="text-sm text-gray-500">
+
+                                Earned
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <button class="btn-primary w-full mt-8">
+
+                        Invite Friends
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ==========================================
+             LIMITED-TIME CAMPAIGN
+        =========================================== -->
+
+        <div class="mt-16 rounded-4xl bg-linear-to-r from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white p-10 lg:p-14">
+
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+                <div>
+
+                    <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                        Limited-Time Campaign
+
+                    </span>
+
+                    <h3 class="text-4xl font-bold mt-6">
+
+                        Save More.
+                        Earn More.
+
+                    </h3>
+
+                    <p class="mt-6 text-lg leading-8 text-gray-200">
+
+                        Increase your monthly savings and qualify
+                        for exclusive cashback rewards, bonus
+                        interest opportunities and special customer
+                        promotions.
+
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-2 gap-6">
+
+                    <div class="stats-card">
+
+                        <h4 class="text-3xl font-bold">
+
+                            5%
+
+                        </h4>
+
+                        <p class="mt-3">
+
+                            Cashback Campaign
+
+                        </p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4 class="text-3xl font-bold">
+
+                            Gold
+
+                        </h4>
+
+                        <p class="mt-3">
+
+                            Loyalty Tier
+
+                        </p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4 class="text-3xl font-bold">
+
+                            ₦50k
+
+                        </h4>
+
+                        <p class="mt-3">
+
+                            Bonus Target
+
+                        </p>
+
+                    </div>
+
+                    <div class="stats-card">
+
+                        <h4 class="text-3xl font-bold">
+
+                            30 Days
+
+                        </h4>
+
+                        <p class="mt-3">
+
+                            Campaign Ends
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     DOWNLOAD THE M-RICH MOBILE APP
+=========================================================== -->
+
+<section class="py-24 bg-linear-to-br from-[#4E342E] via-[#5D4037] to-[#6D4C41] text-white">
+
+    <div class="container-custom">
+
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+            <!-- ======================================
+                 LEFT CONTENT
+            ======================================= -->
+
+            <div>
+
+                <span class="section-badge bg-[#D4AF37] text-[#4E342E]">
+
+                    Mobile Banking
+
+                </span>
+
+                <h2 class="mt-6 text-5xl font-extrabold leading-tight">
+
+                    Banking That Moves
+                    With You.
+
+                </h2>
+
+                <p class="mt-8 text-lg leading-8 text-gray-200">
+
+                    Access your accounts, transfer money, pay bills,
+                    manage savings, apply for loans and monitor your
+                    financial growth anytime, anywhere with the
+                    M-RICH Mobile App.
+
+                </p>
+
+                <!-- Features -->
+
+                <div class="grid sm:grid-cols-2 gap-6 mt-10">
+
+                    <div class="flex items-start gap-4">
+
+                        <div class="service-icon">
+
+                            ⚡
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-semibold">
+
+                                Fast Transactions
+
+                            </h4>
+
+                            <p class="text-gray-300 text-sm mt-2">
+
+                                Send and receive money instantly.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div class="service-icon">
+
+                            🔒
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-semibold">
+
+                                Secure Banking
+
+                            </h4>
+
+                            <p class="text-gray-300 text-sm mt-2">
+
+                                Protected with advanced security.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div class="service-icon">
+
+                            📈
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-semibold">
+
+                                Financial Insights
+
+                            </h4>
+
+                            <p class="text-gray-300 text-sm mt-2">
+
+                                Understand your spending habits.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-4">
+
+                        <div class="service-icon">
+
+                            🌍
+
+                        </div>
+
+                        <div>
+
+                            <h4 class="font-semibold">
+
+                                24/7 Access
+
+                            </h4>
+
+                            <p class="text-gray-300 text-sm mt-2">
+
+                                Bank wherever life takes you.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Download Buttons -->
+
+                <div class="flex flex-wrap gap-5 mt-12">
+
+                    <a href="#"
+                       class="btn-primary">
+
+                        🍎 Download for iPhone
+
+                    </a>
+
+                    <a href="#"
+                       class="btn-secondary bg-white text-[#4E342E] hover:bg-gray-100">
+
+                        ▶ Download for Android
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- ======================================
+                 PHONE MOCKUP
+            ======================================= -->
+
+            <div class="relative flex justify-center">
+
+                <!-- Phone -->
+
+                <div class="w-[320px] rounded-[3rem] bg-black p-4 shadow-2xl">
+
+                    <div class="rounded-[2.5rem] bg-white dark:bg-gray-900 h-160 overflow-hidden">
+
+                        <!-- Screen -->
+
+                        <div class="bg-linear-to-br from-[#4E342E] to-[#6D4C41] h-full flex flex-col justify-center items-center text-center p-8">
+
+                            <div class="w-24 h-24 rounded-full bg-[#D4AF37] flex items-center justify-center text-4xl">
+
+                                💳
+
+                            </div>
+
+                            <h3 class="mt-8 text-3xl font-bold text-white">
+
+                                M-RICH
+
+                            </h3>
+
+                            <p class="mt-5 text-gray-200">
+
+                                Helping Every Dream Grow
+
+                            </p>
+
+                            <div class="mt-12 bg-white/10 rounded-2xl p-6 w-full">
+
+                                <p class="text-gray-200">
+
+                                    Account Balance
+
+                                </p>
+
+                                <h2 class="text-4xl font-bold mt-3">
+
+                                    ₦10.61M
+
+                                </h2>
+
+                            </div>
+
+                            <div class="grid grid-cols-4 gap-4 mt-10 w-full">
+
+                                <div class="bg-white/10 rounded-xl p-3 text-center">
+
+                                    💸
+                                </div>
+
+                                <div class="bg-white/10 rounded-xl p-3 text-center">
+
+                                    💳
+                                </div>
+
+                                <div class="bg-white/10 rounded-xl p-3 text-center">
+
+                                    📱
+                                </div>
+
+                                <div class="bg-white/10 rounded-xl p-3 text-center">
+
+                                    ⚡
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Floating QR Card -->
+
+                <div class="absolute -bottom-8 -left-6 bg-white rounded-3xl shadow-2xl p-6 text-center">
+
+                    <div class="w-24 h-24 border-2 border-dashed border-gray-300 flex items-center justify-center rounded-xl">
+
+                        QR
+
+                    </div>
+
+                    <p class="mt-4 text-sm font-semibold text-gray-700">
+
+                        Scan to Download
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     DASHBOARD FOOTER
+=========================================================== -->
+
+<footer class="bg-[#2E1F1A] text-gray-300">
+
+    <!-- Main Footer -->
+
+    <div class="container-custom py-16">
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-10">
+
+            <!-- Company -->
+
+            <div class="lg:col-span-2">
+
+                <a href="dashboard.html"
+                   class="flex items-center gap-3">
+
+                    <div class="w-12 h-12 rounded-full bg-[#D4AF37]
+                                flex items-center justify-center
+                                text-[#4E342E] font-black text-xl">
+
+                        M
+
+                    </div>
+
+                    <div>
+
+                        <h2 class="text-2xl font-bold text-white">
+
+                            M-RICH
+
+                        </h2>
+
+                        <p class="text-sm text-gray-400">
+
+                            Helping Every Dream Grow
+
+                        </p>
+
+                    </div>
+
+                </a>
+
+                <p class="mt-6 leading-8">
+
+                    Thank you for choosing M-RICH. We are committed
+                    to delivering secure, innovative and reliable
+                    banking solutions that help individuals,
+                    families and businesses achieve their financial
+                    goals.
+
+                </p>
+
+                <div class="flex gap-4 mt-8">
+
+                    <a href="#"
+                       class="w-11 h-11 rounded-full bg-white/10
+                              hover:bg-[#D4AF37]
+                              hover:text-[#4E342E]
+                              transition
+                              flex items-center justify-center">
+
+                        🌐
+
+                    </a>
+
+                    <a href="#"
+                       class="w-11 h-11 rounded-full bg-white/10
+                              hover:bg-[#D4AF37]
+                              hover:text-[#4E342E]
+                              transition
+                              flex items-center justify-center">
+
+                        📘
+
+                    </a>
+
+                    <a href="#"
+                       class="w-11 h-11 rounded-full bg-white/10
+                              hover:bg-[#D4AF37]
+                              hover:text-[#4E342E]
+                              transition
+                              flex items-center justify-center">
+
+                        💼
+
+                    </a>
+
+                    <a href="#"
+                       class="w-11 h-11 rounded-full bg-white/10
+                              hover:bg-[#D4AF37]
+                              hover:text-[#4E342E]
+                              transition
+                              flex items-center justify-center">
+
+                        📸
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Dashboard -->
+
+            <div>
+
+                <h3 class="text-white text-lg font-bold mb-6">
+
+                    Dashboard
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="#">Account Overview</a></li>
+
+                    <li><a href="#">Transfers</a></li>
+
+                    <li><a href="#">Transactions</a></li>
+
+                    <li><a href="#">Savings Goals</a></li>
+
+                    <li><a href="#">Loans</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Support -->
+
+            <div>
+
+                <h3 class="text-white text-lg font-bold mb-6">
+
+                    Support
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="#">Help Centre</a></li>
+
+                    <li><a href="#">Live Chat</a></li>
+
+                    <li><a href="#">Report Fraud</a></li>
+
+                    <li><a href="#">Contact Us</a></li>
+
+                    <li><a href="#">FAQs</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Legal -->
+
+            <div>
+
+                <h3 class="text-white text-lg font-bold mb-6">
+
+                    Legal
+
+                </h3>
+
+                <ul class="space-y-4">
+
+                    <li><a href="#">Privacy Policy</a></li>
+
+                    <li><a href="#">Terms & Conditions</a></li>
+
+                    <li><a href="#">Security Tips</a></li>
+
+                    <li><a href="#">Cookie Policy</a></li>
+
+                    <li><a href="#">Accessibility</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+
+    <div class="border-t border-white/10">
+
+        <div class="container-custom py-6">
+
+            <div class="flex flex-col md:flex-row
+                        justify-between
+                        items-center
+                        gap-4">
+
+                <p class="text-sm text-gray-400">
+
+                    © 2026 M-RICH Bank. All Rights Reserved.
+
+                </p>
+
+                <div class="flex flex-wrap justify-center gap-6 text-sm">
+
+                    <span>🔒 Secure Banking</span>
+
+                    <span>✔ SSL Encrypted</span>
+
+                    <span>🏦 Licensed Financial Institution</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
